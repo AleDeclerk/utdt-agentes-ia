@@ -6,7 +6,7 @@
 
 ## Fechas
 
-Sale del calendario actualizado que llegó por mail el 02/10 (`campus/general/Calendario Actualizado 2da edición.pdf`). El calendario del campus (`Calendario 2da edición...pdf`) es la versión anterior.
+Sale del calendario final que llegó por mail el 26/11 (`campus/general/Calendario final 2da edición.pdf`), corregido con la cancelación del 24/11 (ver abajo). Las versiones anteriores son el calendario actualizado del mail del 02/10 (`Calendario Actualizado 2da edición.pdf`) y el del campus (`Calendario 2da edición...pdf`).
 
 | Clase | Fecha | Tema |
 |---|---|---|
@@ -31,7 +31,7 @@ Sale del calendario actualizado que llegó por mail el 02/10 (`campus/general/Ca
 
 - El martes 20/10 no hubo clase (feriado).
 - El martes 10/11 se canceló por el feriado de la visita papal; esa clase pasó al 01/12.
-- El martes 24/11 se canceló por un motivo personal del docente (mail de la coordinación del 24/11). La clase 16 pasó al jueves 26/11 y el curso termina el **jueves 03/12** (mail del 26/11, con el `Calendario final 2da edición.pdf`). Ese PDF todavía marca el 24/11 como día de clase.
+- El martes 24/11 se canceló por un motivo personal del docente (mail de la coordinación del 24/11). La clase 16 pasó al jueves 26/11 y el curso termina el **jueves 03/12** (mail del 26/11, con el calendario final en `campus/general/`). Ese PDF todavía marca el 24/11 como día de clase.
 - En la clase 9 el docente ubicó la seguridad (Garak, PyRIT, Promptfoo) en el módulo 12.
 
 ## Grabaciones
