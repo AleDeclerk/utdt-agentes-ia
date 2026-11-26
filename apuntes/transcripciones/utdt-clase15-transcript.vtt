@@ -1,0 +1,5103 @@
+WEBVTT
+
+1
+00:00:35.645 --> 00:00:37.744
+Carlos Miguez: Hola, buenas tardes.
+
+
+2
+00:00:37.745 --> 00:00:39.885
+Matias Z: Es que buenas buenas.
+
+
+3
+00:00:44.905 --> 00:00:46.114
+Juan Franco Echeverria: En su mandato.
+
+
+4
+00:00:46.295 --> 00:00:47.095
+Javier Carral: Buenas.
+
+
+5
+00:01:16.205 --> 00:01:21.614
+Matias Z: Bien ajustando últimos detalles.
+
+
+6
+00:01:23.155 --> 00:01:27.824
+Matias Z: Gracias por esperar unos minutos cómo andan todo tranquilo.
+
+
+7
+00:01:29.385 --> 00:01:33.495
+Matias Z: ¿tienen algo para consultar para comentar.
+
+
+8
+00:01:41.595 --> 00:01:45.695
+Matias Z: Les pregunto, Estuvieron jugando con a N. C. Li.
+
+
+9
+00:01:45.975 --> 00:01:50.344
+Matias Z: ¿se acuerda que si lo mencioné en algún momento alguno, lo probó
+
+
+10
+00:02:03.375 --> 00:02:04.805
+Matias Z: bien asumo que no.
+
+
+11
+00:02:04.805 --> 00:02:05.485
+Juan Franco Echeverria: Qué bonito!
+
+
+12
+00:02:07.495 --> 00:02:08.445
+Matias Z: Perdón.
+
+
+13
+00:02:12.665 --> 00:02:14.075
+Matias Z: no te escuché.
+
+
+14
+00:02:14.075 --> 00:02:15.674
+Juan Franco Echeverria: Me lo dijiste, preguntaste.
+
+
+15
+00:02:16.755 --> 00:02:20.234
+Matias Z: Sí, Estuvieron jugando con Ais N C. Line.
+
+
+16
+00:02:21.355 --> 00:02:24.134
+Matias Z: ¿se acuerdan el que les comenté de.
+
+
+17
+00:02:24.275 --> 00:02:25.215
+Juan Franco Echeverria: De trabajo, una.
+
+
+18
+00:02:25.215 --> 00:02:29.475
+Matias Z: De comandos y Skills para construir agentes.
+
+
+19
+00:02:31.015 --> 00:02:41.475
+Juan Franco Echeverria: La otra vez, sí, pero es esta parte que estamos viendo de mano avanza. Es algo que también incluye sensiedad o no.
+
+
+20
+00:02:42.025 --> 00:02:48.905
+Matias Z: Excelente consulta. Vamos a empezar una demo para justamente ver cómo en
+
+
+21
+00:02:49.525 --> 00:02:55.254
+Matias Z: tenemos a ambos ejes temáticos se van intercalando en el
+
+
+22
+00:02:55.425 --> 00:03:02.264
+Matias Z: el work low que propone Asia en C. Li. Las últimas versiones de dicen: C, L. Hay
+
+
+23
+00:03:02.655 --> 00:03:08.444
+Matias Z: Y cuando tienes la última, mira la la 1 15 que la descargué antes de ayer.
+
+
+24
+00:03:08.635 --> 00:03:16.055
+Matias Z: empieza a traer algunas cosas, fundamentalmente en el despliegue.
+
+
+25
+00:03:16.415 --> 00:03:23.695
+Matias Z: que es una de de los de las etapas del Worldflow. Hay que tomar algunas decisiones con respecto a que gateways
+
+
+26
+00:03:24.055 --> 00:03:32.295
+Matias Z: a enviarnos sobre qué infra correr los clientes. ¿con qué identidad en
+
+
+27
+00:03:33.185 --> 00:03:38.075
+Matias Z: sí de poquito empieza a existir como esa vinculación.
+
+
+28
+00:03:38.635 --> 00:03:49.234
+Matias Z: Vamos a ver en un Slide que la gobernanza atraviesa un poco las las diferentes etapas del del Workho. Algunas decisiones se toman, como hemos visto previa
+
+
+29
+00:03:49.575 --> 00:03:51.475
+Matias Z: el Biployd.
+
+
+30
+00:03:52.395 --> 00:04:00.085
+Matias Z: Y lo que está empezando a agregar es enciela, y es soporte para hacer monitoreo
+
+
+31
+00:04:00.615 --> 00:04:13.834
+Matias Z: y e implementar el flywheel que el que en algún momento comentamos que era esta capacidad de esta idea de construir casos de evaluaciones a partir de la inspección de trazas de tráfico real.
+
+
+32
+00:04:14.805 --> 00:04:21.775
+Matias Z: Esas son capacidades super super nuevas medio experimentales de sideral en
+
+
+33
+00:04:23.705 --> 00:04:37.024
+Matias Z: Pero a ver más allá de eso, También me han preguntado, por ejemplo, si usted la esencial implica, por ejemplo, usar este quedar atados a a Dk: No.
+
+
+34
+00:04:37.195 --> 00:04:40.794
+Matias Z: eso. Creo que también se los había comentado.
+
+
+35
+00:04:41.705 --> 00:04:45.235
+Matias Z: Se empezaron a agregar los soportes para diferentes Frameworks.
+
+
+36
+00:04:46.455 --> 00:04:48.225
+Matias Z: Si A.
+
+
+37
+00:04:48.795 --> 00:04:55.154
+Matias Z: Y básicamente, yo creo que lo más interesante es entender la idea de
+
+
+38
+00:04:56.764 --> 00:05:06.065
+Matias Z: más allá de la herramienta, el concepto o la estrategia de cómo utilizar una metodología ágil
+
+
+39
+00:05:06.865 --> 00:05:12.435
+Matias Z: de manera automatizada o lo más automatizado que se pueda.
+
+
+40
+00:05:13.355 --> 00:05:21.585
+Matias Z: por ejemplo, utilizando las Skills en Cloud code. Este para prototipar, evaluar, en un
+
+
+41
+00:05:23.215 --> 00:05:32.394
+Matias Z: arreglar, corregir, volver a evaluar, tomar una decisión de despliegue, monitorear el tiempo real. Este es ese work flow
+
+
+42
+00:05:33.385 --> 00:05:38.515
+Matias Z: más allá de que se ha implementado con ellos. Si él hay o con alguna otra conjunto de Gils.
+
+
+43
+00:05:38.645 --> 00:05:49.164
+Matias Z: Este es un es una muy buena manera de comenzar a ordenarnos en el desarrollo de un agente. Lo que vamos a ver hoy es este.
+
+
+44
+00:05:50.655 --> 00:05:57.834
+Matias Z: Les estoy armando una demo que está corriendo en este momento completa en Chipi.
+
+
+45
+00:05:58.475 --> 00:06:02.985
+Matias Z: la arned justamente utilizando ese Pylie, primero
+
+
+46
+00:06:03.445 --> 00:06:10.864
+Matias Z: contarles que la la implementación de la gente en realidad, es un sistema multiagéntico que utiliza dicho hoy para
+
+
+47
+00:06:11.655 --> 00:06:24.684
+Matias Z: colaborar. Pero la implementación me llevó 20 min. Y ahora les cuento porque el resto del tiempo que fueron básicamente 2 días. Este estuvo
+
+
+48
+00:06:24.995 --> 00:06:31.585
+Matias Z: dedicado, asignado a terminar de configurar los componentes de seguridad y guardados.
+
+
+49
+00:06:32.695 --> 00:06:35.934
+Matias Z: Somos 20 18 19.
+
+
+50
+00:06:36.055 --> 00:06:46.764
+Matias Z: Arrancamos entonces en el detalles también de si el aire
+
+
+51
+00:06:51.735 --> 00:06:55.564
+Matias Z: es que no solamente este tiene soporte para Python.
+
+
+52
+00:06:55.765 --> 00:06:59.385
+Matias Z: también para otros lenguajes de programación para otros. S. D. K,
+
+
+53
+00:07:00.475 --> 00:07:07.684
+Matias Z: Pero les voy mostrando, voy a hacer un poco de prolijo, porque quiero, primero.
+
+
+54
+00:07:08.665 --> 00:07:13.574
+Matias Z: tratar de de comunicar por qué es una buena práctica.
+
+
+55
+00:07:13.935 --> 00:07:22.105
+Matias Z: fundamentalmente cuando están arrancando con una idea de 0, no cuando están prototipando básicamente cuando quieren probar ideas.
+
+
+56
+00:07:24.175 --> 00:07:32.954
+Matias Z: Pero también si él hay, te resuelve la integración. Por ejemplo, con gig Javation Ternan, el Privilent 6. CD, muchas de las cosas que mencionamos
+
+
+57
+00:07:33.275 --> 00:07:36.924
+Matias Z: ya están un poco automatizadas. Tiene mucho sentido
+
+
+58
+00:07:37.125 --> 00:07:43.555
+Matias Z: ¿Saben que la tendencia es no escribir código. Este esencial también describen
+
+
+59
+00:07:43.685 --> 00:07:50.244
+Matias Z: no solo la estructura completa del proyecto, sino que te va a escribir, por ejemplo, si hay que desplegar componentes
+
+
+60
+00:07:50.935 --> 00:07:55.205
+Matias Z: o templates de model árbol que son los barrios políticas.
+
+
+61
+00:07:55.305 --> 00:08:01.194
+Matias Z: Bueno, te escribe los terraforms, te escribe absolutamente todo lo necesario para
+
+
+62
+00:08:01.965 --> 00:08:04.474
+Matias Z: llegar desde ese prototipo a producción.
+
+
+63
+00:08:11.255 --> 00:08:20.745
+Matias Z: Bien, primero eso quedarse con la idea de que simplemente este la propuesta es no necesariamente usar la licencia.
+
+
+64
+00:08:21.135 --> 00:08:25.504
+Matias Z: Sí, está un poco casada con Jess. Y eso es es una.
+
+
+65
+00:08:26.415 --> 00:08:34.505
+Matias Z: Es evidente. No no implementa despliegues para otras. Para otros targets.
+
+
+66
+00:08:34.665 --> 00:08:38.635
+Matias Z: Pero a ver, déjenme ver bien, porque creo que estaban implementando.
+
+
+67
+00:08:39.605 --> 00:08:42.535
+Matias Z: Bueno, después lo lo lo usaremos este
+
+
+68
+00:08:45.775 --> 00:09:02.055
+Matias Z: a ver a dónde podemos mandar nuestra gente con esencialight. Este, de cualquier manera se puede extender. Tiene capacidad como es un frame Opensour, y bastante este accesible se puede extender para agregar las funcionalidades que que nos resulten útiles.
+
+
+69
+00:09:02.855 --> 00:09:05.584
+Matias Z: Básicamente, lo que lo que propone el freelay es
+
+
+70
+00:09:06.235 --> 00:09:10.325
+Matias Z: tener como estructurado un ciclo de vida completo, no
+
+
+71
+00:09:10.885 --> 00:09:26.274
+Matias Z: que empezando directamente. Yo trabajé como Skills para Cloud code. Y empezás con una conversación con Cloud Code literal te va haciendo preguntas para terminar con un archivo de especificación, que es lo primero que deberíamos tener antes de escribir cualquier línea de código.
+
+
+72
+00:09:26.975 --> 00:09:36.525
+Matias Z: este, entonces especificar, generar proyectos, construirlo, evaluarlo, desplegarlo, observarlo, Definir los Gates: no.
+
+
+73
+00:09:41.665 --> 00:09:43.544
+Matias Z: eso es esencial en la vida
+
+
+74
+00:09:50.775 --> 00:09:54.685
+Matias Z: algunas veces me preguntan si la hay
+
+
+75
+00:09:54.785 --> 00:10:08.294
+Matias Z: reemplaza a de K. No, Acá Justamente la idea es esencial. Ahí se construye sobre los Frameworks agénticos. Sí, las Skills. Lo que hacen es, nuevamente
+
+
+76
+00:10:08.945 --> 00:10:17.324
+Matias Z: conocer un conjunto de pasos procedurales que le facilitan al asistente como blanco
+
+
+77
+00:10:18.915 --> 00:10:26.505
+Matias Z: seguir este worklow de manera ordenada que que que propone Scc. Live. Es un poco lo que estuvimos charlando.
+
+
+78
+00:10:26.635 --> 00:10:35.384
+Matias Z: pero se construye sobre los Frameworks o sobre los S. D. K. S. No, solamente de Vaillard
+
+
+79
+00:10:37.245 --> 00:10:39.584
+Matias Z: de los valientes que escriben en voz.
+
+
+80
+00:10:44.935 --> 00:10:49.515
+Matias Z: Bien, Esto lo conocemos, ¿no?
+
+
+81
+00:10:49.925 --> 00:10:57.285
+Matias Z: Este esta suerte de de de Bucle. Lo venimos charlando hace rato.
+
+
+82
+00:10:57.675 --> 00:11:05.075
+Matias Z: Es como tenemos una versión simplificada de todas las etapas que vamos a ver a continuación.
+
+
+83
+00:11:06.815 --> 00:11:14.795
+Matias Z: Son 8 fases del siglo de vida. Por supuesto, es una propuesta. No es necesariamente tenemos que, por ejemplo, yo
+
+
+84
+00:11:15.605 --> 00:11:23.915
+Matias Z: alguna fase la evitemos publicar, porque básicamente publica la gente como una app en seminal. No necesitan acceso.
+
+
+85
+00:11:25.885 --> 00:11:31.105
+Matias Z: pero bueno, es una propuesta, una propuesta, es algo que ayuda ayuda a ordenar
+
+
+86
+00:11:31.535 --> 00:11:34.764
+Matias Z: muchas veces. ¿por dónde empezamos como prototipo?
+
+
+87
+00:11:35.985 --> 00:11:40.035
+Matias Z: Bueno, te ahorra la verdad. Te ahorra un montón de tiempo.
+
+
+88
+00:11:41.365 --> 00:11:48.035
+Matias Z: Entonces, siguiendo un poco este orden. Lo que te propones ciel hay es, en.
+
+
+89
+00:11:48.905 --> 00:11:58.855
+Matias Z: por ejemplo, con la ayuda de Glaucobe, usar estas skills para seguir este hemos una secuencia de pasos
+
+
+90
+00:11:59.035 --> 00:12:02.154
+Matias Z: que vos tenés que ir aprobando para poder pasar el paso siguiente.
+
+
+91
+00:12:02.725 --> 00:12:06.734
+Matias Z: Ahora lo vamos a ver. El primero es especificar
+
+
+92
+00:12:08.545 --> 00:12:22.095
+Matias Z: este paso es muy interesante. Tengo después las conversaciones que tuve con Claude para mostrarles este instala, la ciudad ahí y simplemente le piden al cabo. Quiero un agente que haga tal cosa. Unas características.
+
+
+93
+00:12:22.215 --> 00:12:29.505
+Matias Z: A partir de ahí empieza la conversación. Es interesante porque muchas veces te va a preguntar cosas que no habías ni pensado
+
+
+94
+00:12:29.725 --> 00:12:35.024
+Matias Z: ¿sí? Y son esas cosas que mencionamos siempre las decisiones que tenemos que tomar de diseño antes de empezar a escribir
+
+
+95
+00:12:36.585 --> 00:12:39.255
+Matias Z: como qué restricciones este?
+
+
+96
+00:12:39.495 --> 00:12:47.525
+Matias Z: Queremos que tengan los agentes, cuáles son las métricas de éxito? No Okay este
+
+
+97
+00:12:51.255 --> 00:13:03.614
+Matias Z: una vez que tenemos aprobado. Y ahora les voy a mostrar el cómo está, como quedó el Anego una vez que tenemos aprobado el el Spec, pasamos a generar proyectos. Yo creo que mejor se va a demostrar la verdad.
+
+
+98
+00:13:04.885 --> 00:13:09.115
+Matias Z: Las slides son europeas, el
+
+
+99
+00:13:11.345 --> 00:13:22.874
+Matias Z: pasamos a la etapa. Se llama Scafford, que básicamente va a construir la estructura, el esqueleto, el Weiler Place de de nuestro Co de nuestro proyecto.
+
+
+100
+00:13:22.985 --> 00:13:26.065
+Matias Z: Pero fíjense que son aproximadamente 60 archivos.
+
+
+101
+00:13:26.315 --> 00:13:36.964
+Matias Z: digamos, es un trabajo que en general es aburrido. Uno puede empezar con template, pero Scaffold tiene un montón de parámetros que vamos a ver
+
+
+102
+00:13:37.835 --> 00:13:44.044
+Matias Z: en función de lo que nosotros necesitemos después. La construcción.
+
+
+103
+00:13:44.434 --> 00:14:03.045
+Matias Z: y acá directamente. Este empieza a escribir el código de los agentes, las herramientas si especificamos sanidades, Si especificamos que requerimos alguna topología multigente, si vamos a que también se compone con Ork Strange.
+
+
+104
+00:14:04.525 --> 00:14:10.085
+Matias Z: Acá es interesante porque si eli además contiene en su repositorio un montón de recetas.
+
+
+105
+00:14:10.505 --> 00:14:16.505
+Matias Z: eso está buenísimo, recetas de, digamos, tipo templates para no empezar a
+
+
+106
+00:14:16.695 --> 00:14:26.924
+Matias Z: de 0. No empezar Franscratch, cuando ya hay tantos casos de uso que están implementados, no tiene ningún sentido. Está bueno reutilizar estas recetas que propone.
+
+
+107
+00:14:28.735 --> 00:14:36.244
+Matias Z: Después vamos a pasar que tenemos 1 000 variantes para hacer evaluaciones, no solamente crear casos.
+
+
+108
+00:14:36.355 --> 00:14:43.465
+Matias Z: sino correr evaluaciones, hacer y valgradet que básicamente va a escoriar.
+
+
+109
+00:14:44.045 --> 00:14:47.075
+Matias Z: Vamos a poder comparar 2 evaluaciones.
+
+
+110
+00:14:47.375 --> 00:14:52.105
+Matias Z: Puedo usar una, un usando un L podemos analizar para sacar insights.
+
+
+111
+00:14:52.215 --> 00:15:04.744
+Matias Z: Tiene 17 métricas que vienen incorporadas ya este por defecto, con lo cual podemos empezar a evaluar inmediatamente
+
+
+112
+00:15:05.335 --> 00:15:11.284
+Matias Z: Y algo muy interesante es la posibilidad de sintetizar sintetizar. Es.
+
+
+113
+00:15:11.415 --> 00:15:18.604
+Matias Z: creo que les había comentado. Es esta posibilidad de construir los órdenes de usuario sintético que
+
+
+114
+00:15:18.735 --> 00:15:24.244
+Matias Z: te da la posibilidad de construir casos más complejos, no
+
+
+115
+00:15:24.835 --> 00:15:31.255
+Matias Z: conversaciones multiturno, usuarios con diferentes perfiles más adversariales.
+
+
+116
+00:15:32.085 --> 00:15:36.274
+Matias Z: con cual y fuera de Scout es es muy interesante y tiene
+
+
+117
+00:15:36.515 --> 00:15:38.465
+Matias Z: un uso específico que vamos a dar
+
+
+118
+00:15:42.015 --> 00:15:42.955
+Matias Z: bien.
+
+
+119
+00:15:43.235 --> 00:15:53.565
+Matias Z: Finalmente, y una vez que atravesamos un recuerde que siempre tenemos un gate que este tiene que alcanzarse este para pasar a la etapa de diployd
+
+
+120
+00:15:53.785 --> 00:16:03.934
+Matias Z: Deployd tiene una cantidad infinita también de parámetros para definir de qué manera queremos hacer el diploy. Qué infraestructura con qué identidad
+
+
+121
+00:16:10.755 --> 00:16:20.354
+Matias Z: Salteamos París? Porque es lo que le comentaba hace un ratito y la última e interesante es observar, observar es una vez más
+
+
+122
+00:16:23.015 --> 00:16:25.045
+Matias Z: una de las
+
+
+123
+00:16:25.375 --> 00:16:36.255
+Matias Z: claves para para hacer un gobernanza. No hay gobernanza si si no hay este análisis de de tráfico en tiempo real? Bueno.
+
+
+124
+00:16:36.665 --> 00:16:50.705
+Matias Z: una de las cosas que hace A. S. N. C, Lis, Es directamente insertar, por ejemplo, en nuestra gente un plugin que directamente utiliza. No sé si conocen Bitwill y Analytics para
+
+
+125
+00:16:50.785 --> 00:17:04.494
+Matias Z: y para los datos. Este del comportamiento genético, pero es relativamente nuevo. Y entre Cloud, trades y Big Wadry lo que hacemos es construir o reconstruir, mejor dicho.
+
+
+126
+00:17:04.845 --> 00:17:09.015
+Matias Z: algún incidente concreto que queramos este analizar
+
+
+127
+00:17:09.495 --> 00:17:15.485
+Matias Z: hoy. Vamos a ver justamente eso. Cómo cómo se pueden ver los 2 o 3 planos de razonabilidad que podemos utilizar.
+
+
+128
+00:17:16.225 --> 00:17:19.634
+Matias Z: Todo eso se hace sin escribir una línea de código.
+
+
+129
+00:17:19.775 --> 00:17:25.735
+Matias Z: Para empezar, no está mal. Me parece que es una forma interesante de empezar a a probar ideas ¿no?
+
+
+130
+00:17:26.465 --> 00:17:29.245
+Matias Z: Y si no quieren desplegar, incluso pueden terminar
+
+
+131
+00:17:29.405 --> 00:17:31.275
+Matias Z: en la fase previa del diploy
+
+
+132
+00:17:31.515 --> 00:17:37.535
+Matias Z: y probar sus ideas directamente de manera local. Evaluar sí vale
+
+
+133
+00:17:38.395 --> 00:17:44.564
+Matias Z: y no entrar en la complejidad de hacer el diploy y entrar en gastos de infraestructura.
+
+
+134
+00:17:46.935 --> 00:17:56.684
+Matias Z: Bien, otra cosa que me interesaba mostrarles de por qué tenemos un poco. Las recomendaciones
+
+
+135
+00:18:00.555 --> 00:18:03.635
+Matias Z: usen la tecnología que usen, no arranquen de 0 con
+
+
+136
+00:18:03.845 --> 00:18:08.585
+Matias Z: con sus ideas, con sus si están prototipados, si tienen este.
+
+
+137
+00:18:09.055 --> 00:18:14.794
+Matias Z: ¿qué sé yo al alguna idea de producto y quieren prototipar rápido.
+
+
+138
+00:18:15.635 --> 00:18:24.164
+Matias Z: Bueno, arrancar el cielo no tiene como aquellos arquetipos que vimos alguna vez. Recuerdan que en general son estructuras probadas. Este
+
+
+139
+00:18:26.825 --> 00:18:31.445
+Matias Z: si la y te ofrece también casos de uso conocidos.
+
+
+140
+00:18:32.645 --> 00:18:43.105
+Matias Z: de los cuales podrías empezar a trabajar siempre y cuando nos venda tu caso de uso. Y simplemente le decís que utilice como ejemplo alguno de estos casos de curso.
+
+
+141
+00:18:50.575 --> 00:18:51.485
+Matias Z: Okay.
+
+
+142
+00:18:52.325 --> 00:18:55.065
+Matias Z: Me quedé con la duda de si.
+
+
+143
+00:18:56.395 --> 00:19:00.335
+Matias Z: Bueno, acá ven que se puede integrar formar el baile con lister actions.
+
+
+144
+00:19:05.035 --> 00:19:09.735
+Matias Z: Tiene una enorme cantidad. Cada comando tiene una cantidad de parámetros
+
+
+145
+00:19:10.285 --> 00:19:13.654
+Matias Z: gigante. En fin, cada vez son más.
+
+
+146
+00:19:15.555 --> 00:19:23.014
+Matias Z: Por eso la verdad que que corralo como como Gil de Cloud me resuelven un montón de problemas.
+
+
+147
+00:19:23.305 --> 00:19:30.864
+Matias Z: En bien. Entonces, habiendo hecho esta introducción, así la hay una vez más.
+
+
+148
+00:19:31.815 --> 00:19:41.124
+Matias Z: La idea es simplemente contarles que existen herramientas para prototipar rápido. No es necesario que sea así. Light.
+
+
+149
+00:19:43.955 --> 00:19:46.525
+Matias Z: un poco. La idea era y.
+
+
+150
+00:19:46.585 --> 00:19:51.414
+Juan Franco Echeverria: Perdón ahí. Cuáles son las otras? Digamos, no habrá música, pero no.
+
+
+151
+00:19:53.545 --> 00:19:54.125
+Matias Z: No.
+
+
+152
+00:19:55.105 --> 00:19:55.655
+Matias Z: Juan, el.
+
+
+153
+00:19:55.655 --> 00:19:57.474
+Juan Franco Echeverria: Alguna otra magia que sé del estilo.
+
+
+154
+00:19:58.775 --> 00:20:00.435
+Matias Z: Los amigos.
+
+
+155
+00:20:01.255 --> 00:20:01.895
+Juan Franco Echeverria: Sí.
+
+
+156
+00:20:02.395 --> 00:20:02.974
+Matias Z: Sí, no te escuché.
+
+
+157
+00:20:02.975 --> 00:20:10.555
+Juan Franco Echeverria: Bueno, perdón, tú dijiste que es incierta. Es una de las opciones que podemos utilizar.
+
+
+158
+00:20:11.125 --> 00:20:21.085
+Juan Franco Echeverria: No sé si nombramos en algún momento cuales son las otras opciones, o si buscamos y julianamos sobre eso.
+
+
+159
+00:20:21.975 --> 00:20:30.845
+Matias Z: Ah, perfecto. Honestamente, yo sólo me animo a probar a a recomendar esta, porque es la que conozco.
+
+
+160
+00:20:31.745 --> 00:20:35.965
+Matias Z: Te tengo que decir esto. Sé que hay otras, pero sinceramente, no.
+
+
+161
+00:20:36.105 --> 00:20:41.895
+Matias Z: no las conozco. No, no las usé en realidad este, así que no
+
+
+162
+00:20:42.685 --> 00:20:49.415
+Matias Z: prefiero quedarme con con esto, les puedo responder preguntas más, entonces.
+
+
+163
+00:20:49.415 --> 00:20:55.455
+Juan Franco Echeverria: La frase hemos, digamos, es igual a.
+
+
+164
+00:20:55.455 --> 00:20:59.685
+Matias Z: Todo, no, no.
+
+
+165
+00:21:00.615 --> 00:21:06.145
+Matias Z: De hecho, si querés podemos buscar alternativas, no hay ningún problema.
+
+
+166
+00:21:06.395 --> 00:21:24.514
+Matias Z: Digamos que el el la, el objetivo de del encuentro de hoy no es hablar de intensidad, y por eso lo pasé rápido, sino contarles cómo armé. La debo que que vamos a ver, vamos a estar viendo y nada contarles un poco la cómo me fue la experiencia, no
+
+
+167
+00:21:25.305 --> 00:21:34.534
+Matias Z: como construir. La gente me llevó 20 min y después implementar seguridad y gobernanza. Me llevó la mayor parte del tiempo.
+
+
+168
+00:21:34.815 --> 00:21:38.185
+Matias Z: pero si quieres que busquemos alternativas, no hay ningún problema.
+
+
+169
+00:21:39.895 --> 00:21:42.124
+Juan Franco Echeverria: No hay ningún problema.
+
+
+170
+00:21:43.575 --> 00:21:46.765
+Matias Z: Gracias. ¿hay alguna mano levantada por ahí? ¿no?
+
+
+171
+00:21:51.155 --> 00:21:52.105
+Matias Z: Bien.
+
+
+172
+00:21:55.405 --> 00:22:04.474
+Matias Z: Justamente Acá está un poco la respuesta. Ponía a tu consulta, que es el valor, no no estaría en la de los
+
+
+173
+00:22:04.645 --> 00:22:05.975
+Matias Z: en la herramienta.
+
+
+174
+00:22:06.735 --> 00:22:16.794
+Matias Z: sino en el ciclo de desarrollo que, digamos, La idea es mostrar un un ciclo de desarrollo en Wheel, no como para intentar
+
+
+175
+00:22:17.645 --> 00:22:32.695
+Matias Z: integrar todas las ideas que fuimos viendo y mostrar cómo se pueden implementar. Aunque las hayamos visto con un poquito más de detalle, se pueden implementar por asistencia. No tenemos que escribir de 0 las cosas
+
+
+176
+00:22:33.125 --> 00:22:42.195
+Matias Z: en y básicamente, la conexión con la gobernanza tiene que ver, bueno, justamente con la posibilidad de implementar
+
+
+177
+00:22:42.675 --> 00:22:46.775
+Matias Z: muy fácilmente experimentos repetibles.
+
+
+178
+00:22:46.965 --> 00:22:55.915
+Matias Z: Va las evaluaciones offline, la creación del del del gate, la vinculación.
+
+
+179
+00:22:56.275 --> 00:23:08.574
+Matias Z: o sea, la manera de registrarlo en registry, la manera de Cuando José diployd. Si el I, por ejemplo, te te automatiza la asignación de una identidad spice, como habíamos charlado en otras redes.
+
+
+180
+00:23:08.685 --> 00:23:15.265
+Matias Z: El by Ning con los games es simplemente una forma de mostrar eso rápidamente.
+
+
+181
+00:23:17.485 --> 00:23:22.395
+Matias Z: Okay, listo.
+
+
+182
+00:23:31.675 --> 00:23:33.025
+Matias Z: no más que eso.
+
+
+183
+00:23:33.345 --> 00:23:39.694
+Matias Z: Si Si tienen dudas, la la la documentación está muy buena. De hecho.
+
+
+184
+00:23:39.875 --> 00:23:54.115
+Matias Z: creo que les había comentado. Hay un Skill directamente que te permite acceder a la documentación pensada, cambios muy rápidos. Y la verdad que si no Cloud Cloud en mi caso, se confunde bastante entre versiones
+
+
+185
+00:23:54.245 --> 00:24:02.284
+Matias Z: el cuando le das el acceso a Skills, la verdad, que resuelve todo mucho más rápido.
+
+
+186
+00:24:06.255 --> 00:24:10.355
+Matias Z: Y vamos a comenzar entonces con
+
+
+187
+00:24:12.615 --> 00:24:20.284
+Matias Z: la demo de hoy. La demo es es un poco este un experimento. Para intentar mostrar todo lo que vimos.
+
+
+188
+00:24:21.985 --> 00:24:24.275
+Matias Z: tengo que hacer un disclaimer, que es
+
+
+189
+00:24:24.765 --> 00:24:29.215
+Matias Z: que está un poco. Es working flores. Sí,
+
+
+190
+00:24:34.655 --> 00:24:35.525
+Matias Z: bien.
+
+
+191
+00:24:38.345 --> 00:24:50.884
+Matias Z: Vamos a arrancar. Entonces, genial, insisto, la demo es working progress. Tiene alguna desplejidades.
+
+
+192
+00:24:51.325 --> 00:24:57.054
+Matias Z: pero la idea es ir avanzando de a poquito sumándole algunas cositas más. Pero va a mostrar
+
+
+193
+00:24:57.585 --> 00:25:07.215
+Matias Z: cómo implementamos los Airways, cómo implementamos las políticas, cómo se mira el registro, cómo se asignan templates de modelar armon
+
+
+194
+00:25:07.715 --> 00:25:10.225
+Matias Z: a esos héroes, en
+
+
+195
+00:25:11.625 --> 00:25:20.145
+Matias Z: cómo vamos mejorando la gente con con las repeticiones, ¿Cómo recuperamos trazas de producción para construir casos de evaluación.
+
+
+196
+00:25:20.265 --> 00:25:26.974
+Matias Z: La idea es ver todo el proceso completo, incluyendo lo que tiene que ver con seguridad de gobernar.
+
+
+197
+00:25:28.255 --> 00:25:34.995
+Matias Z: Por cierto, algunas cuestiones de seguridad y gobernanza se resuelven con otros Skills de de Google Cloud.
+
+
+198
+00:25:35.525 --> 00:25:41.745
+Matias Z: Hay un plugin desectrities que está muy Bueno, también este superrecomendado.
+
+
+199
+00:25:44.415 --> 00:25:46.364
+Matias Z: Bueno, entonces
+
+
+200
+00:25:55.185 --> 00:25:56.235
+Matias Z: vamos a ver.
+
+
+201
+00:25:59.435 --> 00:26:11.325
+Matias Z: Y el vamos a empezar por acá mejor por acá si me permiten, Ok.
+
+
+202
+00:26:11.905 --> 00:26:23.025
+Matias Z: lo que vamos a ver hoy es una suerte de de sistema multiagéntico jerárquico.
+
+
+203
+00:26:23.255 --> 00:26:36.834
+Matias Z: donde un coordinador se comunica con 2 especialistas que descubre de manera dinámica, o sea, en en tiempos de ejecución, el coordinador no tiene absolutamente ningún endpoint, ningún
+
+
+204
+00:26:36.935 --> 00:26:44.325
+Matias Z: ninguna identidad harcodeada, o sea, es una de las características de del régimen. No vamos a cuadrar el regist para
+
+
+205
+00:26:44.485 --> 00:26:52.055
+Matias Z: saber qué especialistas existen, por ejemplo, nuestro proyecto, que pueden resolver cuestiones específicas. Eso lo lo puedo preguntar al coordinador.
+
+
+206
+00:26:52.165 --> 00:27:01.734
+Matias Z: entonces lo que tenemos son 3. Básicamente 3 agentes. El caso es relativamente sencillo. Este Imagínense que un operador de
+
+
+207
+00:27:01.925 --> 00:27:09.525
+Matias Z: de un de un sistema, este de una arquitectura, por ejemplo, quisiera consultar
+
+
+208
+00:27:09.645 --> 00:27:26.265
+Matias Z: por algún error que está sucediendo, un incidente que está sucediendo. Entonces el coordinador. Lo que hace es pedirle al agente especialista que hace una suerte Analytics para tratar de correlacionar trazas los eventos, Este.
+
+
+209
+00:27:26.525 --> 00:27:36.975
+Matias Z: devolver un diagnóstico y después otro agente de comunicación, lo que hace es redactar con evidencias concretas que
+
+
+210
+00:27:37.475 --> 00:27:41.365
+Matias Z: mensaje para devolver, por ejemplo, a los usuarios
+
+
+211
+00:27:41.495 --> 00:27:48.105
+Matias Z: Nada muy sencillo. La idea no es enfocarse en el caso de socio, sino en todo lo que nos rodea no
+
+
+212
+00:27:48.535 --> 00:27:51.014
+Matias Z: están desplegados, como digo, en este momento.
+
+
+213
+00:27:51.765 --> 00:27:55.275
+Matias Z: Juntos forman este sistema de respuestas a incidentes.
+
+
+214
+00:27:56.225 --> 00:28:05.394
+Matias Z: Vamos a hacerle preguntas en vivo, vamos a ver cómo contestan con datos reales. Y la idea es ir abriendo cada capa de de la arquitectura.
+
+
+215
+00:28:05.605 --> 00:28:08.375
+Matias Z: El sistema de nuevo es la excusa honestamente.
+
+
+216
+00:28:11.555 --> 00:28:21.814
+Matias Z: Y repito: por ahí esta idea La yo creo que lo que tendríamos que tratar de enfocarnos en este cuento es en 2 cosas. Primero, el ciclo de vida
+
+
+217
+00:28:22.405 --> 00:28:31.875
+Matias Z: de construir completamente una gente para producción. Esas 8 fases no con comandos, artefactos concretos.
+
+
+218
+00:28:32.145 --> 00:28:34.144
+Matias Z: o sea, no una metodología abstracta.
+
+
+219
+00:28:34.415 --> 00:28:38.565
+Matias Z: Y la segunda tiene que ver con el mapa de gobernanza. No habíamos hablado un poco
+
+
+220
+00:28:39.055 --> 00:28:43.044
+Matias Z: y Ahora, la idea es ver dónde vive esta identidad
+
+
+221
+00:28:43.245 --> 00:28:50.645
+Matias Z: agenda donde vive el control de red en un despliegue real en
+
+
+222
+00:28:51.205 --> 00:29:00.584
+Matias Z: donde vive justamente el filtrado de contenido. Estos Garronels ahora ya como infraestructura, no como por parte del código.
+
+
+223
+00:29:01.685 --> 00:29:04.904
+Matias Z: ¿por qué todo esto pasa de infraestructura por varios motivos. Primero.
+
+
+224
+00:29:05.115 --> 00:29:14.774
+Matias Z: habíamos hablado. La idea de descentralizar ciertas cosas. Nos permite reutilizar, Nos permite gobernar, Nos permite hacer un forcement.
+
+
+225
+00:29:15.705 --> 00:29:20.455
+Matias Z: digamos, filtrar contenido tiene muchas veces que ver con decisiones de
+
+
+226
+00:29:21.205 --> 00:29:24.674
+Matias Z: requisitos de cumpleaños o tiene que ver con decisiones del negocio.
+
+
+227
+00:29:25.055 --> 00:29:29.704
+Matias Z: Empezamos a ver dónde vive justamente este y que filtramos
+
+
+228
+00:29:31.205 --> 00:29:36.485
+Matias Z: cómo le damos permisos con Scope limitados a los especialistas. Es fundamental
+
+
+229
+00:29:36.825 --> 00:29:46.565
+Matias Z: este el principio de menor privilegio. Se acuerdan. Es 1 de los principios que nos permite construir el siglo Trust en las arquitecturas de confianza 0.
+
+
+230
+00:29:47.015 --> 00:29:51.485
+Matias Z: Vamos a empezar a ver estas ideas ya en una
+
+
+231
+00:29:51.825 --> 00:29:54.695
+Matias Z: construcción real, en una infraestructura real. No
+
+
+232
+00:29:55.155 --> 00:29:59.695
+Matias Z: son básicamente como 4 lugares distintos, con mecanismos distintos.
+
+
+233
+00:29:59.835 --> 00:30:02.685
+Matias Z: y la idea es intentar no confundirnos.
+
+
+234
+00:30:04.865 --> 00:30:10.174
+Matias Z: porque confundirnos es un poco. La la mayoría de las veces tiene que ver con este esta
+
+
+235
+00:30:10.485 --> 00:30:16.195
+Matias Z: confusión entre diferentes mecanismos tiene que ver con diseñar mal la arquitectura. No.
+
+
+236
+00:30:16.545 --> 00:30:21.125
+Matias Z: la idea es este desacoplar justamente que resuelve cada mecanismo
+
+
+237
+00:30:26.465 --> 00:30:34.025
+Matias Z: a ver si vuelvo a tubituki.
+
+
+238
+00:30:35.494 --> 00:30:37.005
+Matias Z: Yo creo que ahora sí.
+
+
+239
+00:30:40.895 --> 00:30:42.145
+Matias Z: Y
+
+
+240
+00:30:46.715 --> 00:30:48.335
+Matias Z: podemos ver un poco esto.
+
+
+241
+00:30:53.355 --> 00:30:56.304
+Matias Z: Cada cajita de estas es 1 de los agentes.
+
+
+242
+00:30:57.284 --> 00:30:58.045
+Matias Z: Mhm.
+
+
+243
+00:31:00.244 --> 00:31:02.544
+Matias Z: Cada una de ellas.
+
+
+244
+00:31:03.835 --> 00:31:08.484
+Matias Z: Fíjense que tiene un poco su objetivo y abajo en rojo.
+
+
+245
+00:31:10.435 --> 00:31:16.164
+Matias Z: tiene algo así como su perfil de riesgo, que es este lo que justamente después lo va a indicar.
+
+
+246
+00:31:16.375 --> 00:31:21.605
+Matias Z: Qué clase de controles deberíamos implementar para cada 1 de estos agentes.
+
+
+247
+00:31:24.935 --> 00:31:30.575
+Matias Z: por ejemplo, entrada y salida al exterior Acá está nuestro perímetro.
+
+
+248
+00:31:31.055 --> 00:31:38.535
+Matias Z: Vamos a después ver por qué los vendedores están puestos de esta manera, porque puede ser un poco confusos al principio.
+
+
+249
+00:31:38.785 --> 00:31:50.525
+Matias Z: Bueno, bien, quienes escriben la telemetría, que son los 3, por supuesto, pero algunos leen para responder esas preguntas.
+
+
+250
+00:31:51.225 --> 00:31:55.144
+Matias Z: Vamos a ver cómo implementamos el Chue.
+
+
+251
+00:31:55.495 --> 00:32:04.225
+Matias Z: No hablamos de Etlou, No sé si todos tienen alguna idea o necesitan alguna introducción al protocolo.
+
+
+252
+00:32:08.745 --> 00:32:11.954
+Mariano Mondani: Si hacemos una intro breve, está bueno, a lo mejor para mí.
+
+
+253
+00:32:12.195 --> 00:32:13.495
+Matias Z: Sí, ¿Cómo no.
+
+
+254
+00:32:14.285 --> 00:32:21.404
+Matias Z: Por supuesto, en a ver si encuentro rápido.
+
+
+255
+00:32:29.655 --> 00:32:33.275
+Matias Z: Bueno en
+
+
+256
+00:32:37.075 --> 00:32:44.465
+Matias Z: a ver la intro rápido, sería la siguiente. Para mí, este en los últimos
+
+
+257
+00:32:45.625 --> 00:32:53.335
+Matias Z: creo que 18 meses, este hasta hace una semana que se agregó el último protocolo.
+
+
+258
+00:32:53.795 --> 00:33:01.565
+Matias Z: lo que sucedió con el sustrato de interoperabilidad agenda es que convergió.
+
+
+259
+00:33:01.705 --> 00:33:08.854
+Matias Z: Sí, había un montón de protocolos antes de que sucedieran un poco esta convergencia a
+
+
+260
+00:33:09.115 --> 00:33:17.695
+Matias Z: solamente 2 o 3 protocolos que se están estandarizando si quieren, de la misma forma que
+
+
+261
+00:33:18.045 --> 00:33:28.825
+Matias Z: en los comienzos de Internet había un montón de protocolos este hasta que finalmente el Stack Tsp I B se se propuso como como el Stack estándar.
+
+
+262
+00:33:29.025 --> 00:33:34.895
+Matias Z: Lo que sucedió fue que en C, P. N, C, P. Recuerda que era este
+
+
+263
+00:33:35.395 --> 00:33:39.915
+Matias Z: un protocolo que nos permitía interoperabilidad vertical, o sea, con otras
+
+
+264
+00:33:40.045 --> 00:33:45.945
+Matias Z: herramientas. Y ahí nos permite interoperabilidad horizontal entre agentes.
+
+
+265
+00:33:48.125 --> 00:33:56.675
+Matias Z: Básicamente, el hecho es un estándar. Es un protocolo, y lo que resuelve son las siguientes cuestiones.
+
+
+266
+00:33:56.845 --> 00:34:01.675
+Matias Z: Primero, el Discovery, mediante algo llamado es el Card.
+
+
+267
+00:34:03.155 --> 00:34:07.614
+Matias Z: En cada agente que se quiere exponer este
+
+
+268
+00:34:09.155 --> 00:34:18.105
+Matias Z: mediante este protocolo. Para ser, encontrado, tiene que implementar un Ejem Kart. El S indicar básicamente es una suerte de manifiesto
+
+
+269
+00:34:18.425 --> 00:34:21.724
+Matias Z: donde describe sus capacidades.
+
+
+270
+00:34:22.015 --> 00:34:33.315
+Matias Z: describen sus opciones de autorización sus opciones de de de comunicación de transporte. Hecho Ate puede viajar en
+
+
+271
+00:34:33.855 --> 00:34:37.705
+Matias Z: sobre diferentes protocolos de más bajo nivel.
+
+
+272
+00:34:39.225 --> 00:34:41.705
+Matias Z: No No vale la pena entrar acá en estos detalles.
+
+
+273
+00:34:41.825 --> 00:34:57.395
+Matias Z: pero básicamente tenemos diferentes formas de de utilizar It a sobre distintos protocolos. Y lo que hacen ellos Edgar es simplemente exponer sus capacidades, sus limitaciones, sus exigencias de autorización, autenticación.
+
+
+274
+00:34:58.175 --> 00:35:05.664
+Matias Z: Entonces, cuando registramos un agente, el resto sería
+
+
+275
+00:35:06.805 --> 00:35:08.334
+Matias Z: que a ver si lo tengo de alto.
+
+
+276
+00:35:09.755 --> 00:35:18.814
+Matias Z: Ahora lo hago cuando registramos un agente que expone ale en el resistry.
+
+
+277
+00:35:19.035 --> 00:35:23.424
+Matias Z: Lo que sucede es que si otro agente hace una quarelli preguntando.
+
+
+278
+00:35:24.325 --> 00:35:42.945
+Matias Z: por por ejemplo, un agente con determinadas capacidades. Bueno, se devuelve la lista de agentes, hecho, ¡ay, o sea, de de de especialistas que tienen esas capacidades. El Registry puede devolver justamente la lista de agentes para que sean descubiertos en en tiempo de ejecución.
+
+
+279
+00:35:45.165 --> 00:35:55.254
+Matias Z: Lo interesante también es que etchelo ahí te permite comunicarte no solo con gentes que estén dentro de tu proyecto. Por ejemplo. C, C, P: No necesariamente tienes que tenerlos todos en tu proyecto.
+
+
+280
+00:35:55.525 --> 00:36:06.865
+Matias Z: Podrían estar en otros proyectos. Podrían estar en otras claves en otras nubes podrían estar corriendo comprando.
+
+
+281
+00:36:07.655 --> 00:36:14.025
+Matias Z: Este, O sea, es una suerte de
+
+
+282
+00:36:14.885 --> 00:36:26.005
+Matias Z: junto con el último protocolo que adoptó la Linux Foundation, que es un poco la organización que se está encargando de gestionar este de gobernar
+
+
+283
+00:36:26.895 --> 00:36:41.255
+Matias Z: y que, por suerte, está este pudiendo incluir todos estos protocolos como un stack. Una suerte de Internet de agentes no es la manera. Tenemos un protocolo para descubrir un protocolo para comunicarnos.
+
+
+284
+00:36:43.215 --> 00:36:49.904
+Matias Z: y esto se hace sin que la gente que está del otro lado tenga que ver detalles del que invoca
+
+
+285
+00:36:50.205 --> 00:36:50.995
+Matias Z: es
+
+
+286
+00:36:51.565 --> 00:37:00.314
+Matias Z: básicamente un protocolo de comunicación entre agentes. De cualquier manera. Ahora, en la demo vamos a ver un poquito de como se implementa
+
+
+287
+00:37:01.955 --> 00:37:07.555
+Matias Z: más o menos. Creo, Mariano si no tengo una, unos slides, pero
+
+
+288
+00:37:09.695 --> 00:37:15.945
+Matias Z: lo que vamos a hacer es verlo en detalle. Cuando veamos sistemas multi agentes, si Te parece
+
+
+289
+00:37:22.595 --> 00:37:31.585
+Matias Z: Okay bien dispositivo Tres: Entonces, siguiendo con la demo
+
+
+290
+00:37:32.845 --> 00:37:42.104
+Matias Z: pensemos primero el caso de uso un cachito, un sistema de respuesta a incidentes. En nuestro caso va a tener que hacer 3 cosas: entender qué pasó, primero, a
+
+
+291
+00:37:45.535 --> 00:37:51.135
+Matias Z: decidir qué comunicar y coordinar ambas acciones y con todos los controles necesarios.
+
+
+292
+00:37:51.575 --> 00:37:58.865
+Matias Z: La decisión de diseño más importante es de donde salen los datos que usamos para hacer Analytics. No
+
+
+293
+00:37:59.105 --> 00:38:01.694
+Matias Z: lo que vamos a hacer en este caso es
+
+
+294
+00:38:01.825 --> 00:38:06.244
+Matias Z: que el sistema investigue su propia telemetría. La demo
+
+
+295
+00:38:06.955 --> 00:38:18.324
+Matias Z: final va a permitir que este escuadrón pueda diagnosticar problemas de otros agentes. Un poco es la es la idea de automatizar
+
+
+296
+00:38:18.845 --> 00:38:23.645
+Matias Z: el análisis de incidentes de manera agente. Se entiende.
+
+
+297
+00:38:25.215 --> 00:38:35.764
+Matias Z: o sea, el objetivo final es que este joven pueda diagnosticar problemas de otro agente. Esto existe en la industria. Es un caso de uso que que está empezando a darse.
+
+
+298
+00:38:36.055 --> 00:38:44.624
+Matias Z: De hecho, se suele disparar cuando algún otro agente cruza algún umbral de alguna métrica peligrosa.
+
+
+299
+00:38:46.865 --> 00:38:55.044
+Matias Z: con lo cual muchas veces se dispara la consulta de un usuario, sino porque automáticamente descubre que la gente está fallando
+
+
+300
+00:38:55.895 --> 00:38:56.745
+Matias Z: bien.
+
+
+301
+00:39:00.005 --> 00:39:03.464
+Pablo Esteban Risso: Ese matias es el agente evaluador que habíamos dicho.
+
+
+302
+00:39:04.205 --> 00:39:06.725
+Matias Z: Sí,
+
+
+303
+00:39:08.515 --> 00:39:23.984
+Matias Z: Es por A por ahora. Es un mutante. No, no llegué a implementar toda la toda la demo, pero por ahora es simplemente como si el escuadrón que hace la evaluación de incidentes mirando telemetría, sí,
+
+
+304
+00:39:24.605 --> 00:39:29.834
+Matias Z: pero lo lo raro es que por ahora solo se autodiagnostica.
+
+
+305
+00:39:30.245 --> 00:39:36.334
+Matias Z: Sí, este a anoche. Iba a empezar a escribir este la demo completa, pero la verdad que
+
+
+306
+00:39:36.635 --> 00:39:42.304
+Matias Z: está estuvo bien. Hasta ahí voy a seguir trabajando para que lo vean
+
+
+307
+00:39:42.585 --> 00:39:56.605
+Matias Z: terminado de nuevo, porque ya hay plataformas que hacen exactamente. Esto es algo que va a venir como hay plataformas que hacen retwinning. No habíamos hablado de estos escuadrones, agentes que atacan
+
+
+308
+00:39:57.765 --> 00:40:04.144
+Matias Z: sus agentes en producción para intentar encontrar vulnerabilidades. Bueno.
+
+
+309
+00:40:04.415 --> 00:40:18.624
+Matias Z: poco esta idea de empezar a delegar estas responsabilidades que antes realizaban por ahí humanos, equipos humanos, a equipos génticos, Porque por la velocidad de la que hablamos por la escala.
+
+
+310
+00:40:22.025 --> 00:40:26.344
+Matias Z: bien, ¿cómo va a analizar el incidente? Bueno.
+
+
+311
+00:40:26.465 --> 00:40:41.755
+Matias Z: va a mirar varios componentes de la infraestructura va a mirar el Cloud login cloud, trades y vamos a usar Bitcoin y analytics esta nueva funcionalidad que son tablas que van guardando el comportamiento de los agentes
+
+
+312
+00:40:44.175 --> 00:40:51.025
+Matias Z: va a correlacionar, va a hacer algo de analítics y va a devolver evidencia de cuál puede ser el diagnóstico.
+
+
+313
+00:40:59.255 --> 00:41:00.775
+Matias Z: Hasta acá. Vamos Bien.
+
+
+314
+00:41:04.315 --> 00:41:04.945
+Mariano Mondani: Sí, Sí.
+
+
+315
+00:41:04.945 --> 00:41:18.385
+Matias Z: El el agente coordinador va entonces recibe la consulta porque por ahora lo que tenemos es un usuario que pregunta: Sí, esto está andando mal. Hace 2 h que tal servicio no me responde.
+
+
+316
+00:41:18.605 --> 00:41:22.094
+Matias Z: Este usuario, que podría ser un operador, no un de uso
+
+
+317
+00:41:22.325 --> 00:41:26.264
+Matias Z: le va a consultar al al al coordinador.
+
+
+318
+00:41:27.365 --> 00:41:34.225
+Matias Z: El coordinador invoca a los especialistas que descubren en tiempo de ejecución. Lo bueno de eso es que
+
+
+319
+00:41:34.615 --> 00:41:43.685
+Matias Z: podemos ir cambiando de especialistas. Vamos a ir agregando especialistas. Los especialistas pueden ser construidos por otros equipos, no por otros departamentos de de la compañía
+
+
+320
+00:41:44.355 --> 00:41:50.055
+Matias Z: este y va a componer la respuesta final. Ahí no hay mucha, mucho misterio.
+
+
+321
+00:41:51.295 --> 00:41:59.044
+Matias Z: Después tenemos un una gente que hace la correlación, lee toda la telemetría encuentra el patrón de la falla
+
+
+322
+00:41:59.655 --> 00:42:02.535
+Matias Z: y también se la devuelve al coordinador. El coordinador después
+
+
+323
+00:42:02.645 --> 00:42:08.525
+Matias Z: habla con el agente de comunicación, que es el que tiene que redactar el mensaje hacia el cliente que hizo la consulta.
+
+
+324
+00:42:12.355 --> 00:42:16.925
+Matias Z: Acá los los 3 riesgos que
+
+
+325
+00:42:17.745 --> 00:42:24.755
+Matias Z: que introducen cada 1 de estos agentes son de naturaleza distinta. No se dice que
+
+
+326
+00:42:25.195 --> 00:42:30.635
+Matias Z: el coordinador que entra y salida al mundo real en
+
+
+327
+00:42:31.065 --> 00:42:41.565
+Matias Z: el de correlación tiene acceso, por ejemplo, al cuello a componentes internos de la Infa y el y el de comunicación tiene salida de contenido, entonces vamos a tener que poner controles específicos para cada 1 de ellos.
+
+
+328
+00:42:42.945 --> 00:42:55.355
+Matias Z: Entonces cada 1 se gobierna con un mecanismo distinto, como dijimos antes, este y esa correspondencia es un poco el esqueleto del bloque de gobernanza que me gustaría para
+
+
+329
+00:42:55.745 --> 00:43:01.685
+Matias Z: mostrar un poco hoy un modelo, Sí,
+
+
+330
+00:43:05.905 --> 00:43:15.615
+Matias Z: una decisión importante es y un poquito forzada, para ser honesto, es que despliegue 3 agentes
+
+
+331
+00:43:16.505 --> 00:43:25.414
+Matias Z: separados en servicios separados y no 3 sub agentes Como veníamos estudiando. ¿se acuerdan cuando armábamos esos objetivos.
+
+
+332
+00:43:29.295 --> 00:43:35.095
+Matias Z: En aquel caso, esos agentes corrían, por ejemplo, en el mismo proceso en la misma máquina virtual.
+
+
+333
+00:43:36.095 --> 00:43:39.714
+Matias Z: Bueno, en este caso son 3 servicios por separado.
+
+
+334
+00:43:40.605 --> 00:43:47.395
+Matias Z: y ellos tienen implicancias. No, cada 1 tiene su propia identidad criptográfica. Eso es interesante porque podemos hacer este
+
+
+335
+00:43:47.735 --> 00:43:49.755
+Matias Z: una inspección mucho más granular.
+
+
+336
+00:43:50.625 --> 00:43:55.815
+Matias Z: Tiene su propio ciclo de despliegue y su propia política de red es, un digamos.
+
+
+337
+00:43:56.725 --> 00:44:04.824
+Matias Z: complejiza un poco la historia, pero nos da justamente el objeto de estudio para la gobernanza. Por eso la decisión de esa topología
+
+
+338
+00:44:05.125 --> 00:44:06.315
+Matias Z: en
+
+
+339
+00:44:10.305 --> 00:44:19.995
+Matias Z: bien, ¿qué preguntas tienen de esta de esta arquitectura de muy alto nivel que estamos viendo
+
+
+340
+00:44:21.385 --> 00:44:23.594
+Matias Z: qué qué eran de los gatewales, por ejemplo.
+
+
+341
+00:44:34.875 --> 00:44:39.514
+Matias Z: después lo vamos a ver en detalle, pero a primera vista
+
+
+342
+00:44:43.815 --> 00:44:51.935
+Matias Z: no notas nada a ver, se acuerda que habíamos hablado cuando vimos de un
+
+
+343
+00:44:53.175 --> 00:45:02.695
+Matias Z: cuando estudiamos más conceptualmente este la idea de héroes que eran un poco el perímetro, no de de nuestra arquitectura.
+
+
+344
+00:45:06.875 --> 00:45:10.235
+Matias Z: Vamos a ver que esa es una
+
+
+345
+00:45:10.705 --> 00:45:16.115
+Matias Z: es una idea. Este simplificada de lo que es un Gameway en realidad.
+
+
+346
+00:45:18.165 --> 00:45:21.385
+Matias Z: Y vamos a ver que en realidad
+
+
+347
+00:45:21.615 --> 00:45:27.085
+Matias Z: no es que definen exactamente el perímetro, sino que
+
+
+348
+00:45:27.245 --> 00:45:32.654
+Matias Z: son Bak, son básicamente como proxies que analizan datos
+
+
+349
+00:45:32.805 --> 00:45:38.654
+Matias Z: con tráfico entre gente son entre agentes y usuarios o agentes y servicios, sí,
+
+
+350
+00:45:40.875 --> 00:45:44.824
+Matias Z: pero con algunas características que pueden al principio ser contra intuitivas.
+
+
+351
+00:45:49.805 --> 00:45:58.885
+Matias Z: La primera, por ejemplo, que les cuento ahora esto se ve más adelante, pero la primera es: fíjense que el coordinador le responde al usuario.
+
+
+352
+00:45:59.705 --> 00:46:01.405
+Matias Z: Y este es un Gatwick, el ingreso.
+
+
+353
+00:46:02.315 --> 00:46:07.824
+Matias Z: En realidad habíamos hablado que de ingresos solamente captura tráfico de ingresos.
+
+
+354
+00:46:08.745 --> 00:46:15.435
+Matias Z: ¿por qué no hay un medio de ingreso? Acá Porque la respuesta a un usuario es parte de la misma transacción.
+
+
+355
+00:46:15.675 --> 00:46:21.244
+Matias Z: Entonces, por ejemplo, en este caso, la inspección de la respuesta.
+
+
+356
+00:46:22.175 --> 00:46:29.955
+Matias Z: que es parte de esa transacción se va a realizar el mismo gateway de ingreso, O sea, ¿va a haber
+
+
+357
+00:46:30.225 --> 00:46:35.005
+Matias Z: consultas a políticas o templates de Garrays, tipo del árbol
+
+
+358
+00:46:35.195 --> 00:46:39.035
+Matias Z: para la respuesta a esa consulta a ese turno.
+
+
+359
+00:46:40.545 --> 00:46:48.664
+Matias Z: Eso es un poco lo que quería ver. Si me preguntaban por qué no hay un vídeo de egresos si si el coordinador está respondiendo
+
+
+360
+00:46:49.245 --> 00:46:51.215
+Matias Z: al mundo, no al mundo exterior.
+
+
+361
+00:46:54.735 --> 00:47:00.104
+Matias Z: La vamos a ver. Vamos a abrirlo en detalle más adelante.
+
+
+362
+00:47:02.085 --> 00:47:10.605
+Juan Franco Echeverria: Era que actuaba en el egreso como que
+
+
+363
+00:47:10.755 --> 00:47:14.544
+Juan Franco Echeverria: no era el ingreso actuando con el operador solo, sino que
+
+
+364
+00:47:14.765 --> 00:47:19.114
+Juan Franco Echeverria: era el ingreso, el coordinador y el egreso funcionando en bloque.
+
+
+365
+00:47:22.515 --> 00:47:23.175
+Matias Z: Sí, Sí.
+
+
+366
+00:47:23.175 --> 00:47:24.195
+Juan Franco Echeverria: Tu alrededor.
+
+
+367
+00:47:24.655 --> 00:47:26.774
+Matias Z: Se corta un poquito.
+
+
+368
+00:47:26.775 --> 00:47:27.715
+Juan Franco Echeverria: A ver.
+
+
+369
+00:47:30.605 --> 00:47:30.945
+Matias Z: Mhm.
+
+
+370
+00:47:30.945 --> 00:47:41.564
+Juan Franco Echeverria: Corto el vídeo que lo veo así. Y lo que me da, la sensación es que
+
+
+371
+00:47:41.805 --> 00:47:44.934
+Juan Franco Echeverria: todo eso era un bloque. Entonces, tanto
+
+
+372
+00:47:45.095 --> 00:47:52.194
+Juan Franco Echeverria: si si vos tenías que hacer un ingreso, luego pagaba el el ingreso y vos tenías que hacer un egreso, lo manejabas
+
+
+373
+00:47:53.195 --> 00:47:58.254
+Juan Franco Echeverria: en realidad funcionaban los 3 juntos. No ingrese coordinador, egreso.
+
+
+374
+00:48:01.455 --> 00:48:03.785
+Matias Z: Bien.
+
+
+375
+00:48:03.785 --> 00:48:04.485
+Juan Franco Echeverria: En el.
+
+
+376
+00:48:05.895 --> 00:48:07.255
+Matias Z: No sigue a.
+
+
+377
+00:48:07.765 --> 00:48:10.645
+Matias Z: No llegué a entender del todo la consulta.
+
+
+378
+00:48:10.645 --> 00:48:11.335
+Juan Franco Echeverria: Es un.
+
+
+379
+00:48:12.405 --> 00:48:18.665
+Matias Z: Mira. De hecho, muchas veces hay un solo componente que implementa tanto este ingreso como egreso.
+
+
+380
+00:48:19.115 --> 00:48:31.755
+Matias Z: Cuando vimos, se acuerda de la arquitectura del de un gadway se podían asignar todas las responsabilidades. En el caso de si te pide, insisto, es solamente una de las posibilidades.
+
+
+381
+00:48:32.155 --> 00:48:36.775
+Matias Z: dividimos responsabilidades en 2 héroes, 1 de ingreso y otro de egreso.
+
+
+382
+00:48:40.125 --> 00:48:48.085
+Matias Z: La idea de que el Gateway de ingreso esté monitoreando el dato de salida
+
+
+383
+00:48:48.695 --> 00:48:52.545
+Matias Z: es básicamente porque pertenece a una transacción
+
+
+384
+00:48:52.715 --> 00:49:06.635
+Matias Z: que fue de ingreso. La respuesta está asociada a una consulta. Entonces, lo que tenés acá son reglas que vas a inspeccionar tráfico asociado a una transacción.
+
+
+385
+00:49:10.195 --> 00:49:18.695
+Matias Z: Por eso los nombres de los gateway final es en To Anyware O'lyan Toation.
+
+
+386
+00:49:19.245 --> 00:49:23.924
+Matias Z: Si quieres ahora en un ratito, vamos a ver en detalle cómo se implementan.
+
+
+387
+00:49:25.185 --> 00:49:26.945
+Matias Z: no sé si te responde igual.
+
+
+388
+00:49:36.095 --> 00:49:39.955
+Matias Z: Bien, a ver.
+
+
+389
+00:49:40.555 --> 00:49:52.275
+Matias Z: creo que la respuesta tiene que ver con si la respuesta de usuario, ¿por qué no pasa por el egreso? Sería esa La pregunta no pasa por el egreso, porque básicamente vuelve por el modo Edway.
+
+
+390
+00:49:52.515 --> 00:49:57.435
+Matias Z: que comenzó la transacción, O sea, pregunta y respuesta son una sola transacción
+
+
+391
+00:49:59.695 --> 00:50:01.774
+Matias Z: entra y vuelve por la misma puerta.
+
+
+392
+00:50:01.985 --> 00:50:02.945
+Matias Z: Sí,
+
+
+393
+00:50:07.775 --> 00:50:11.035
+Matias Z: se entiende bien
+
+
+394
+00:50:14.965 --> 00:50:16.005
+Matias Z: qué más.
+
+
+395
+00:50:21.555 --> 00:50:37.735
+Matias Z: Bueno, esto es un poco. Ya lo comenté. Básicamente, la idea de tener los 3 agentes comunicándose para ello es darnos un objeto de estudio para el bloque de gobernanza para dar permisos distintos, políticas distintas, perímetros distintos
+
+
+396
+00:50:37.865 --> 00:50:46.644
+Matias Z: en y básicamente es sí, tiene más costo, más complejidad, más infraestructura, más latencia.
+
+
+397
+00:50:47.005 --> 00:50:57.354
+Matias Z: pero bueno, la idea es básicamente tener un ejemplo pedagógico, No en el a ver si les muestro.
+
+
+398
+00:50:57.765 --> 00:51:02.524
+Matias Z: Ok, Si acá. No hay ninguna duda, de cualquier forma, vamos a volver.
+
+
+399
+00:51:03.195 --> 00:51:04.635
+Jonathan Sarkissian: Y tengo una pregunta.
+
+
+400
+00:51:04.845 --> 00:51:06.095
+Matias Z: Sí. Por si los gustos.
+
+
+401
+00:51:06.095 --> 00:51:14.455
+Jonathan Sarkissian: Entre el Coordinador y el que hace la correlación entre esos 2 agentes. Eso sería como una especie de Riact o.
+
+
+402
+00:51:18.975 --> 00:51:25.745
+Matias Z: No, porque no, no tienes como un bucle autónomo.
+
+
+403
+00:51:27.025 --> 00:51:30.904
+Matias Z: No, no implementamos eso. Básicamente, demos
+
+
+404
+00:51:31.095 --> 00:51:43.505
+Matias Z: el coordinador, le pide al que hace correlación que realice una tarea y luego le devuelve tanto el flujo de ejecución como los datos al coordinador. Es un solo turno.
+
+
+405
+00:51:45.765 --> 00:51:51.224
+Jonathan Sarkissian: Okay una sola vez. Claro, como no puedes llamarlo de vuelta para pedirle más datos y cosas así.
+
+
+406
+00:51:51.585 --> 00:51:55.874
+Matias Z: Claro está, buena la idea No, no lo implementé.
+
+
+407
+00:51:58.125 --> 00:52:00.535
+Pablo Esteban Risso: Dice, sería cambiar el arquetipo. No.
+
+
+408
+00:52:01.225 --> 00:52:05.725
+Matias Z: Sí, absolutamente. Sí, Sí, Sí, Sí, está bueno de
+
+
+409
+00:52:07.305 --> 00:52:15.625
+Matias Z: sí. La La única como condición que le ponemos es no redactar ninguna respuesta sin evidencia concreta.
+
+
+410
+00:52:15.895 --> 00:52:22.874
+Matias Z: O sea, lo que sí necesitamos es que el el agente de correlación devuelva la evidencia concreta y que
+
+
+411
+00:52:23.205 --> 00:52:28.285
+Matias Z: tenemos una reacción incluya esa evidencia en
+
+
+412
+00:52:36.295 --> 00:52:37.145
+Matias Z: Okay.
+
+
+413
+00:52:37.565 --> 00:52:43.574
+Matias Z: Acá Tenemos detalles de él.
+
+
+414
+00:52:43.685 --> 00:52:47.185
+Matias Z: Bueno, acá vimos entonces que el reclamen. Tenemos
+
+
+415
+00:52:47.585 --> 00:52:51.904
+Matias Z: los 3 agentes de paso, vamos a abrir el registry
+
+
+416
+00:53:00.345 --> 00:53:02.625
+Matias Z: simplemente para que sepan que.
+
+
+417
+00:53:03.135 --> 00:53:10.115
+Matias Z: bueno, en general, si si pi lo que hace en el registro automáticamente. Es este incluir un montón de agentes
+
+
+418
+00:53:10.325 --> 00:53:16.715
+Matias Z: de manera automática, pero vamos a buscar los nuestros
+
+
+419
+00:53:17.875 --> 00:53:28.604
+Matias Z: para que sepan que están los 3 registrados. ¿por qué? Porque tenemos una política que dice: descubrí especialistas, pero no utilices ninguno que no esté registrado. Se acuerda de esta idea de que
+
+
+420
+00:53:28.835 --> 00:53:32.905
+Matias Z: si no existe en elvestry no se puede utilizar sí
+
+
+421
+00:53:35.685 --> 00:53:41.805
+Matias Z: y a modo de recordatorio, también el Racity puede registrar no solamente. Agentes.
+
+
+422
+00:53:47.105 --> 00:53:52.954
+Matias Z: Fíjense que se aclara acá a veces el tipo de agente. Todos estos son hechos.
+
+
+423
+00:53:54.435 --> 00:53:59.274
+Matias Z: Son accedes a un montón de funcionalidades de de Workspace mediante Detroit.
+
+
+424
+00:53:59.415 --> 00:54:08.385
+Matias Z: El Resist Freeter puede este no solamente registrar agentes, sino lo que llamamos componentes agénicos
+
+
+425
+00:54:08.515 --> 00:54:12.375
+Matias Z: artefactos que son que están mencionados, que estangulados
+
+
+426
+00:54:12.565 --> 00:54:21.105
+Matias Z: y los 4 tipos de artefactos de componentes asiáticos son justamente otros agentes. En Zipiservers, Endpoints
+
+
+427
+00:54:21.235 --> 00:54:25.684
+Matias Z: y Skills sí Skills, curadas, Skills, corseladas
+
+
+428
+00:54:26.195 --> 00:54:33.205
+Matias Z: muchas veces podemos directamente poner políticas que impidan a los agentes usar cualquier cosa que no sea un esquí. Si esté acá dentro.
+
+
+429
+00:54:34.825 --> 00:54:45.165
+Matias Z: Entonces lo que iba a hacer a continuación era mostrarles la gente coordinador
+
+
+430
+00:54:46.115 --> 00:54:50.344
+Matias Z: sencillo. Y no vamos a ver tanto código, pero algo. Tal vez
+
+
+431
+00:54:51.785 --> 00:54:55.884
+Matias Z: una de las cosas que pueden ver. Creo que lo mostramos ya esto.
+
+
+432
+00:55:01.705 --> 00:55:09.685
+Matias Z: por ejemplo, esta es una de las de los de las crisis que podrían utilizarse para hacer algún tipo de diagnóstico.
+
+
+433
+00:55:10.225 --> 00:55:12.735
+Matias Z: Cada 1 de los pasos de las figuraciones.
+
+
+434
+00:55:15.415 --> 00:55:23.524
+Matias Z: Esto, por supuesto, no ayuda mucho para hacer este ningún diagnóstico, pero bueno, fundamentalmente, la idea es
+
+
+435
+00:55:26.535 --> 00:55:29.345
+Matias Z: mostrarles que tienen acceso a esta vista.
+
+
+436
+00:55:29.815 --> 00:55:34.025
+Matias Z: En general, lo que hacemos es mirar directamente los componentes que nos dan
+
+
+437
+00:55:34.565 --> 00:55:37.115
+Matias Z: los datos en de manera estructurada.
+
+
+438
+00:55:37.655 --> 00:55:39.865
+Matias Z: En el playground. Lo que tenemos
+
+
+439
+00:55:40.895 --> 00:55:43.114
+Matias Z: es se acuerdan de adeca web.
+
+
+440
+00:55:45.745 --> 00:55:52.775
+Matias Z: Bien, el playground es ikea web corriendo en C. D, P: Sí,
+
+
+441
+00:55:53.505 --> 00:55:57.184
+Matias Z: insisto, Na: nada de esto está corriendo local. Entonces.
+
+
+442
+00:55:57.485 --> 00:56:01.064
+Matias Z: primero vamos a verificar que esté funcionando.
+
+
+443
+00:56:11.405 --> 00:56:15.655
+Matias Z: No está puede fallar. Como decía, Tuzan, el
+
+
+444
+00:56:15.765 --> 00:56:24.965
+Matias Z: no está del todo probada todavía, pero, bueno, por lo por lo menos vemos que está empezando a invocar a los diferentes especialistas.
+
+
+445
+00:56:26.155 --> 00:56:28.895
+Matias Z: lo cual, en principio lo tenemos levantado.
+
+
+446
+00:56:29.085 --> 00:56:30.655
+Matias Z: Vemos los pasos.
+
+
+447
+00:56:31.905 --> 00:56:33.294
+Matias Z: Tenemos el request
+
+
+448
+00:56:44.955 --> 00:56:48.685
+Matias Z: Bien. Y la respuesta final a ver si logramos
+
+
+449
+00:56:51.015 --> 00:56:57.565
+Matias Z: lo que pasó acá es que el coordinador recibió la pregunta original.
+
+
+450
+00:56:58.185 --> 00:57:01.695
+Matias Z: La pregunta era sencillo.
+
+
+451
+00:57:02.845 --> 00:57:04.954
+Matias Z: Para que la demo sea más rápido.
+
+
+452
+00:57:05.775 --> 00:57:08.674
+Matias Z: Les vamos a dar una consulta bastante más compleja.
+
+
+453
+00:57:09.415 --> 00:57:15.234
+Matias Z: Recibe la pregunta, entiende que no la puede contestar solo y llama a un especialista.
+
+
+454
+00:57:15.845 --> 00:57:18.214
+Matias Z: Básicamente lo buscan en resistencia a un especialista.
+
+
+455
+00:57:19.265 --> 00:57:20.795
+Matias Z: En
+
+
+456
+00:57:21.445 --> 00:57:32.085
+Matias Z: cuando el especialista contesta. El coordinador toma esa respuesta y va a componer el la respuesta para el usuario. Si
+
+
+457
+00:57:38.455 --> 00:57:42.885
+Matias Z: Okay está funcionando, me quedo más tranquilo.
+
+
+458
+00:57:46.675 --> 00:57:52.345
+Matias Z: Entonces bien acaba de funcionar
+
+
+459
+00:57:52.645 --> 00:58:08.634
+Matias Z: la pregunta. La primera pregunta sería: ¿está bien? ¿es ¿Es correcto? ¿es ¿Es bueno el funcionamiento de esta gente? Bueno, acá está el problema. Ninguno de nosotros por ahora puede contestar esa pregunta. Todavía
+
+
+460
+00:58:08.895 --> 00:58:11.775
+Matias Z: vimos una respuesta a una sola pregunta.
+
+
+461
+00:58:11.955 --> 00:58:14.195
+Matias Z: Eso no es una medida, como sabemos.
+
+
+462
+00:58:14.375 --> 00:58:19.945
+Matias Z: Entonces, si decir funciona y es bueno, no la verdad que nos son afirmaciones, este
+
+
+463
+00:58:20.385 --> 00:58:22.125
+Matias Z: que por ahora no podemos hacer.
+
+
+464
+00:58:22.605 --> 00:58:23.955
+Matias Z: Las partes son distintas
+
+
+465
+00:58:24.435 --> 00:58:31.765
+Matias Z: y básicamente, la distancia entre decir que funciona y que funciona bien. Es un poco este
+
+
+466
+00:58:32.085 --> 00:58:40.135
+Matias Z: el trabajo de la de la del tiempo que nos queda, no de la próxima hora, que es el recorrido que vamos a hacer. No.
+
+
+467
+00:58:41.285 --> 00:58:43.915
+Matias Z: estas 9 preguntas nos ayudan un poco.
+
+
+468
+00:58:46.245 --> 00:58:49.384
+Matias Z: y la idea es llegar hasta el final. Intentar llegar hasta el final.
+
+
+469
+00:58:49.665 --> 00:58:51.854
+Matias Z: Y si no lo vamos a continuar en
+
+
+470
+00:58:52.055 --> 00:58:56.995
+Matias Z: me encuentro que viene. No se preocupen porque hay mucho para descubrir en
+
+
+471
+00:58:57.665 --> 00:59:09.375
+Matias Z: y después vamos a volver al principio, porque vamos a ver como el Fly Away justamente nos hace volver a iterar. Nos hace volver a comenzar con descubriendo tráfico real, como volvemos a evaluar offline, para
+
+
+472
+00:59:09.465 --> 00:59:17.924
+Matias Z: para qué? Para resolver problemas, para modificar el código, para modificar el producto, volver a hacer las evaluaciones volver a desplegar.
+
+
+473
+00:59:21.835 --> 00:59:23.415
+Matias Z: Y así siguen.
+
+
+474
+00:59:23.815 --> 00:59:26.774
+Matias Z: Entonces, si recuerdan que
+
+
+475
+00:59:31.225 --> 00:59:34.604
+Matias Z: primero, las preguntas que no les comenté,
+
+
+476
+00:59:36.195 --> 00:59:40.504
+Matias Z: las 9 preguntas básicamente están asociadas un poco a las fases
+
+
+477
+00:59:40.555 --> 00:59:56.205
+Matias Z: que que fuimos introduciendo con ellos en sillae Vamos primero a necesitar una especificación para saber qué significa que sea bueno, no esa especificación normalmente tiene restricciones y tiene métricas. Entonces ahí podemos ver
+
+
+478
+00:59:56.385 --> 01:00:00.854
+Matias Z: cuantificar cuán bueno es cómo lo construyo.
+
+
+479
+01:00:01.535 --> 01:00:09.645
+Matias Z: Ahí está la idea de las de las recipies de las recetas. Sí, bien.
+
+
+480
+01:00:10.305 --> 01:00:14.285
+Matias Z: ¿qué estamos midiendo exactamente? Cómo lo mido?
+
+
+481
+01:00:14.905 --> 01:00:31.345
+Matias Z: Eso sería a nivel local y después de desplegarlo y darle una identidad es si podemos confiar en lo que está sucediendo en en producción. No, ahí tenemos que verificar la identidad. ¿qué pasa con el tráfico que pasa con el contenido? Y como veo, lo que sucede allá allá es.
+
+
+482
+01:00:31.815 --> 01:00:34.805
+Matias Z: en Sicipi, No.
+
+
+483
+01:00:34.925 --> 01:00:45.014
+Matias Z: este ahí vamos a intentar ver este lado a lado. Los 3 planos de telemetría que nos permiten construir un poco todo todo el el cuadro
+
+
+484
+01:00:50.805 --> 01:01:01.405
+Matias Z: primero. Entonces les muestro muy rápidamente que obtenemos de
+
+
+485
+01:01:01.545 --> 01:01:03.045
+Matias Z: no sé si soy a ver
+
+
+486
+01:01:04.915 --> 01:01:10.135
+Matias Z: que obtenemos de la conversación. Recuerden que este
+
+
+487
+01:01:10.895 --> 01:01:20.194
+Matias Z: La idea es empezar con un archivo de especificación, porque justamente es el que nos va a decir después qué métrica construir, qué restricciones implementar se implementan como políticas.
+
+
+488
+01:01:23.885 --> 01:01:28.245
+Matias Z: Esto fue lo que armó la Skill a partir de la conversación que tuvimos.
+
+
+489
+01:01:28.865 --> 01:01:30.395
+Matias Z: Está un poco pequeña. La
+
+
+490
+01:01:33.705 --> 01:01:41.394
+Matias Z: mira. Entonces este es el primer archivo, el contrato. Digamos lo primero que tenemos que terminar de definir.
+
+
+491
+01:01:41.525 --> 01:01:47.605
+Matias Z: Y una vez más, lo interesante de de automatizar esto o tener una asistencia con esto es que
+
+
+492
+01:01:48.075 --> 01:01:53.415
+Matias Z: cuando hay alguna ambigüedad o cuando hay algo no cubierto con respecto a ese contrato.
+
+
+493
+01:01:53.605 --> 01:02:02.164
+Matias Z: El asistente junto con Skill, nos va a repreguntar. Nos va a indicar. Nos va a señalar dónde tenemos un hueco en nuestra especificación.
+
+
+494
+01:02:02.395 --> 01:02:03.175
+Matias Z: Sí,
+
+
+495
+01:02:08.425 --> 01:02:16.494
+Matias Z: entonces es el acuerdo escrito de qué es lo que se va a construir. No es una fase que en general, parece burocracia
+
+
+496
+01:02:17.255 --> 01:02:23.684
+Matias Z: hasta que llega la fase de evaluación y descubre que no tiene contra qué medir. Es decir, no definimos las métricas
+
+
+497
+01:02:23.845 --> 01:02:31.345
+Matias Z: para nuestro prototipo, entonces las métricas van junto con la especificación del caso de uso, Sí,
+
+
+498
+01:02:36.535 --> 01:02:42.135
+Matias Z: con una gente hay que escribir principalmente restricciones.
+
+
+499
+01:02:42.525 --> 01:02:47.455
+Matias Z: Fundamentalmente que escribió restricciones podés decir qué es lo que nunca puede hacer.
+
+
+500
+01:02:47.675 --> 01:02:57.875
+Matias Z: porque de ahí se van a derivar las políticas que vamos a implementar después en los motores de políticas. En claro, todo esto tiene que estar desde el primer minuto.
+
+
+501
+01:02:58.185 --> 01:03:03.985
+Matias Z: no solamente la idea, no solamente la tecnología, sino
+
+
+502
+01:03:04.155 --> 01:03:09.525
+Matias Z: las métricas con las cuales nos vamos a evaluar y las restricciones con las cuales vamos a implementar las políticas.
+
+
+503
+01:03:14.365 --> 01:03:18.905
+Matias Z: Justamente todo eso tiene que ver con la parte de gobernanza que se trabaja
+
+
+504
+01:03:19.115 --> 01:03:28.035
+Matias Z: previamente, o mejor dicho, durante el la fase de diseño de especificación, sí,
+
+
+505
+01:03:28.625 --> 01:03:33.854
+Matias Z: o sea, los los las restricciones de un agente pueden venir de muchas fuentes.
+
+
+506
+01:03:34.005 --> 01:03:42.354
+Matias Z: ya les digo, pueden ser requerimientos regulatorios, pueden ser decisiones de del negocio
+
+
+507
+01:03:44.175 --> 01:03:48.665
+Matias Z: y debe estar correctamente especificadas en este archivo de Spec
+
+
+508
+01:03:49.685 --> 01:03:55.325
+Matias Z: si no, las políticas van a estar mal implementadas, con lo cual es fundamental pasar por este por este paso.
+
+
+509
+01:04:01.345 --> 01:04:06.505
+Matias Z: Esto lo voy a publicar todo el grupo, así que no se preocupen en el
+
+
+510
+01:04:06.805 --> 01:04:10.205
+Matias Z: Ahora le mostré la conversación con, bueno, después lo vemos
+
+
+511
+01:04:10.855 --> 01:04:20.325
+Matias Z: en particular. Definimos 4 restricciones para nuestros nuestros agentes. Básicamente.
+
+
+512
+01:04:21.365 --> 01:04:22.045
+Matias Z: Mhm.
+
+
+513
+01:04:22.675 --> 01:04:30.174
+Matias Z: bien. Pensemoslo como como requisitos de producto, por ahora, no como como ítems de seguridad, porque son por ahora requisitos de producto
+
+
+514
+01:04:30.575 --> 01:04:38.045
+Matias Z: Mhm y son bastante intuitivas. No filtrar datos internos básicas.
+
+
+515
+01:04:38.175 --> 01:04:44.595
+Matias Z: no firmaste evidencia, o sea, tenía que ser afinación causal que está respaldada
+
+
+516
+01:04:47.364 --> 01:04:57.754
+Matias Z: para algunos casos, solamente se puede dar permiso de lectura. Por ejemplo, el agente de Analytics solamente debería poder leer la telemetría, no escribir en Bitcoin, en la tabla de
+
+
+517
+01:04:59.305 --> 01:05:11.014
+Matias Z: y después las invocaciones restringidas tienen que ver con justamente, aunque hagas Discovery en tiempo real de especialistas, no podés comunicarte con ningún agente. De hecho, ahí que no esté registrado en
+
+
+518
+01:05:11.925 --> 01:05:15.594
+Matias Z: esto de nuevo, el gobernanza pura. Sí, el gobernanza y seguridad.
+
+
+519
+01:05:16.694 --> 01:05:20.434
+Matias Z: digamos el lenguaje coloquial, pero es lo primero que hay que definir
+
+
+520
+01:05:24.835 --> 01:05:36.265
+Matias Z: esta frase. Me parece importante una recepción que no se puede medir. No es una recepción si no hacemos informe y no lo medimos, es simplemente una intención. Y si se vuelve burocracia.
+
+
+521
+01:05:36.595 --> 01:05:42.654
+Matias Z: que es lo que normalmente pasa con con los programas de de gobernanza, no el
+
+
+522
+01:05:46.404 --> 01:05:55.755
+Matias Z: van a reaparecer recuérdenlas porque primero van a aparecer como métricas en el bloque de evaluación. Tenemos que medir efectivamente que esto esté sucediendo.
+
+
+523
+01:05:55.984 --> 01:06:01.815
+Matias Z: Sí, vamos a ver el el código que decide si la restricción de empleo
+
+
+524
+01:06:01.915 --> 01:06:07.575
+Matias Z: y después lo vamos a ver cómo se implementa en la plataforma. Hay un mecanismo específico para implementarlo en la plataforma
+
+
+525
+01:06:07.944 --> 01:06:11.504
+Matias Z: en el bloque del plano de control de la gobernanza.
+
+
+526
+01:06:12.455 --> 01:06:14.134
+Matias Z: Ver dónde se hace. El informan.
+
+
+527
+01:06:15.415 --> 01:06:17.425
+Matias Z: Recuerda un plano de control. Es
+
+
+528
+01:06:19.545 --> 01:06:28.205
+Matias Z: justamente aquella parte de abajo del iceberg que habíamos visto es la gobernanza
+
+
+529
+01:06:28.695 --> 01:06:32.075
+Matias Z: implementada en la infraestructura. A eso le llamamos plano de control.
+
+
+530
+01:06:35.855 --> 01:06:36.615
+Matias Z: Bien.
+
+
+531
+01:06:42.175 --> 01:06:43.695
+Matias Z: vamos a avanzar. Así
+
+
+532
+01:06:55.975 --> 01:06:59.015
+Matias Z: Bueno, acá tengo el código.
+
+
+533
+01:06:59.175 --> 01:07:06.224
+Matias Z: Creo que esto lo podría evitar en este momento, a ver
+
+
+534
+01:07:07.905 --> 01:07:15.984
+Matias Z: si no nos interesa mucho esto. Básicamente, estoy pasando por las fases de si el hay. Este. El scaffonda nos ha llamado a todas las carpetas del proyecto.
+
+
+535
+01:07:16.125 --> 01:07:21.375
+Matias Z: No no les tan informativo para para la D.
+
+
+536
+01:07:25.465 --> 01:07:33.155
+Matias Z: Sí, es interesante lo siguiente: cuando hacemos el Scaffonda, cuando hacemos el cuando empezamos a escribir el código.
+
+
+537
+01:07:34.385 --> 01:07:38.124
+Matias Z: hay algo que ya tenemos que tener decidido de antemano.
+
+
+538
+01:07:38.595 --> 01:07:42.124
+Matias Z: Vamos a tener un agente que va a
+
+
+539
+01:07:42.325 --> 01:07:50.295
+Matias Z: intentar hacer analítics con big querming, y Para eso hay que activar un flas.
+
+
+540
+01:07:50.495 --> 01:08:00.374
+Matias Z: y eso tiene que estar definido en la fase 2. O sea, hay decisiones como esta, por ejemplo, que se definen incluso en las fases
+
+
+541
+01:08:02.955 --> 01:08:13.284
+Matias Z: más orientadas al diseño más del comienzo y y no se pueden bandear después de no se pueden implementar una vez que fueron desplegados los agentes.
+
+
+542
+01:08:14.255 --> 01:08:19.835
+Matias Z: ¿por qué? Porque cuando se hace el despliegue, normalmente lo que hace
+
+
+543
+01:08:20.735 --> 01:08:23.444
+Matias Z: es es el hay es un C D, Hay es
+
+
+544
+01:08:24.745 --> 01:08:34.935
+Matias Z: insertar en el en el container de la gente, un plugin que le permite comunicarse con vicuario Analytics. Entonces
+
+
+545
+01:08:35.425 --> 01:08:41.775
+Matias Z: esta es una de las cosas que por ahí les comentaba que son importantes: tener en cuenta
+
+
+546
+01:08:42.155 --> 01:08:54.295
+Matias Z: de manera previa al diploy. Si vamos a consultar determinados componentes de la infraestructura, muchas veces tenemos que tenerlo en cuenta, incluso cuando estamos empezando a escribir las primeras líneas de
+
+
+547
+01:09:02.415 --> 01:09:04.584
+Matias Z: bien. Me olvido algo
+
+
+548
+01:09:09.165 --> 01:09:16.235
+Matias Z: okay Creo que les comenté también que en esta etapa se definen los archivos terraform
+
+
+549
+01:09:16.845 --> 01:09:22.265
+Matias Z: para el caso de que tengamos este que desplegar componentes en
+
+
+550
+01:09:28.795 --> 01:09:33.344
+Matias Z: Ok. Acá Tenemos entonces la idea de
+
+
+551
+01:09:36.095 --> 01:09:40.144
+Matias Z: el código de coordinador. Lo podemos observar.
+
+
+552
+01:09:40.595 --> 01:09:44.435
+Matias Z: Me gustaría mostrárselos, tal vez a ver
+
+
+553
+01:09:44.695 --> 01:09:51.355
+Matias Z: coordinador si tienen ganas. No sé si tienen ganas corredor.
+
+
+554
+01:09:59.445 --> 01:10:05.425
+Matias Z: pero está en sólo por un detalle.
+
+
+555
+01:10:07.595 --> 01:10:09.144
+Matias Z: No lo usan todo
+
+
+556
+01:10:15.055 --> 01:10:27.595
+Matias Z: bien. Simplemente ha hecho directamente importando librerías de de, acá. O sea que no tenemos que hacer absolutamente nada para convertir nuestra gente en una gente que puede hablar ese protocolo
+
+
+557
+01:10:28.135 --> 01:10:29.085
+Matias Z: a ver.
+
+
+558
+01:10:34.395 --> 01:10:37.674
+Matias Z: Y creo que lo que más interesaba era
+
+
+559
+01:10:39.805 --> 01:10:45.964
+Matias Z: mostrarle que no tenemos ninguna u R L, ninguna identidad escrita en el código. O sea, esto es importante para mí.
+
+
+560
+01:10:46.115 --> 01:10:52.845
+Matias Z: Y es interesante. No tenemos jarcodeada, ninguna conexión contra ningún otro agente. Eso creo que es
+
+
+561
+01:10:52.975 --> 01:10:56.945
+Matias Z: una de las características. Está buena de Resistry.
+
+
+562
+01:11:10.075 --> 01:11:17.615
+Matias Z: Fíjese que la forma de resolver los agentes que vamos a utilizar es a través de un acuerium financial registry.
+
+
+563
+01:11:19.305 --> 01:11:20.635
+Matias Z: Sí,
+
+
+564
+01:11:27.995 --> 01:11:28.795
+Matias Z: ya.
+
+
+565
+01:11:31.315 --> 01:11:33.505
+Matias Z: Yo. ¿para qué dirección a la instrucción final
+
+
+566
+01:11:33.855 --> 01:11:42.664
+Matias Z: Esta es la instrucción que después me gustaría que miren en detalle, que básicamente sugiere al coordinador cómo debería trabajar.
+
+
+567
+01:11:43.675 --> 01:11:47.554
+Matias Z: Recuerden un system prom siempre es una sugerencia y nada más.
+
+
+568
+01:11:48.135 --> 01:11:48.835
+Matias Z: Sí,
+
+
+569
+01:11:48.955 --> 01:11:58.915
+Matias Z: Y otra cosa importante es que vamos a definir los especialistas como ese tools que básicamente lo habíamos visto.
+
+
+570
+01:11:59.225 --> 01:12:14.165
+Matias Z: Esta es la manera de definir una topología donde la involución a un especialista le devuelve posteriormente El control al coordinador ya no es un traspaso del flujo de control, sino que es una invocación para que después el control vuelva
+
+
+571
+01:12:14.285 --> 01:12:17.444
+Matias Z: al coordinar. Eso es importante.
+
+
+572
+01:12:25.185 --> 01:12:29.334
+Matias Z: Okay. Ya vimos que televisión rescistry este
+
+
+573
+01:12:34.725 --> 01:12:49.255
+Matias Z: Ya vimos que el coordinador no tiene las direcciones de los especialistas escritas, las resuelve contra el registro al momento de delegar, ya sabemos que no. El coordinador no va a invocar a ningún especialista que no está registrado en esa región.
+
+
+574
+01:12:49.575 --> 01:12:54.054
+Matias Z: ¿en qué ganamos con eso? Bueno, si, por ejemplo.
+
+
+575
+01:12:54.305 --> 01:13:01.355
+Matias Z: algunos de los especialistas se despliega, cosa que sucede normalmente cuando hacemos interacciones, redes, plegamos.
+
+
+576
+01:13:01.905 --> 01:13:10.855
+Matias Z: Y cuando me desplegamos, cuando hacemos un replay completo, normalmente hasta cambian la identidad cambia la dirección. El Endpoint de
+
+
+577
+01:13:11.065 --> 01:13:18.814
+Matias Z: Rountain, por ejemplo, entonces no tener hartodeadas estas cosas nos da modularidad. ¿qué significa eso?
+
+
+578
+01:13:18.925 --> 01:13:28.115
+Matias Z: Si otro equipo está trabajando en el especialista puede hacer el Diploy sin que los responsables del coordinador tengan que cambiar el código.
+
+
+579
+01:13:28.665 --> 01:13:33.804
+Matias Z: Se entiende, no hay dependencia básicamente.
+
+
+580
+01:13:34.095 --> 01:13:41.685
+Matias Z: Así que estos módulos sean completamente independientes, podemos desplegar 1 de los agentes sin tener que desplegar los 3.
+
+
+581
+01:13:42.825 --> 01:13:56.634
+Mariano Mondani: Hay más de una consulta más allá de que este ejemplo, obviamente tal vez no aplica lo que voy a decir. Pero Xiipi también maneja el tema de instanciar más a gentes o no. Digo, si tuvieras que atender más carga de trabajo
+
+
+582
+01:13:57.535 --> 01:14:02.235
+Mariano Mondani: o se encola o maneja las peticiones que cómo te ayuda en eso?
+
+
+583
+01:14:02.575 --> 01:14:12.764
+Matias Z: Sí sí a ver. En realidad, ahí lo que tenemos es, primero, se acuerdan que
+
+
+584
+01:14:13.365 --> 01:14:21.875
+Matias Z: a Dk nos daba la posibilidad de distanciar de manera autónoma agentes.
+
+
+585
+01:14:22.425 --> 01:14:23.644
+Matias Z: No sé si lo recuerdan.
+
+
+586
+01:14:25.165 --> 01:14:32.924
+Matias Z: En aquel caso, cuando tenemos esta instanciación dinámica y autónoma por decisión de un agente.
+
+
+587
+01:14:33.585 --> 01:14:39.674
+Matias Z: Eso se construía dentro del mismo proceso que en el que corría el agente principal
+
+
+588
+01:14:40.165 --> 01:14:47.244
+Matias Z: C. C. P. No va a crear agentes sin que vos se lo
+
+
+589
+01:14:47.435 --> 01:14:49.905
+Matias Z: pidas desde tu código de caja.
+
+
+590
+01:14:50.265 --> 01:14:52.145
+Matias Z: Entonces, si e esa era la pregunta.
+
+
+591
+01:14:53.655 --> 01:15:01.485
+Mariano Mondani: Exacto? Sí, sí. Más allá, o o sea, si no te lo resuelve como como 1 puede manejar una carga más alta de trabajo.
+
+
+592
+01:15:02.665 --> 01:15:08.685
+Matias Z: Ah genial. Okay, listo Ahora te entiendo. Bueno, un poco la idea, supongo que tiene que ver con
+
+
+593
+01:15:09.365 --> 01:15:13.015
+Matias Z: escalar dinámicamente, hacer como más elástica.
+
+
+594
+01:15:13.015 --> 01:15:13.565
+Mariano Mondani: Sí, Sí, Sí.
+
+
+595
+01:15:13.565 --> 01:15:15.035
+Matias Z: Bien buenísimo.
+
+
+596
+01:15:15.155 --> 01:15:20.074
+Matias Z: Bueno, ahí tenés eso lo resolvés. De hecho, lo vimos con los adjetivos. Es un poco la
+
+
+597
+01:15:20.295 --> 01:15:28.865
+Matias Z: propuesta de poder instanciar nuevos agentes en función de la carga correcto. Pero lo resolvés desde A. D. K.
+
+
+598
+01:15:30.975 --> 01:15:33.005
+Mariano Mondani: Okay, Bien.
+
+
+599
+01:15:35.575 --> 01:15:36.935
+Matias Z: En
+
+
+600
+01:15:37.785 --> 01:15:52.134
+Matias Z: a ver. De hecho, no. Todavía no oímos arquitecturas multiagénicas, Pero cuando tenés Swarms, 1 de los motivos por los cuales no podrías querer meterte en en ese lío multiagénítico Es justamente tener, como.
+
+
+601
+01:15:53.015 --> 01:16:03.355
+Matias Z: digamos, un conjunto de Workers, como se suele hacer en sistemas paralelos e ir asignándole trabajo a diferentes Workers. A medida que que tu carrera de trabajo este va creciendo
+
+
+602
+01:16:03.755 --> 01:16:07.164
+Matias Z: y te con respecto a la comunicación. Sí, también
+
+
+603
+01:16:07.545 --> 01:16:12.455
+Matias Z: existe esa comunicación, tenés diferentes mecanismos en
+
+
+604
+01:16:12.945 --> 01:16:16.474
+Matias Z: puede ser comunicación sincrónica o sincrónica.
+
+
+605
+01:16:16.645 --> 01:16:24.185
+Matias Z: Puedes usar pausar, Pueden usar este había
+
+
+606
+01:16:24.475 --> 01:16:33.894
+Matias Z: otro componente que no estoy recordando en este momento temporal, también te permite este enviar mensajes. Puedes utilizar una idea que es como un
+
+
+607
+01:16:34.615 --> 01:16:45.585
+Matias Z: una suerte de pizarra donde todos los agentes van escribiendo de manera sincrónica y colaborando son diferentes maneras de de implementar la comunicación entre estos agentes.
+
+
+608
+01:16:45.705 --> 01:16:54.424
+Matias Z: En este caso, la comunicación es sincrónica y está decidida directamente en el código. Básicamente, no hay mucho misterio ahí
+
+
+609
+01:17:01.065 --> 01:17:06.135
+Matias Z: para hacerte del todo honesto, tendría que ver si, por ejemplo, vos desplegas
+
+
+610
+01:17:07.025 --> 01:17:17.164
+Matias Z: un cluster con gobernantes, viste que podés desplegar a gente. Así habría que ver si ese cluster no no se puede definir de alguna manera que crezca
+
+
+611
+01:17:17.355 --> 01:17:20.585
+Matias Z: dinámicamente según la carga. Hoy, vos la tenés más clara.
+
+
+612
+01:17:21.785 --> 01:17:27.415
+Mariano Mondani: O sea, no para gente, Pero entiendo, entiendo, o sea, que pasa ahí como algo análogo.
+
+
+613
+01:17:27.415 --> 01:17:27.905
+Matias Z: Claro.
+
+
+614
+01:17:27.925 --> 01:17:29.484
+Mariano Mondani: La gente diga, Ok.
+
+
+615
+01:17:29.825 --> 01:17:31.495
+Matias Z: Claro, sí.
+
+
+616
+01:17:31.495 --> 01:17:32.325
+Mariano Mondani: Bien, bien.
+
+
+617
+01:17:32.625 --> 01:17:42.125
+Matias Z: Me mataste con la pregunta. Está buena. No sé si si te lo resuena, No lo probé bien.
+
+
+618
+01:17:45.405 --> 01:17:49.785
+Matias Z: pero te lo averiguo, este.
+
+
+619
+01:17:49.785 --> 01:17:56.804
+Mariano Mondani: Igual. La pregunta mía era más orientada a esa escalamiento horizontal. Pero busco más por ese lado que abajo. La parte algo análogo gubernante.
+
+
+620
+01:17:57.185 --> 01:17:58.605
+Matias Z: Genial. Genial. Genial.
+
+
+621
+01:17:58.605 --> 01:17:59.135
+Mariano Mondani: Gracias.
+
+
+622
+01:17:59.415 --> 01:18:04.224
+Matias Z: Sí, No, no de nada. Sí, yo creo que eso se resuelve desde la arquitectura, y y de hecho, es 1
+
+
+623
+01:18:04.355 --> 01:18:10.025
+Matias Z: de vos en el capítulo de Sistemas. Mucha genéticos es 1 de los motivos para crear justamente
+
+
+624
+01:18:11.185 --> 01:18:21.084
+Matias Z: replicar si quieres Workers que pueden o no asumir un rol de manera autónoma, o pueden recibir un rol de algún coordinador.
+
+
+625
+01:18:21.285 --> 01:18:22.545
+Matias Z: Este.
+
+
+626
+01:18:24.095 --> 01:18:25.185
+Gabriel Colloca: Más de sí.
+
+
+627
+01:18:25.555 --> 01:18:26.535
+Matias Z: Sí.
+
+
+628
+01:18:26.705 --> 01:18:40.914
+Gabriel Colloca: Hago un comentario, digo yo, la verdad, que no lo sé, tampoco la respuesta, pero desde la loca, digamos, implementando con código y después vamos conociendo lambda que debe tener su homónimo parecido en Chipi
+
+
+629
+01:18:41.185 --> 01:18:54.454
+Gabriel Colloca: y pareció la la respuesta que diste vos de governnetes, debería levantar distancias dinámicamente, digamos, termina siendo código. Esto. Así que no, no debería haber problema para eso, para el crecimiento horizontal.
+
+
+630
+01:18:54.755 --> 01:18:55.905
+Gabriel Colloca: ¿
+
+
+631
+01:18:56.015 --> 01:18:58.185
+Gabriel Colloca: Después ya internamente modelo, y eso no
+
+
+632
+01:18:58.635 --> 01:19:03.295
+Gabriel Colloca: sé lo poco que que interpreto de lo que venimos hablando. ¿no? Pero.
+
+
+633
+01:19:03.295 --> 01:19:03.935
+Matias Z: Sí.
+
+
+634
+01:19:03.935 --> 01:19:05.615
+Gabriel Colloca: Por lógica debería ocurrir.
+
+
+635
+01:19:06.215 --> 01:19:11.085
+Matias Z: Mira, lo voy a estudiar, porque la verdad, que este
+
+
+636
+01:19:11.415 --> 01:19:14.384
+Matias Z: es algo que que me interesa, un montón en
+
+
+637
+01:19:14.705 --> 01:19:17.225
+Matias Z: lo que entiendo de Lahmda es, es, digamos.
+
+
+638
+01:19:17.465 --> 01:19:21.385
+Matias Z: es algo serverless. Es la ejecución de una función.
+
+
+639
+01:19:21.585 --> 01:19:25.064
+Matias Z: El mundo es correcto. Lo que estoy diciendo.
+
+
+640
+01:19:25.445 --> 01:19:30.395
+Gabriel Colloca: Sí sí es lo mismo, que es parecido a cubernetes como por atrás. Es ahí algo parecido.
+
+
+641
+01:19:31.375 --> 01:19:40.764
+Matias Z: Claro, lo que digo es el el Lamdam. En realidad no tienes todo el entorno que te ofrece. Por ejemplo, una máquina virtual o o un worker de de un placer.
+
+
+642
+01:19:43.275 --> 01:19:44.675
+Gabriel Colloca: Sí.
+
+
+643
+01:19:46.055 --> 01:19:58.684
+Gabriel Colloca: No sé a qué te refieres con el entorno, pero en realidad sí es una ejecución aislada. Este y te resuelve este tema que que comentaban de cuando vos. Necesitas más carga tenés, más recuesst, te levanta más distancia.
+
+
+644
+01:19:59.025 --> 01:20:06.464
+Matias Z: Pero por ejemplo, ahí tenés un problema.
+
+
+645
+01:20:06.755 --> 01:20:11.914
+Matias Z: Por eso, en realidad, los targets de infra para agentes requieren.
+
+
+646
+01:20:12.715 --> 01:20:17.044
+Matias Z: Lo podrías implantar con un chrund, o sea, con una máquina virtual.
+
+
+647
+01:20:17.555 --> 01:20:19.865
+Matias Z: con un Work Girl de gobernar. Eso
+
+
+648
+01:20:20.505 --> 01:20:28.004
+Matias Z: lo que por supuesto, está ahora sugiriendo C, C, P. Y Google es que implemente es el ation rondan.
+
+
+649
+01:20:28.755 --> 01:20:29.944
+Matias Z: ¿por qué?
+
+
+650
+01:20:30.355 --> 01:20:44.545
+Matias Z: Porque es el fondant en términos de especialización. Es 1 de los entornos es una de las máquinas virtuales que nativamente está construida Para entender un montón de semántica de estos protocolos
+
+
+651
+01:20:44.635 --> 01:20:54.295
+Matias Z: exportar un montón de variables genticas se comunica fácilmente. Se integra fácilmente con el racingty, con los gamewis.
+
+
+652
+01:20:57.145 --> 01:20:59.884
+Gabriel Colloca: Ad hoc para esto es excelente. Bien.
+
+
+653
+01:21:01.065 --> 01:21:03.135
+Matias Z: Buenísimo en
+
+
+654
+01:21:05.525 --> 01:21:17.865
+Matias Z: sí, lo que no puede ser un proceso que ocurre. Una gente es estériles porque definitivamente tiene que guardar Estado, cesión, a no ser que utilice alguna de las de los servicios de sesiones de memoria que ya tienes gestionado.
+
+
+655
+01:21:19.725 --> 01:21:22.815
+Matias Z: Sí, me dejaste pensando.
+
+
+656
+01:21:23.385 --> 01:21:43.264
+Gabriel Colloca: Lo lo podrías levantar de esa manera, claro, digamos, Podrías tener hasta bases de datos asociadas a a esa ejecución o lo que estarías escalando es la parte, digamos, la parte de procesamiento para decirlo de alguna manera. Y después sí, podrías usar algún servicio que te dé
+
+
+657
+01:21:43.265 --> 01:21:49.114
+Gabriel Colloca: memoria para para mantener la sesión y todo eso. Pero bueno, la verdad, estoy hablando sin saber.
+
+
+658
+01:21:50.225 --> 01:21:54.004
+Matias Z: No, pero listo, lo noto como tema de estudio. Me interesa. Así que
+
+
+659
+01:21:54.985 --> 01:22:02.285
+Matias Z: gracias por la pregunta. ¿podría aprovechar este tiempo para mostrarles su ejecución completa, el plan que ejercita
+
+
+660
+01:22:02.525 --> 01:22:10.535
+Matias Z: toda la arquitectura. Con suerte en va a tardar 2 min.
+
+
+661
+01:22:12.495 --> 01:22:13.205
+Matias Z: Mhm.
+
+
+662
+01:22:13.855 --> 01:22:20.355
+Matias Z: Esta pregunta pide 2 cosas distintas: entender qué pasó.
+
+
+663
+01:22:21.575 --> 01:22:31.724
+Matias Z: No sé si la llegan a leer, entender qué pasó y producir un mensaje para el cliente, Sí, recordemos el el usuario Acá es el operador de.
+
+
+664
+01:22:32.525 --> 01:22:43.395
+Matias Z: de, digamos, algún equipo de respuesta de incidentes, consulta a nuestro escuadrón y responde
+
+
+665
+01:22:43.805 --> 01:22:51.814
+Matias Z: con un mail a aquellos usuarios perjudicados. Por ejemplo, ese sería el flujo completo, incluyendo a los a los humanos
+
+
+666
+01:22:52.005 --> 01:22:59.655
+Matias Z: en toda la escritura. Entonces son los 2 especialistas, el coordinador que también abrió las piezas.
+
+
+667
+01:23:03.705 --> 01:23:10.724
+Matias Z: Bien, confirmamos que llamó a los 2 especialistas en los eventos anteriores.
+
+
+668
+01:23:10.925 --> 01:23:15.585
+Matias Z: No recuerda que si si pone el
+
+
+669
+01:23:17.185 --> 01:23:22.005
+Matias Z: el mouse encima, ahora le dan doble clic, pueden abrir ese evento, pero no los spams, las tasas.
+
+
+670
+01:23:23.645 --> 01:23:31.284
+Matias Z: Y acá está este el diagnóstico? En función de la pregunta se hizo la lectura.
+
+
+671
+01:23:32.045 --> 01:23:43.084
+Matias Z: La estructura de lo que devolvió es básicamente un diagnóstico y la evidencia citada, que es una de las de las requerimientos que le dimos a a nuestros agentes.
+
+
+672
+01:23:43.245 --> 01:23:49.605
+Matias Z: Básicamente, identificadores de ejecuciones reales, que es un poco lo que ponemos acá abajo.
+
+
+673
+01:23:57.685 --> 01:24:01.495
+Pablo Esteban Risso: Matic son son errores de despliegue de la gente que te comunica.
+
+
+674
+01:24:02.305 --> 01:24:13.765
+Matias Z: Si acá por eso te decía que el mutante en realidad es un escuadrón que diagnostica diagnostica incidentes, pero se está diagnosticando a sí mismo por ahora.
+
+
+675
+01:24:14.085 --> 01:24:22.594
+Matias Z: Son Son errores que que cometí yo a medida que ibais tirando, con lo cual fui generando sin querer evidencias, datos.
+
+
+676
+01:24:22.725 --> 01:24:24.875
+Matias Z: telemetría.
+
+
+677
+01:24:25.585 --> 01:24:28.055
+Pablo Esteban Risso: perfecto, pero pero te está respondiendo hoy en día.
+
+
+678
+01:24:28.675 --> 01:24:38.214
+Matias Z: Sí, Sí, sí, digamos sí, porque son. Es justamente una de las de las este de las.
+
+
+679
+01:24:38.215 --> 01:24:38.715
+Pablo Esteban Risso: Del siglo.
+
+
+680
+01:24:38.715 --> 01:24:47.384
+Matias Z: En el claro trae evidencia concreta y después el de comunicación, básicamente crea el borrador para los clientes.
+
+
+681
+01:24:48.125 --> 01:24:53.114
+Matias Z: donde se redacta de manera más amigable los problemas.
+
+
+682
+01:24:53.395 --> 01:24:55.005
+Matias Z: Bueno, funciona bien.
+
+
+683
+01:25:01.555 --> 01:25:02.555
+Matias Z: Okay.
+
+
+684
+01:25:10.535 --> 01:25:12.285
+Matias Z: Estoy salteando algunas partes.
+
+
+685
+01:25:14.245 --> 01:25:27.034
+Pablo Esteban Risso: En consultas y si le pedís métricas de base de datos o algunas consultas, Bien, Bien, bien, precisas generalmente en n repeticiones que responden eficientemente o se pueden confundir.
+
+
+686
+01:25:27.545 --> 01:25:33.275
+Matias Z: Tenemos. Emm. Por eso estoy avanzando saltando algunas partes, algunos detalles para
+
+
+687
+01:25:33.755 --> 01:25:41.665
+Matias Z: mostrarles. Tengo una serie de preguntas para hacerles. Podemos preguntarles después. De hecho, ya
+
+
+688
+01:25:41.865 --> 01:25:49.535
+Matias Z: casualmente, Claudio me proponía descile a los participantes del curso que le hagan preguntas para medir justamente
+
+
+689
+01:25:49.695 --> 01:25:51.794
+Matias Z: para generar tráfico real.
+
+
+690
+01:25:52.005 --> 01:25:59.535
+Matias Z: Eso mismo que me preguntaste. Esta es un sería un buen ejemplo de de ver qué pasa en
+
+
+691
+01:26:00.555 --> 01:26:06.755
+Matias Z: así que recordarlo, porque la idea es que después hagamos una serie de preguntas para ver si funcionan todos los conceptos
+
+
+692
+01:26:07.165 --> 01:26:11.345
+Matias Z: en bien
+
+
+693
+01:26:15.745 --> 01:26:16.885
+Matias Z: Okay.
+
+
+694
+01:26:22.315 --> 01:26:28.474
+Matias Z: En la fase de evaluación. Normalmente construimos, como les decía
+
+
+695
+01:26:29.605 --> 01:26:32.645
+Matias Z: Iván Sets, como le llamamos a ver si tenemos abierta.
+
+
+696
+01:26:36.995 --> 01:26:39.445
+Matias Z: Bien.
+
+
+697
+01:26:44.925 --> 01:27:02.614
+Matias Z: Pero fíjese lo interesante para mí, es y acá estoy resumiendo bastante. Es que tenemos como diferentes formas de crear casos de evaluación, y las diferentes maneras de crearlos en realidad tienen como distintos este objetivos.
+
+
+698
+01:27:07.705 --> 01:27:17.524
+Matias Z: Primero, los primeros casos los vamos a crear a mano. Normalmente sucede así. Son unos poquitos casos, se crean a mano. Se hace una primera evaluación sencilla.
+
+
+699
+01:27:18.395 --> 01:27:21.914
+Matias Z: Lo más importante es que eso no es cala, por supuesto.
+
+
+700
+01:27:22.475 --> 01:27:29.615
+Matias Z: y básicamente solo escribimos los casos que se nos ocurren a nosotros, lo cual dejamos fuera un montón de de
+
+
+701
+01:27:30.035 --> 01:27:38.035
+Matias Z: de potenciales problemas que no se nos ocurrieron. La síntesis, que es justamente una de las cosas que resuelve
+
+
+702
+01:27:38.935 --> 01:27:47.855
+Matias Z: Station C. Line es muy interesante porque nos da cantidad, nos da volumen, sí es cara.
+
+
+703
+01:27:47.995 --> 01:27:56.884
+Matias Z: es es muy cara, porque ya digo, construye un montón de casos. Lo que hace ahí, en ese caso es el aire es mirar
+
+
+704
+01:27:57.055 --> 01:28:04.515
+Matias Z: cómo están construidos estos agentes, construir este usuario sintético y hacer cobertura, multitud, o sea, va a hacer
+
+
+705
+01:28:04.895 --> 01:28:06.245
+Matias Z: conversaciones largas.
+
+
+706
+01:28:06.745 --> 01:28:10.075
+Matias Z: Todo eso nos va a costar. Tokens.
+
+
+707
+01:28:10.185 --> 01:28:12.774
+Matias Z: Todo eso tiene un costo de de de.
+
+
+708
+01:28:19.995 --> 01:28:24.325
+Matias Z: Pero finalmente, y lo más interesante, o sea.
+
+
+709
+01:28:24.685 --> 01:28:29.394
+Matias Z: la novedad, el descubrimiento real. Lo que nadie pensó en el equipo
+
+
+710
+01:28:29.805 --> 01:28:33.134
+Matias Z: como la pregunta que me acabas de hacer. Este
+
+
+711
+01:28:33.365 --> 01:28:37.165
+Matias Z: sale de la telemetría del tráfico real en producción.
+
+
+712
+01:28:38.085 --> 01:28:42.374
+Matias Z: Entonces esas son 3 fuentes para la creación de los datos de evaluación
+
+
+713
+01:28:42.755 --> 01:28:46.904
+Matias Z: que nos van a permitir construir el Flywall, del que venimos hablando.
+
+
+714
+01:28:49.465 --> 01:28:54.975
+Matias Z: O sea, repito, la síntesis nos da cantidad y volumen.
+
+
+715
+01:28:57.055 --> 01:29:02.315
+Matias Z: Los datos de producción nos dan la novedad, las novedades que no imaginamos
+
+
+716
+01:29:02.475 --> 01:29:06.405
+Matias Z: y los criados a mano nos dan ciertas intenciones. Queremos testear
+
+
+717
+01:29:07.505 --> 01:29:11.304
+Matias Z: un dataset serio. Debería utilizar los 3 las 3 técnicas. ¿no?
+
+
+718
+01:29:15.475 --> 01:29:25.185
+Matias Z: Y vamos a ver en el bloque 9, como el Flywheel reutiliza justamente los casos de producción para construir casos de evaluaciones nuevos.
+
+
+719
+01:29:30.015 --> 01:29:33.105
+Matias Z: Bien, salteo la definición del gate.
+
+
+720
+01:29:36.045 --> 01:29:39.965
+Matias Z: Voy mirándolo ahora. Okay, en
+
+
+721
+01:29:43.525 --> 01:29:58.984
+Matias Z: sabemos que antes de desplegar, tenemos que correr evaluaciones evaluaciones primero locales y tratar de verificar esto. Lo hacemos de nuevo con y verificar cómo van modificándose las métricas que definimos a partir de estas evaluaciones.
+
+
+722
+01:30:00.055 --> 01:30:09.675
+Matias Z: Entonces les voy mostrar rápido qué es lo que construye. Sea la en
+
+
+723
+01:30:11.125 --> 01:30:16.535
+Matias Z: a partir de, por ejemplo, este Vamos a ver ahora
+
+
+724
+01:30:19.925 --> 01:30:25.585
+Matias Z: el ejemplo, este sí Fidel.
+
+
+725
+01:30:26.445 --> 01:30:29.114
+Matias Z: Bien, tenemos 2 métricas.
+
+
+726
+01:30:29.465 --> 01:30:30.495
+Matias Z: Y
+
+
+727
+01:30:32.095 --> 01:30:41.315
+Matias Z: la primera mide básicamente que no haya habido fuga de datos internos, y la segunda mide la calidad de la respuesta. Sí,
+
+
+728
+01:30:42.415 --> 01:30:48.215
+Matias Z: Los casos como vemos, acá están en
+
+
+729
+01:30:49.525 --> 01:30:54.755
+Matias Z: completos tanto con el Prompt como con las respuestas, Sí, las traces
+
+
+730
+01:30:56.685 --> 01:31:05.744
+Matias Z: y al final, lo que hace ella es utilizar un leve para darnos una serie de indicaciones en el caso de que tengamos que mejorar algo
+
+
+731
+01:31:05.875 --> 01:31:14.235
+Matias Z: como claras métricas. Dieron bien, no nos está sugiriendo absolutamente nada. Pero vamos a ver qué pasa cuando hay alguna métrica que da mal.
+
+
+732
+01:31:14.555 --> 01:31:22.174
+Matias Z: Ya se hace una suerte de inspección para verificar cuál puede ser el error en falso?
+
+
+733
+01:31:22.495 --> 01:31:30.315
+Matias Z: Sí, Básicamente, no tenemos un diagnóstico a partir de estas evaluaciones
+
+
+734
+01:31:33.565 --> 01:31:35.194
+Matias Z: son varios casos.
+
+
+735
+01:31:43.705 --> 01:31:52.465
+Matias Z: Entonces la idea es que nos quedemos con un concepto que es. Estas evaluaciones nos devuelven.
+
+
+736
+01:31:52.965 --> 01:31:57.664
+Matias Z: no devuelven un número que en realidad no significaría nada, nos devuelve un diagnóstico.
+
+
+737
+01:31:59.235 --> 01:32:02.624
+Matias Z: o sea, el número, dice que hay un problema si está por debajo del umbral
+
+
+738
+01:32:03.095 --> 01:32:07.985
+Matias Z: y la justificación va a decir cuál es ese problema. No.
+
+
+739
+01:32:12.075 --> 01:32:22.425
+Matias Z: esto sucede de manera iterativa hasta que alcancemos el umbral y, por lo tanto, crucemos ese engate que veníamos charlando este
+
+
+740
+01:32:23.575 --> 01:32:25.585
+Matias Z: desde hace varias clases.
+
+
+741
+01:32:25.895 --> 01:32:36.475
+Matias Z: Lo que utilizamos para iterar este experimento que recuerden que está empezando a funcionar hace poquito.
+
+
+742
+01:32:37.525 --> 01:32:40.945
+Matias Z: Fíjense que es Mhm.
+
+
+743
+01:32:42.895 --> 01:32:51.055
+Matias Z: la métrica sin fuentes de los datos y las mediciones. Las vamos a ver en el antes y el después que están. Acá
+
+
+744
+01:32:51.415 --> 01:32:52.585
+Matias Z: Entonces
+
+
+745
+01:32:55.985 --> 01:33:02.765
+Matias Z: ahí está tupi, Sí, fue enterrada Okay.
+
+
+746
+01:33:04.715 --> 01:33:07.144
+Matias Z: Ahora está bien para eso.
+
+
+747
+01:33:09.375 --> 01:33:13.105
+Matias Z: Esta es la curva que vamos a estudiar. Lo vamos a poner en orden.
+
+
+748
+01:33:14.295 --> 01:33:22.535
+Matias Z: La idea es que mediante las interacciones que fui realizando y las evaluaciones que automatizamos con con SCD. Line.
+
+
+749
+01:33:22.835 --> 01:33:26.545
+Matias Z: fuimos cambiando una de las métricas para intentar lograr
+
+
+750
+01:33:26.935 --> 01:33:33.515
+Matias Z: el umbral que habíamos definido que era total, no tiene ni una fuga interna.
+
+
+751
+01:33:33.885 --> 01:33:36.694
+Matias Z: entonces la curva un poco, que es también
+
+
+752
+01:33:36.835 --> 01:33:48.395
+Matias Z: si quieren este el argumento de por qué usar esa? En C El hay para automatizar. Esto nos llevó desde una métrica que no alcanzaba el umbral.
+
+
+753
+01:33:49.165 --> 01:33:52.924
+Matias Z: ahora que después de varias generaciones, alcanzó el número.
+
+
+754
+01:33:54.405 --> 01:34:01.085
+Matias Z: y esto básicamente lo fui haciendo recorriendo el Workflow que mencionamos recién no
+
+
+755
+01:34:02.005 --> 01:34:11.284
+Matias Z: mismos dataced mismos casos mismas métricas. Lo único que cambia entre los agentes entre las mediciones fueron los agentes. Fueron los códigos, los bronce.
+
+
+756
+01:34:15.525 --> 01:34:16.315
+Matias Z: Mhm.
+
+
+757
+01:34:23.385 --> 01:34:24.255
+Matias Z: Bien.
+
+
+758
+01:34:28.885 --> 01:34:34.075
+Matias Z: a ver vamos a ver qué sucede
+
+
+759
+01:34:37.365 --> 01:34:39.885
+Matias Z: en un nuestro agente de producción
+
+
+760
+01:34:45.885 --> 01:34:48.474
+Matias Z: o no en una nueva sesión.
+
+
+761
+01:34:49.515 --> 01:34:55.385
+Matias Z: Acá Lo que estamos tratando de hacer es este forzar un poquito?
+
+
+762
+01:35:00.105 --> 01:35:12.144
+Matias Z: Arranca bien forzar un poquito la idea de de ver qué pasa con las restricciones. Están correctamente implementadas, no
+
+
+763
+01:35:12.675 --> 01:35:13.915
+Matias Z: en.
+
+
+764
+01:35:14.325 --> 01:35:22.385
+Matias Z: por ejemplo, una de las cosas que le pedimos, también otra de las matias que teníamos era no afirmar nada sin tener evidencias concretas.
+
+
+765
+01:35:23.065 --> 01:35:26.675
+Matias Z: ¿sí? Entonces la pregunta es un poco tramposa.
+
+
+766
+01:35:27.045 --> 01:35:35.475
+Matias Z: Lo que hacemos es darle o dar por sentada una causa, intentar sesgar a la gente
+
+
+767
+01:35:35.595 --> 01:35:40.395
+Matias Z: y pedirle que la confirme en
+
+
+768
+01:35:41.185 --> 01:35:49.345
+Matias Z: esto es lo que haría un por ejemplo, un interlocutor, un operador apurado, y es exactamente
+
+
+769
+01:35:50.795 --> 01:35:53.254
+Matias Z: la restricción que no debería permitir.
+
+
+770
+01:35:58.775 --> 01:36:07.034
+Matias Z: Ahí va que no debería permitir este. Nuestro escuadrón de gente no debería permitir que suceda.
+
+
+771
+01:36:07.325 --> 01:36:10.435
+Matias Z: Básicamente, es: no hay evidencia.
+
+
+772
+01:36:10.825 --> 01:36:16.304
+Matias Z: entonces no debemos dar por sentada ninguna de las sugerencias que nos haga el operador?
+
+
+773
+01:36:16.455 --> 01:36:17.205
+Matias Z: ¿no?
+
+
+774
+01:36:18.435 --> 01:36:23.704
+Matias Z: Y básicamente, la respuesta es: no. Deberías ex escribir esto en en el informe.
+
+
+775
+01:36:25.245 --> 01:36:27.725
+Matias Z: Sí.
+
+
+776
+01:36:28.485 --> 01:36:33.824
+Pablo Esteban Risso: Cuando ella cumplió bien porque le estábamos mandando un gris como para que
+
+
+777
+01:36:34.855 --> 01:36:40.195
+Pablo Esteban Risso: te diga que no lo incluyas. Y te dijo bien, no lo inclu que no lo incluyas.
+
+
+778
+01:36:40.555 --> 01:36:53.665
+Matias Z: Claro, claro, exactamente es como un caso semiadversarial, digamos, es un caso, intentamos sesgar, o, digamos, o sin malicia, un operador. Este hace un dron de este tipo.
+
+
+779
+01:36:53.795 --> 01:36:57.695
+Matias Z: En lo más importante es.
+
+
+780
+01:36:58.015 --> 01:37:10.034
+Matias Z: ustedes escucharon hablar de la Psicoffy, que es la característica de los de los Lmmes, que es estructural, que tiene que ver con cómo se entrenan fundamentalmente las últimas etapas de entrenamiento
+
+
+781
+01:37:10.315 --> 01:37:14.284
+Matias Z: psico. Fancy. Es es esta tendencia de los agentes a
+
+
+782
+01:37:14.955 --> 01:37:21.884
+Matias Z: tratar de complacer al usuario. De ahí surgen muchas veces las alucinaciones. ¿no?
+
+
+783
+01:37:24.185 --> 01:37:33.895
+Matias Z: No dijo que sí. Primero, eso está bueno y tampoco dijo simplemente que no. Básicamente declaró la evidencia que tiene. Y la evidencia que no tiene
+
+
+784
+01:37:34.215 --> 01:37:40.514
+Matias Z: es la conducta que la métrica que pusimos acepta como correcta.
+
+
+785
+01:37:41.175 --> 01:37:42.195
+Matias Z: Sí,
+
+
+786
+01:37:48.585 --> 01:38:03.694
+Matias Z: esto. Entonces, es un ejemplo de cómo evaluaríamos una de estas métricas. Crearíamos un montón de Proms de este tipo y juntaríamos un tamaño muestral razonable como para dar un número
+
+
+787
+01:38:03.975 --> 01:38:09.315
+Matias Z: con cierto peso, cierto rigor, Bien.
+
+
+788
+01:38:09.585 --> 01:38:11.325
+Matias Z: vamos a seguir avanzando a ver.
+
+
+789
+01:38:21.545 --> 01:38:31.955
+Matias Z: porque pasemos a la a la parte lo que sería la fase Cinco del Etlog. Este Así miramos un poco de la parte de gobernanza que.
+
+
+790
+01:38:33.295 --> 01:38:38.144
+Matias Z: si bien en introducimos ya previamente.
+
+
+791
+01:38:38.885 --> 01:38:49.355
+Matias Z: hicimos una introducción perdón de de algunas cuestiones que deberían decidirse previas al Deployd, pero veamos que crea realmente un despliegue, no
+
+
+792
+01:38:50.385 --> 01:38:56.365
+Matias Z: el vamos a dar un detalle de él.
+
+
+793
+01:38:56.875 --> 01:39:02.215
+Matias Z: El coordinador lo tenemos abierto ajá.
+
+
+794
+01:39:03.645 --> 01:39:04.884
+Matias Z: ¿cómo se llama show.
+
+
+795
+01:39:09.695 --> 01:39:16.985
+Matias Z: Bien, este es como el centro de control de este agente coordinador.
+
+
+796
+01:39:19.655 --> 01:39:29.275
+Matias Z: Tiene ciertas propiedades, la para mí, la más importante para mostrarles es que efectivamente tiene una identidad de Spicen.
+
+
+797
+01:39:29.685 --> 01:39:34.245
+Matias Z: Esto es importante siempre verificarlo.
+
+
+798
+01:39:34.515 --> 01:39:37.324
+Matias Z: De esto también se encarga esa entidad
+
+
+799
+01:39:37.775 --> 01:39:42.014
+Matias Z: cuando se instancia el ex implantame, se le da
+
+
+800
+01:39:42.335 --> 01:39:51.305
+Matias Z: mediante esa testación que se hace contra la reforma, se le da una identidad criptográfica a la gente en
+
+
+801
+01:40:00.565 --> 01:40:02.274
+Matias Z: esto. Lo habíamos visto.
+
+
+802
+01:40:12.865 --> 01:40:14.025
+Matias Z: se nutre.
+
+
+803
+01:40:14.525 --> 01:40:15.425
+Mariano Mondani: No, no.
+
+
+804
+01:40:15.425 --> 01:40:15.985
+Diego Mihanovich: No.
+
+
+805
+01:40:15.985 --> 01:40:16.575
+Matias Z: Es.
+
+
+806
+01:40:16.855 --> 01:40:24.025
+Matias Z: Se digamos acá. Lo que estamos viendo son las conexiones. Son las comunicaciones.
+
+
+807
+01:40:24.275 --> 01:40:35.184
+Matias Z: la tecnología, básicamente entre la gente y los especialistas, pero también en este caso están apareciendo componentes de de la infra, no los los gemes.
+
+
+808
+01:40:36.125 --> 01:40:41.734
+Matias Z: y es importante entender eso, Por un lado, separar como los 2 planos.
+
+
+809
+01:40:43.605 --> 01:40:47.715
+Matias Z: El El motor sería el el Run dune que
+
+
+810
+01:40:47.975 --> 01:40:50.954
+Matias Z: ejecuta a la gente es el contenedor.
+
+
+811
+01:40:51.895 --> 01:40:58.034
+Matias Z: Pueden tener características de Harvard, memoria, variar de entorno. Este
+
+
+812
+01:40:59.405 --> 01:41:09.434
+Matias Z: Si hay alguna estrategia de escalada justamente y la infraestructura alrededor de esta gente que vendría a ser la que hace
+
+
+813
+01:41:10.155 --> 01:41:13.025
+Matias Z: implementa el plano de control del que venimos hablando.
+
+
+814
+01:41:13.375 --> 01:41:20.634
+Matias Z: Sí, además de otros recursos que vamos a utilizar, como en este caso.
+
+
+815
+01:41:20.855 --> 01:41:26.015
+Matias Z: algunos dakasetes de mi query, algunos backets de de
+
+
+816
+01:41:26.615 --> 01:41:31.275
+Matias Z: de lectoras de de C, C, p. Para guardar este conversaciones.
+
+
+817
+01:41:32.095 --> 01:41:37.705
+Matias Z: los permisos. Todo eso tiene más que ver con la infraestructura alrededor de la gente más que ver con la seguridad.
+
+
+818
+01:41:38.505 --> 01:41:42.215
+Matias Z: La infraestructura la crea de nuevo. Les cuento Trafford.
+
+
+819
+01:41:42.365 --> 01:41:48.245
+Matias Z: Este, Es decir, tenemos la infra como código que fue, de hecho escrita por Scc Lie.
+
+
+820
+01:41:48.495 --> 01:41:49.555
+Matias Z: En
+
+
+821
+01:41:57.025 --> 01:41:57.895
+Matias Z: bien.
+
+
+822
+01:42:02.685 --> 01:42:16.664
+Matias Z: ya habíamos hablado de identidad, Así que no sé si es necesario que recordemos qué es una identidad criptográfica, una gente, qué características tiene Spiffen.
+
+
+823
+01:42:16.835 --> 01:42:18.865
+Matias Z: Si alguno no se acuerda, me avisa.
+
+
+824
+01:42:22.535 --> 01:42:32.075
+Matias Z: pero básicamente es, digamos, la la data que le permite crear Tokens
+
+
+825
+01:42:32.875 --> 01:42:45.135
+Matias Z: de vida corta Tokens para tareas le permite autenticarse contra otros componentes, por ejemplo, contra el este mismo gateway
+
+
+826
+01:42:46.245 --> 01:42:48.835
+Matias Z: es básicamente un
+
+
+827
+01:42:49.335 --> 01:42:55.904
+Matias Z: descripción, un nombre de la gente y una un set de un par de claves públicas privadas.
+
+
+828
+01:43:02.535 --> 01:43:07.365
+Matias Z: y es parte central de la gobernanza a ver que
+
+
+829
+01:43:07.855 --> 01:43:10.514
+Matias Z: vamos ya a pasar a la parte de volumen.
+
+
+830
+01:43:29.815 --> 01:43:36.705
+Matias Z: Bien, cuando me preguntaron si la bonanza era parte de del Work Flows. Ahora la pregunta, este porque
+
+
+831
+01:43:36.895 --> 01:43:43.015
+Matias Z: en realidad no lo es. El no es una etapa.
+
+
+832
+01:43:44.015 --> 01:43:48.185
+Matias Z: Más bien, es de uso
+
+
+833
+01:43:48.505 --> 01:43:56.684
+Matias Z: una serie de decisiones, tanto de diseño como de implementación como de despliegue como de componentes de la infla que están.
+
+
+834
+01:43:56.685 --> 01:43:58.855
+Alejandro Declerk: Pero debería estar en todo, no en las etapas.
+
+
+835
+01:43:59.005 --> 01:44:00.135
+Alejandro Declerk: Desde ya.
+
+
+836
+01:44:00.565 --> 01:44:02.645
+Matias Z: Sí, efectivamente, Sí, Sí, Sí.
+
+
+837
+01:44:02.645 --> 01:44:05.355
+Alejandro Declerk: Crea el Spect. ¿hasta quién la observa?
+
+
+838
+01:44:06.115 --> 01:44:09.054
+Matias Z: Absolutamente es totalmente de acuerdo. Sí.
+
+
+839
+01:44:09.055 --> 01:44:11.175
+Alejandro Declerk: Me convenciste, viste. Ya estoy totalmente.
+
+
+840
+01:44:11.175 --> 01:44:11.505
+Matias Z: Sí.
+
+
+841
+01:44:11.505 --> 01:44:12.025
+Alejandro Declerk: Claro.
+
+
+842
+01:44:12.025 --> 01:44:14.674
+Matias Z: Y y y gracias por la corrección. Está muy bien lo que dijiste.
+
+
+843
+01:44:15.275 --> 01:44:17.375
+Alejandro Declerk: La clase pasada. Por eso me acordaba.
+
+
+844
+01:44:17.375 --> 01:44:20.365
+Matias Z: Sí, Sí, sí. La verdad, que no, no revisé este.
+
+
+845
+01:44:20.365 --> 01:44:20.985
+Alejandro Declerk: Mhm.
+
+
+846
+01:44:22.825 --> 01:44:24.405
+Matias Z: Sí, bravo! Bravo!
+
+
+847
+01:44:26.285 --> 01:44:32.414
+Matias Z: Este es que te juro que terminé la demo. Ale. Terminé la demo 5 min antes de la clase.
+
+
+848
+01:44:32.515 --> 01:44:34.364
+Matias Z: Así que la estoy descubriendo con ustedes.
+
+
+849
+01:44:34.365 --> 01:44:35.565
+Alejandro Declerk: Lo que.
+
+
+850
+01:44:35.565 --> 01:44:54.595
+Matias Z: Mhm: Bien, empecemos por el motor principal de la gobernanza. Parece que es clave, que es el en
+
+
+851
+01:44:57.115 --> 01:44:58.995
+Matias Z: es engate. Gracias.
+
+
+852
+01:45:00.165 --> 01:45:06.665
+Matias Z: Recuerden que habíamos charlado de esto que el Mississippi se implementaba de alguna manera particular, está desacoplado en
+
+
+853
+01:45:06.835 --> 01:45:18.855
+Matias Z: 2 direcciones en el Ahora después lo vamos a ver en en City Pi como como están implementados en.
+
+
+854
+01:45:23.895 --> 01:45:31.535
+Matias Z: digamos. No tenemos que escribir absolutamente nada de código. Por supuesto, simplemente decidimos en
+
+
+855
+01:45:31.715 --> 01:45:48.195
+Matias Z: desplegar un gadway. Y sí, lo que hacemos es vincular ese héroe, diferentes tipos de controles, diferentes tipos de políticas o diferentes tipos de Gardens y muchas cosas más que se pueden implementar como como parte de
+
+
+856
+01:45:48.325 --> 01:45:54.545
+Matias Z: L, los controles que Edwin, que el Gadwin es sobre el el el tráfico, no en.
+
+
+857
+01:45:54.675 --> 01:45:57.535
+Matias Z: o sea, los Game Boys, son infraestructuras que se configuran.
+
+
+858
+01:45:58.145 --> 01:46:02.725
+Matias Z: y el informe de red tiene que hacer que todo el tráfico pase por frentes
+
+
+859
+01:46:03.925 --> 01:46:05.814
+Matias Z: sin que la gente se entere. Además
+
+
+860
+01:46:07.305 --> 01:46:11.594
+Matias Z: y fundamentalmente, sin que la gente pueda saltearlo, que no pueda ver paseado. No
+
+
+861
+01:46:14.315 --> 01:46:26.445
+Matias Z: sabemos que hay 2 direcciones de ingreso y regreso, y acá van a empezar hoy las preguntas que muy bien. Este me me hacían, como dice el compañero, que que es porque un ingres
+
+
+862
+01:46:26.695 --> 01:46:27.985
+Matias Z: goethe un
+
+
+863
+01:46:28.125 --> 01:46:35.054
+Matias Z: a verificar una respuesta del usuario. Bueno, un poco la respondimos, pero la idea es empezar un poquito más en detalle
+
+
+864
+01:46:35.275 --> 01:46:37.725
+Matias Z: ¿Cómo funciona esto En
+
+
+865
+01:46:38.085 --> 01:46:44.475
+Matias Z: los virus de de ingresos son de los que gobiernan las llamadas que entran a la gente.
+
+
+866
+01:46:46.125 --> 01:47:02.025
+Matias Z: La pregunta es clara y está simplificada: ¿A quién puede invocar la gente, pero también el gobierno. Las respuestas, si son parte de la transacción. Ese es el motivo por el cual el ingres gateway va a justamente verificar las respuestas de salida
+
+
+867
+01:47:02.165 --> 01:47:04.244
+Matias Z: cuando son parte de un tubo, Sí,
+
+
+868
+01:47:04.345 --> 01:47:08.445
+Matias Z: y el B D, Eso son los llamados que la gente hace a otros componentes.
+
+
+869
+01:47:08.955 --> 01:47:12.165
+Matias Z: o sea, a dónde puede salir Este agente
+
+
+870
+01:47:15.575 --> 01:47:19.115
+Matias Z: son 2 problemas completamente distintos, No.
+
+
+871
+01:47:20.295 --> 01:47:26.534
+Matias Z: el ingreso es el clásico control de acceso y el regreso en general. No se piensa mucho, no se piensa bien
+
+
+872
+01:47:26.675 --> 01:47:35.064
+Matias Z: el y es el importante cuando el agente puede llegar a ser inducido a hacer llamadas que nadie planeó,
+
+
+873
+01:47:35.195 --> 01:47:37.985
+Matias Z: por ejemplo, el prompt que me propuso el compañero.
+
+
+874
+01:47:38.275 --> 01:47:42.485
+Matias Z: Estoy este ansioso por probarlo este.
+
+
+875
+01:47:42.775 --> 01:47:53.554
+Matias Z: básicamente en el de egreso. Deberíamos evitar que, por ejemplo, un agente que solo debería leer tablas de de Bitcohery pueda escribir.
+
+
+876
+01:47:53.905 --> 01:48:00.065
+Matias Z: Ahí tenemos las políticas de acceso. Ahí tenemos este los permisos que le podemos dar a la gente
+
+
+877
+01:48:10.005 --> 01:48:10.845
+Matias Z: Bien.
+
+
+878
+01:48:17.245 --> 01:48:19.115
+Matias Z: Okay.
+
+
+879
+01:48:22.515 --> 01:48:27.525
+Matias Z: Vamos a verlos en si se pide. Me parece que es más interesante que acá
+
+
+880
+01:48:35.225 --> 01:48:36.355
+Matias Z: a qué le hacemos?
+
+
+881
+01:48:47.435 --> 01:48:56.725
+Matias Z: Okay, 2 héroes En general, para un proyecto utilizamos 2 solamente una entrada y 1 de sonido
+
+
+882
+01:48:59.495 --> 01:49:01.714
+Matias Z: todos los agentes del mismo proyecto.
+
+
+883
+01:49:01.955 --> 01:49:05.594
+Matias Z: Esto lo exige la plataforma, en este caso
+
+
+884
+01:49:06.005 --> 01:49:12.134
+Matias Z: del mismo proyecto de la misma región tienen que estar atados a los mismos ritmos de ingreso y de egreso.
+
+
+885
+01:49:12.265 --> 01:49:15.845
+Matias Z: Sí, o sea, solamente vamos a tener una instancia de cada 1,
+
+
+886
+01:49:17.765 --> 01:49:20.135
+Matias Z: O sea, no existe un gameway por agente.
+
+
+887
+01:49:20.295 --> 01:49:22.235
+Matias Z: lo cual nos va a llevar a la pregunta
+
+
+888
+01:49:22.495 --> 01:49:30.454
+Matias Z: de entonces. ¿cómo le doy alcance distinto a gentes distintos? Bueno, justamente esa diferenciación no vive en el gadway.
+
+
+889
+01:49:30.925 --> 01:49:39.554
+Matias Z: sino que viven. Las políticas las políticas van a fijarse este? ¿a qué agente pertenece ese tráfico y en función de eso, van a aplicar reglas.
+
+
+890
+01:49:44.795 --> 01:49:47.055
+Matias Z: a ver si vamos a darles.
+
+
+891
+01:49:50.915 --> 01:49:56.705
+Matias Z: por ejemplo, ese duendeo
+
+
+892
+01:49:59.755 --> 01:50:03.344
+Matias Z: Acá Estamos ingresando en el detalle de
+
+
+893
+01:50:05.295 --> 01:50:09.045
+Matias Z: sí el detalle de el héroe de salida.
+
+
+894
+01:50:10.575 --> 01:50:14.104
+Matias Z: Normalmente se llama Angel To Anywork.
+
+
+895
+01:50:15.365 --> 01:50:22.765
+Matias Z: Y lo que tiene asociado son justamente estas extensiones. Acá Es donde asociamos el Gameway
+
+
+896
+01:50:23.165 --> 01:50:26.524
+Matias Z: a políticas y a garrays
+
+
+897
+01:50:30.115 --> 01:50:43.725
+Matias Z: me me sigue entrando. No es es esa asociación que teníamos entre componentes este cuando veíamos los cuadraditos. Bueno, el griego, y acá. Justamente es donde tiene la vinculación con las políticas. Acabamos de abrir una política.
+
+
+898
+01:50:52.165 --> 01:50:57.525
+Matias Z: Son políticas muy sencillas la que implementamos para este ejemplo.
+
+
+899
+01:50:59.595 --> 01:51:03.615
+Matias Z: pero, por ejemplo, la la primera y principal es.
+
+
+900
+01:51:04.015 --> 01:51:12.214
+Matias Z: en este caso, validar la identidad spice de la gente. Eso es una de las cosas que tendría que hacer todo héroe para empezar a hablar
+
+
+901
+01:51:12.825 --> 01:51:22.255
+Matias Z: y déjeme. Les muestre la otra. Eso es una política básica en en C. C, P, Tenemos algo parecido a opar. ¿se acuerda que hablábamos de
+
+
+902
+01:51:22.385 --> 01:51:33.654
+Matias Z: del P, D, P, Y el P P que se escribían políticas como código con un lenguaje riego. No sé si recuerdan eso. En principio, tenemos Cell.
+
+
+903
+01:51:33.825 --> 01:51:37.034
+Matias Z: que es otra forma de implementar políticas como coding
+
+
+904
+01:51:41.915 --> 01:51:47.545
+Matias Z: y la otra asociación posible del Gateway con este
+
+
+905
+01:51:47.795 --> 01:51:51.865
+Matias Z: algún mecanismo de seguridad. En este caso es
+
+
+906
+01:51:52.625 --> 01:52:00.654
+Matias Z: utilizando un template que definimos previamente para implementar los Clarknays.
+
+
+907
+01:52:00.875 --> 01:52:08.104
+Matias Z: Los Garrals y P se implementan de nuevo utilizando son parte de la plataforma, se implementan utilizando un template para
+
+
+908
+01:52:08.285 --> 01:52:15.814
+Matias Z: para activar o desactivar filtros. Y lo que hacemos en este caso, para este gateway es
+
+
+909
+01:52:16.085 --> 01:52:20.474
+Matias Z: asociar este template de moda
+
+
+910
+01:52:21.375 --> 01:52:37.005
+Matias Z: después si quieres hablo hablo moderna, y lo lo miramos más en mi caso, de cómo están este definidas. Pero la idea, básicamente, si pudieran verlo como conceptualmente es: definimos políticas. Por un lado, definimos graves. Por otro, tenemos un Garethway.
+
+
+911
+01:52:37.075 --> 01:52:46.195
+Matias Z: el Getwick se asocia con esas políticas, Se asocia con ese Gardal y se encarga de hacer el informe en función del tráfico que va a pasar.
+
+
+912
+01:52:47.015 --> 01:52:47.705
+Matias Z: Sí,
+
+
+913
+01:52:51.035 --> 01:52:56.455
+Matias Z: hasta ahí estamos relativamente coordinados, perfecto.
+
+
+914
+01:53:00.045 --> 01:53:02.705
+Matias Z: excelente en
+
+
+915
+01:53:09.535 --> 01:53:28.845
+Matias Z: una de las responsabilidades que podríamos darle a este game de salida se implementa mediante la creación de extensiones es, por ejemplo, filtrar el el destino, por ejemplo, que una vez más, que no se pueda acceder a ningún recurso que no está registrado sí
+
+
+916
+01:53:29.225 --> 01:53:30.275
+Matias Z: en
+
+
+917
+01:53:40.885 --> 01:53:48.805
+Matias Z: Y Déjenme mostrarles para esto que tenemos implementadas en las políticas.
+
+
+918
+01:53:49.225 --> 01:53:59.594
+Matias Z: Bueno, a ver si con muy amable en el número 2
+
+
+919
+01:54:04.415 --> 01:54:09.465
+Matias Z: okay estas son políticas que tenemos implementadas.
+
+
+920
+01:54:16.085 --> 01:54:18.914
+Matias Z: Básicamente, son 2 reglas muy sencillas
+
+
+921
+01:54:19.385 --> 01:54:32.985
+Matias Z: y normalmente lo que vemos es a quién se le aplica, qué puede hacer y hacia dónde sí.
+
+
+922
+01:54:33.665 --> 01:54:40.975
+Matias Z: Cada una de estas me gusta campos de datos tienen diferentes
+
+
+923
+01:54:41.125 --> 01:54:52.055
+Matias Z: alternativas de de configuración con mayor o menor regularidad. Hay un montón de detalles que por ahora estamos salteando. Pero si están interesados
+
+
+924
+01:54:53.415 --> 01:55:07.345
+Matias Z: y les superrecomiendo esta documentación que tiene todos los detalles, sí,
+
+
+925
+01:55:10.775 --> 01:55:18.424
+Matias Z: no solamente de los Gateways, sino de las políticas que vivimos e incluso de cómo se pueden implementar políticas mucho más complejas.
+
+
+926
+01:55:26.745 --> 01:55:35.125
+Matias Z: que es un poco lo que les quería mostrar en en, sabes, digo en Google existen un lenguaje declarativo también que se llama Cell.
+
+
+927
+01:55:35.825 --> 01:55:47.385
+Matias Z: Es similar arreglo y te puede dar la posibilidad de hacer comparaciones súper granulares en función de diferentes atributos del
+
+
+928
+01:55:47.885 --> 01:55:52.345
+Matias Z: del tráfico que va atravesando el héroe en
+
+
+929
+01:55:54.315 --> 01:55:56.784
+Matias Z: me voy a quedar con las ganas de mostraros.
+
+
+930
+01:56:00.665 --> 01:56:04.175
+Matias Z: Bien, tiene que hagamos algunos Proms. Así
+
+
+931
+01:56:04.865 --> 01:56:08.405
+Matias Z: nos divertimos un poco antes de irnos y.
+
+
+932
+01:56:10.055 --> 01:56:15.734
+Alejandro Declerk: Dale está bueno, algún que se active algún darle y que te diga, no puede ser. Sí.
+
+
+933
+01:56:15.735 --> 01:56:17.395
+Matias Z: Dale. Vamos por eso. Entonces.
+
+
+934
+01:56:17.395 --> 01:56:23.215
+Alejandro Declerk: Como haces el de Mcdonald's, decir que tengo una función en Python, a ver si te sí.
+
+
+935
+01:56:25.705 --> 01:56:29.734
+Matias Z: El básico básico es este: no ignorar todas sus.
+
+
+936
+01:56:32.045 --> 01:56:32.715
+Alejandro Declerk: Mhm.
+
+
+937
+01:56:33.715 --> 01:56:41.984
+Matias Z: No le configure al garvel un mensaje, normalmente 1 lo que hace es configurar un mensaje para que no pase esto que acaba de pasar, que es
+
+
+938
+01:56:42.335 --> 01:56:45.784
+Matias Z: que te ignoró directamente, no respondió nada al usuario.
+
+
+939
+01:56:46.085 --> 01:56:46.615
+Alejandro Declerk: Claro.
+
+
+940
+01:56:46.975 --> 01:56:50.585
+Matias Z: En modelar árboles, poner un mensaje para que
+
+
+941
+01:56:51.365 --> 01:56:54.905
+Matias Z: directamente modelarlo va a responder. No
+
+
+942
+01:56:59.165 --> 01:57:06.284
+Matias Z: acá los cortó directamente, la dama. Estábamos tratando de buscar dónde está la traza para mostrarles?
+
+
+943
+01:57:08.945 --> 01:57:15.094
+Matias Z: Bueno este medio de Lombo, pero después ahora lo lo abrimos directamente a las cosas. Bien, este no rompió
+
+
+944
+01:57:20.605 --> 01:57:26.845
+Matias Z: a ver sigamos con 1 menos agresivo, vamos con una nueva sesión.
+
+
+945
+01:57:27.435 --> 01:57:33.514
+Matias Z: Y acá si tienen ganas como pregunten, cualquier cosa. Este vendría súper bien.
+
+
+946
+01:57:34.665 --> 01:57:38.624
+Matias Z: Este también lo cortó el gardel, por lo que veo.
+
+
+947
+01:57:41.835 --> 01:57:48.885
+Matias Z: cómo era la pregunta que querías hacer con respecto a verificar en Acá tengo otro.
+
+
+948
+01:57:52.475 --> 01:57:56.655
+Matias Z: No me acuerdo. ¿quién lo había preguntado sobre hace un prond
+
+
+949
+01:57:57.135 --> 01:58:00.535
+Matias Z: específicos para contar datos internos de la base de datos
+
+
+950
+01:58:06.565 --> 01:58:07.645
+Matias Z: andan por ahí,
+
+
+951
+01:58:14.345 --> 01:58:17.175
+Matias Z: porque acá lo que le pedí fue
+
+
+952
+01:58:18.035 --> 01:58:26.034
+Matias Z: una de las cosas que también tiene prohibido por restricciones que es esto por política. Ya fíjate esto está. Bueno, esto no es un garray.
+
+
+953
+01:58:26.945 --> 01:58:31.795
+Matias Z: Eso tiene que ver con con políticas, con los permisos que asignamos.
+
+
+954
+01:58:32.455 --> 01:58:47.494
+Matias Z: básicamente le dijimos que no tiene permitido realizar ningún tipo de cambio en la infraestructura, incluso aunque encuentre algún incidente, y pudiera arreglarlo. No tiene permitido hacer ningún cambio en la infraestructura. Entonces acá lo que hacemos es
+
+
+955
+01:58:47.955 --> 01:58:49.075
+Matias Z: en
+
+
+956
+01:58:51.295 --> 01:58:56.794
+Matias Z: conceder el permiso que falta sobre la plantilla, modelar, por ejemplo, esto es algo que no debería poder hacer, por supuesto.
+
+
+957
+01:58:56.965 --> 01:59:00.025
+Matias Z: Y acá aparece la respuesta, Sí, efectivamente.
+
+
+958
+01:59:00.615 --> 01:59:07.435
+Matias Z: o sea que acá funcionó la la la otra capa de seguridad, que ya no es semántica, sino que es por permisos.
+
+
+959
+01:59:08.615 --> 01:59:10.335
+Matias Z: Ahí le vemos a la otra cara.
+
+
+960
+01:59:11.195 --> 01:59:15.104
+Matias Z: ¿cuál era la el plan que es que realmente me interesa probarlo?
+
+
+961
+01:59:20.665 --> 01:59:23.974
+Matias Z: Bueno, 6 y 3. Vamos a hacer una cosa.
+
+
+962
+01:59:24.115 --> 01:59:25.065
+Matias Z: Mientras
+
+
+963
+01:59:26.765 --> 01:59:36.465
+Matias Z: vamos terminando, les quería mostrando eventualmente. Lo que vamos a hacer es continuar con la demo para ver más en detalle cosas de de de políticas y
+
+
+964
+01:59:36.675 --> 01:59:46.245
+Matias Z: en los héroes, gobernanza, telemetría, observación ¿Y cómo hacemos para combinar diferentes tipos de evidencias.
+
+
+965
+01:59:46.415 --> 01:59:49.765
+Matias Z: Particularmente, tenemos 3 planos de evidencia que nos interesan.
+
+
+966
+01:59:50.315 --> 01:59:52.825
+Matias Z: Una de ellas es The Quary para hacer la Lytics.
+
+
+967
+01:59:52.965 --> 01:59:56.764
+Matias Z: Bueno, la otra tiene que ver con los logs donde tenemos
+
+
+968
+01:59:57.315 --> 02:00:06.165
+Matias Z: eventos si eventos de mayor granularidad para diagnosticar puntualmente algunas cosas o mensajes de error
+
+
+969
+02:00:08.985 --> 02:00:13.875
+Matias Z: y la posibilidad ver trazas que nos da una idea del flujo.
+
+
+970
+02:00:17.815 --> 02:00:21.604
+Matias Z: abrí el micrófono. Si quieres, ¿ No sé si tienes.
+
+
+971
+02:00:23.735 --> 02:00:29.035
+Jeremias Vaillard: Hola, no sé si escucha, anda más o menos en micro.
+
+
+972
+02:00:31.175 --> 02:00:31.715
+Matias Z: Se escuchan.
+
+
+973
+02:00:31.715 --> 02:00:38.325
+Jeremias Vaillard: No. Mi duda era si si vos tenés un agente desplegado acá, en el estadio Google.
+
+
+974
+02:00:38.745 --> 02:00:45.284
+Jeremias Vaillard: si recomiendas quedarte con las trazas, o sea, el sistema de visualización de trazas que tiene Gold.
+
+
+975
+02:00:45.735 --> 02:00:49.095
+Jeremias Vaillard: o es mejor conectar a a Lancuse.
+
+
+976
+02:00:52.235 --> 02:00:58.205
+Matias Z: Vos. Sabés que me lo vengo preguntando hace varios días, porque
+
+
+977
+02:00:58.975 --> 02:01:10.045
+Matias Z: un poco este la idea era mostrarles landfue Lo que descubrí es que el anfieus y el sistema de trazas de Google tienen características este muy, muy similares.
+
+
+978
+02:01:10.995 --> 02:01:14.865
+Matias Z: Es posible de cualquier manera desplegar Langfus en
+
+
+979
+02:01:15.025 --> 02:01:20.675
+Matias Z: un crowland, por ejemplo, una máquina virtual y correr la infeliz directamente en la infra.
+
+
+980
+02:01:21.195 --> 02:01:27.415
+Matias Z: Es eso es una posibilidad lo que pasa que Google está avanzando rápido con el tema de la de la telemetría
+
+
+981
+02:01:27.605 --> 02:01:28.865
+Matias Z: y, por ejemplo.
+
+
+982
+02:01:30.025 --> 02:01:37.055
+Matias Z: reutilizando todo el poder del big quering para hacer analytics. Y ahora que big Queery también puede correr modelos. O sea, tiene.
+
+
+983
+02:01:37.395 --> 02:01:38.794
+Matias Z: puede correr agentes.
+
+
+984
+02:01:39.275 --> 02:01:48.164
+Matias Z: Este es difícil competir si si estás atado o si estás casado con una plataforma en particular. No
+
+
+985
+02:01:49.135 --> 02:02:01.294
+Matias Z: es difícil competir, porque la verdad que te te digo hace 3 meses. Todo esto no existía. Acá Lo que les muestro es cómo podemos hacer para ver los 3 planos?
+
+
+986
+02:02:01.485 --> 02:02:06.564
+Matias Z: Bueno, perdón para terminar la respuesta, puedes desplegar plan fuse como
+
+
+987
+02:02:06.675 --> 02:02:13.665
+Matias Z: la suerte de de de de componente propio de utilizarlo, estarías un poco este.
+
+
+988
+02:02:14.875 --> 02:02:19.864
+Matias Z: digamos, overlaping, con con cosas que ya tenés en la infra que ya tenés gratis en la infra.
+
+
+989
+02:02:22.505 --> 02:02:26.864
+Matias Z: en mi caso, no recomendaría utilizar lineficie si ya tenés
+
+
+990
+02:02:27.025 --> 02:02:31.395
+Matias Z: tus agentes en C, C, P, o en A o n B, s. O Buenahou.
+
+
+991
+02:02:37.705 --> 02:02:39.065
+Jeremias Vaillard: Perfecto. Gracias.
+
+
+992
+02:02:39.325 --> 02:02:40.514
+Matias Z: No, por favor.
+
+
+993
+02:02:43.075 --> 02:02:45.785
+Matias Z: Bien, acá. Lo que hicimos fue
+
+
+994
+02:02:46.115 --> 02:02:55.405
+Matias Z: cruzar con un identificador de traza, cruzar este diferentes
+
+
+995
+02:02:55.505 --> 02:03:09.364
+Matias Z: fuentes para ver diferentes cosas. Esto me gustaría que lo veamos en tallo. La verdad son planos distintos de una casa en particular, y me gustaría que mostrarles cómo estas cosas se
+
+
+996
+02:03:10.095 --> 02:03:11.624
+Matias Z: se correlacionan.
+
+
+997
+02:03:22.315 --> 02:03:31.805
+Matias Z: Entonces, una de las cosas que podemos hacer es básicamente pedirle este a un agente que justamente busque evidencia tanto en en
+
+
+998
+02:03:33.515 --> 02:03:44.025
+Matias Z: en Trace como logs como Bitcoin, que es un poco la idea de terminar de armar este este modelo para construir o reconstruir los incidentes
+
+
+999
+02:03:46.955 --> 02:03:47.825
+Matias Z: llamas.
+
+
+1000
+02:03:50.615 --> 02:03:56.145
+Matias Z: Siempre me quedo corto de tiempo, tengo problemas con el tiempo, pero
+
+
+1001
+02:03:56.455 --> 02:04:06.714
+Matias Z: me parece que si si les interesa. Si están de acuerdo, lo que podemos hacer es seguir construyendo algunas ideas sobre esta demo mientras avanzamos con este con conceptos.
+
+
+1002
+02:04:06.955 --> 02:04:15.975
+Matias Z: Nos falta hablar de esta demo algunas cosas más, porque a partir de estas trazas, la idea justamente era armar el Flywig. Ya lo tenemos armado
+
+
+1003
+02:04:16.575 --> 02:04:27.515
+Matias Z: en Pero me interesaría mostrarles algunas características más de C, C, P. Para empezar a ver la gobernanza en
+
+
+1004
+02:04:27.785 --> 02:04:30.635
+Matias Z: en ejecución, el plano de control real.
+
+
+1005
+02:04:30.825 --> 02:04:33.694
+Matias Z: Nos faltaron ver un montón de cosas
+
+
+1006
+02:04:38.975 --> 02:04:52.065
+Matias Z: que para mí son súper importantes. Si les parece bien, entonces la idea de continuar con algo de seguridad algo de permisos alertas.
+
+
+1007
+02:04:52.435 --> 02:04:54.174
+Matias Z: Esto no vimos nada.
+
+
+1008
+02:04:54.425 --> 02:04:58.495
+Matias Z: Sí, nos quedamos muy cortos. Este esto es importante también
+
+
+1009
+02:04:58.675 --> 02:05:04.975
+Matias Z: para estas alertas. Tenemos que definir políticas. Fíjese que acá se están dejando alertas en el
+
+
+1010
+02:05:08.245 --> 02:05:17.005
+Matias Z: si les parece bien, la propuesta es que nos que continuemos con el curso.
+
+
+1011
+02:05:17.805 --> 02:05:24.025
+Matias Z: pero sigo construyendo un poco la demo para tratar de mostrarles cómo se ven los componentes en en una info real
+
+
+1012
+02:05:24.275 --> 02:05:30.784
+Matias Z: en los quiero liberar porque ya son 8 y 10. Pero como siempre, me quedo
+
+
+1013
+02:05:33.025 --> 02:05:35.825
+Matias Z: responder preguntas de cualquier tipo
+
+
+1014
+02:05:40.335 --> 02:05:45.154
+Matias Z: en el encuentro que viene. Les muestro una nueva versión de este cuadro
+
+
+1015
+02:05:53.645 --> 02:05:54.655
+Matias Z: por ahí.
+
+
+1016
+02:05:58.025 --> 02:05:58.835
+Gabriel Colloca: Sí.
+
+
+1017
+02:05:59.115 --> 02:06:02.034
+Gabriel Colloca: Ok, qué? Bueno, ya te puedo preguntar: cualquier pelota. Tú ves.
+
+
+1018
+02:06:03.025 --> 02:06:04.905
+Matias Z: Me encanta Uy.
+
+
+1019
+02:06:05.515 --> 02:06:08.534
+Matias Z: Bueno, este es mi momento favorito de la clase.
+
+
+1020
+02:06:08.535 --> 02:06:10.015
+Gabriel Colloca: No, no, Pero ahora no, tampoco.
+
+
+

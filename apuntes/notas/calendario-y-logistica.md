@@ -24,13 +24,14 @@ Sale del calendario actualizado que llegó por mail el 02/10 (`campus/general/Ca
 | 12 | jue 05/11 | Red teaming de agentes: garak y PyRIT; primer vistazo a NeMo Guardrails |
 | 13 | jue 12/11 | Gobernanza (1): registro, identidad y políticas como código |
 | 14 | mar 17/11 | Gobernanza (2): motores de políticas, Agent Gateway y Agent Registry en Google Cloud |
-| 15 | jue 19/11 | |
-| 16 | mar 24/11 | |
-| 17 | jue 26/11 | |
-| 18 | mar 01/12 | Última clase |
+| 15 | jue 19/11 | Gobernanza en la práctica: ciclo de vida de un agente y demo de respuesta a incidentes en Google Cloud |
+| 16 | jue 26/11 | |
+| 17 | mar 01/12 | |
+| 18 | jue 03/12 | Última clase |
 
 - El martes 20/10 no hubo clase (feriado).
 - El martes 10/11 se canceló por el feriado de la visita papal; esa clase pasó al 01/12.
+- El martes 24/11 se canceló por un motivo personal del docente (mail de la coordinación del 24/11). La clase 16 pasó al jueves 26/11 y el curso termina el **jueves 03/12** (mail del 26/11, con el `Calendario final 2da edición.pdf`). Ese PDF todavía marca el 24/11 como día de clase.
 - En la clase 9 el docente ubicó la seguridad (Garak, PyRIT, Promptfoo) en el módulo 12.
 
 ## Grabaciones
@@ -38,7 +39,7 @@ Sale del calendario actualizado que llegó por mail el 02/10 (`campus/general/Ca
 - El campus dice que las grabaciones duran 7 días y no se pueden descargar. El 29/10 las 9 primeras seguían online, y el 03/11 la de la clase 10 también.
 - Las slides de las clases 9, 10 y 11 se publicaron en el campus recién el 3/11. Las de la 9 y la 10 son `.pptx` con las slides como imágenes, sin texto.
 - Las slides de la clase 12 (`slides_clase_pyrit_garak_v4.pptx`, 56 slides) sí traen texto, y cada una tiene en las notas del orador el guion del docente.
-- Cada grabación de Zoom trae una transcripción automática (pestaña "Transcripción"). Las de las clases 1 a 10 están en `../transcripciones/`. La de la clase 1 salió casi ilegible.
+- Cada grabación de Zoom trae una transcripción automática (pestaña "Transcripción"). Las de las clases 1 a 15 están en `../transcripciones/`. La de la clase 1 salió casi ilegible.
 
 ## Links
 
