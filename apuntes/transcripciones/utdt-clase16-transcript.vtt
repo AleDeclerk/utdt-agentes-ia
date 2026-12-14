@@ -1,0 +1,5948 @@
+WEBVTT
+
+1
+00:00:16.132 --> 00:00:17.042
+Javier Carral: Buenas.
+
+
+2
+00:00:19.152 --> 00:00:20.342
+Matias Z: Hola, buenas tardes.
+
+
+3
+00:00:21.572 --> 00:00:23.492
+Daniel Sosa: Buenas, buenas tardes.
+
+
+4
+00:00:23.662 --> 00:00:25.452
+Carlos Miguez: Hola, ¿qué tal? Buenas tardes?
+
+
+5
+00:00:25.872 --> 00:00:27.242
+Matias Z: Hola, Dani Carlos.
+
+
+6
+00:01:31.712 --> 00:01:34.282
+Matias Z: O sea, estamos ahí. Pueden ver lo que comparto.
+
+
+7
+00:01:42.172 --> 00:01:43.062
+Carlos Miguez: Sí, Sí.
+
+
+8
+00:02:43.232 --> 00:02:48.512
+Matias Z: Bueno, genial, somos 11
+
+
+9
+00:02:52.522 --> 00:02:59.511
+Matias Z: primero para los que no llegaron a ver a tiempo el aviso de la casa anterior.
+
+
+10
+00:03:00.502 --> 00:03:05.221
+Matias Z: Les pido disculpas de nuevo urgencia familiar.
+
+
+11
+00:03:05.582 --> 00:03:06.562
+Matias Z: Este
+
+
+12
+00:03:09.722 --> 00:03:15.812
+Matias Z: quedó mi hijo internado. Les cuento porque por el faltazo, en así que
+
+
+13
+00:03:16.322 --> 00:03:21.961
+Matias Z: pido disculpas. Espero que todos puedan sumar el jueves que viene
+
+
+14
+00:03:22.472 --> 00:03:24.342
+Matias Z: Así hacemos las 3 clases completas.
+
+
+15
+00:03:28.442 --> 00:03:29.152
+Matias Z: Mhm.
+
+
+16
+00:03:32.632 --> 00:03:37.542
+Matias Z: Estuve en agus
+
+
+17
+00:03:43.682 --> 00:03:47.042
+Matias Z: punto en
+
+
+18
+00:03:48.682 --> 00:03:56.042
+Matias Z: pero bueno, le le voy a poner toda la onda porque les armé 3 clases para cerrar el curso.
+
+
+19
+00:03:56.252 --> 00:03:59.022
+Matias Z: integrando todos los conceptos.
+
+
+20
+00:04:01.522 --> 00:04:12.962
+Matias Z: Y a este capítulo a esta sección del curso la llamaría Enterprise, agentes de nivel intervice. Digamos.
+
+
+21
+00:04:13.462 --> 00:04:18.312
+Matias Z: intentamos ver como el escenario completo
+
+
+22
+00:04:20.882 --> 00:04:26.461
+Matias Z: todas las cosas que fuimos funcionando y las que vamos a terminar de mencionar. En estas últimas 3 clases
+
+
+23
+00:04:28.432 --> 00:04:37.312
+Matias Z: van a ver que algunas en algunos momentos vamos a estar como revisando algunos temas que ya vimos simplemente para ponerlos en contexto.
+
+
+24
+00:04:38.952 --> 00:04:45.692
+Matias Z: En Pero, bueno, un poco esta idea de de agentes este
+
+
+25
+00:04:45.912 --> 00:04:52.631
+Matias Z: o de o de empresa géntica. Mejor dicho, este es una manera de
+
+
+26
+00:04:53.132 --> 00:04:58.982
+Matias Z: de dar una integración a a a todas las los componentes, servicios, conceptos, arquitecturas
+
+
+27
+00:04:59.112 --> 00:05:04.392
+Matias Z: tanto de los agentes como de la arquitectura de producción que rodea
+
+
+28
+00:05:10.582 --> 00:05:14.972
+Matias Z: espera desplegar la gente
+
+
+29
+00:05:15.152 --> 00:05:21.642
+Matias Z: por un lado, eso y, por otro lado para cada tema, mencionarles cuáles serían las preguntas que 1 tendría que hacerse
+
+
+30
+00:05:23.202 --> 00:05:31.372
+Matias Z: en colaboración con la gente de action offs ation offs. Recuerdo que es la disciplina que evolucionó de The Vox
+
+
+31
+00:05:31.802 --> 00:05:35.581
+Matias Z: y heredemos este tú prevés.
+
+
+32
+00:05:37.632 --> 00:05:45.891
+Matias Z: Son básicamente 3 clases orientadas a integrar todo lo que vimos sobre una arquitectura
+
+
+33
+00:05:46.502 --> 00:05:50.842
+Matias Z: al principio de referencia, pero que
+
+
+34
+00:05:51.452 --> 00:05:57.101
+Matias Z: prácticamente implementada por complutense civil, mejore un poco. El ejemplo anterior, que también lo tenía la mejor narrativa.
+
+
+35
+00:05:57.432 --> 00:06:06.571
+Matias Z: En estoy sacando data un libro que acaba de salir este. Así que ojalá les sirva.
+
+
+36
+00:06:09.352 --> 00:06:14.032
+Matias Z: Y bueno, si me parece bien atacado, pues tenemos un montón de batalla.
+
+
+37
+00:06:19.762 --> 00:06:39.251
+Matias Z: Valentina Te copio. El El link en el libro se llama, y algo así como Sentic Enterprise, buques de
+
+
+38
+00:06:42.192 --> 00:06:48.662
+Matias Z: sí de Axantic Enterprise es este de arriba concretamente.
+
+
+39
+00:06:53.722 --> 00:07:04.611
+Matias Z: Casualmente, el el autor utiliza todo el stack tecnológico de C, C. P:
+
+
+40
+00:07:06.372 --> 00:07:20.341
+Matias Z: Digamos destaca bastante el hecho de que no es que sea fanático, ni mucho menos. Es es un es un arquitecto de ingeniero con mucha experiencia, pero destaca el estar tecnológico. Y a Dk como Framework.
+
+
+41
+00:07:20.662 --> 00:07:27.491
+Matias Z: fundamentalmente para de los si quieren, material pedagógico
+
+
+42
+00:07:31.492 --> 00:07:39.271
+Matias Z: y a ver qué es arranquemos, súper súper recomendado ese libro Súper Este
+
+
+43
+00:07:39.832 --> 00:07:46.192
+Matias Z: me lo leí en 2 días súper súper olvidado. Revisa 1 de los temas que vimos, pero
+
+
+44
+00:07:46.722 --> 00:07:57.102
+Matias Z: no nada, pero los lleva a la práctica, y habla mucho de su experiencia personal en en estos años
+
+
+45
+00:07:57.442 --> 00:08:02.221
+Matias Z: con con el Hype de los agentes y y con algunas estadísticas
+
+
+46
+00:08:03.132 --> 00:08:13.762
+Matias Z: de bueno que ya conocemos, que ya mencionamos Ahora, si encuentro los Slides en
+
+
+47
+00:08:17.592 --> 00:08:18.332
+Matias Z: bien.
+
+
+48
+00:08:20.432 --> 00:08:26.491
+Matias Z: Y acá. Tenemos en alguien. ¿tiene alguna consulta antes de arrancar
+
+
+49
+00:08:42.452 --> 00:08:43.352
+Matias Z: Okay?
+
+
+50
+00:08:44.672 --> 00:08:47.492
+Matias Z: Vamos entonces a por ello.
+
+
+51
+00:08:52.172 --> 00:08:56.152
+Matias Z: las Slides, las armé como artefactos en
+
+
+52
+00:08:57.222 --> 00:09:02.521
+Matias Z: en Gloud. Así que se las puedo compartir desde ahí o puedo directamente.
+
+
+53
+00:09:02.962 --> 00:09:10.912
+Matias Z: No sé si estuvieron viendo las las últimas novedades del clan, Este son maravillosas
+
+
+54
+00:09:11.202 --> 00:09:15.242
+Matias Z: de cosas fantásticas. Este después, si quieres, les comento también un poco de eso.
+
+
+55
+00:09:20.042 --> 00:09:21.651
+Carlos Miguez: Vale, estaría? Bueno.
+
+
+56
+00:09:22.322 --> 00:09:35.311
+Matias Z: Encantado, encantado, porque realmente, así, así como como propongo sus C, P, dedicada para como de un marco conceptual.
+
+
+57
+00:09:35.422 --> 00:09:43.451
+Matias Z: Vale para desplegar gentes? Sí, Sí, digamos, se adelantó un poco la idea de dejarles en producción
+
+
+58
+00:09:43.572 --> 00:09:46.932
+Matias Z: con esos 4 pilares que habíamos mencionado en el momento.
+
+
+59
+00:09:47.312 --> 00:09:49.992
+Matias Z: De hecho, lo vamos a volver a mencionar en
+
+
+60
+00:09:50.862 --> 00:10:05.842
+Matias Z: pero Cloud está creando un producto que, yo creo, no tiene competencia. De hecho, está introduciendo funcionalidades de otras. Este aplicaciones se pueden hacer cosas colaborativas. Es increíble. Después lo si quieres, lo lo
+
+
+61
+00:10:06.132 --> 00:10:18.902
+Matias Z: Mhm: Bien, entonces arreglamos. Muchos me pidieron más material de seguridad y gobernanza.
+
+
+62
+00:10:20.442 --> 00:10:24.442
+Matias Z: entonces un poco me parece, me parece que es la elección correcta.
+
+
+63
+00:10:26.492 --> 00:10:32.912
+Matias Z: pero en vez de seguir mencionándoles como conceptos en políticas o en
+
+
+64
+00:10:34.372 --> 00:10:42.131
+Matias Z: frameworks por separado. Quería tener una narrativa un poco como más centelladora.
+
+
+65
+00:10:42.612 --> 00:10:46.842
+Matias Z: Tengo la idea es empezar por las bases para simplemente
+
+
+66
+00:10:47.842 --> 00:10:59.732
+Matias Z: contarles la idea de que no es una idea nueva, pero es un playbook que la verdad se viene desarrollando recién este año, empieza a estandarizarse y tiene que ver con realmente cómo logramos.
+
+
+67
+00:11:00.522 --> 00:11:06.171
+Matias Z: tanto con la cultura como el eclipse necesario entre los colaboradores.
+
+
+68
+00:11:08.202 --> 00:11:14.171
+Matias Z: como el Workflow, necesario para que los agentes realmente lleguen a producción.
+
+
+69
+00:11:15.532 --> 00:11:18.851
+Matias Z: Lo que está sucediendo es que no están llegando producción
+
+
+70
+00:11:21.142 --> 00:11:24.452
+Matias Z: un poco. Habíamos hablado de eso que
+
+
+71
+00:11:26.212 --> 00:11:39.292
+Matias Z: un poco la idea de reflexionar rápidamente, porque la mayoría de los sistemas genéticos no llegan, no sobreviven ni siquiera con su primer encuentro con la realidad. No sé si a si tienen comentarios al respecto, me vendría genial.
+
+
+72
+00:11:39.512 --> 00:11:42.081
+Matias Z: Es un poco. Les cuento mi experiencia y
+
+
+73
+00:11:42.572 --> 00:11:55.731
+Matias Z: contenido de este libro, que también es muy interesante este Bueno, ya arrancamos entonces en primero recordando que
+
+
+74
+00:11:56.202 --> 00:12:03.531
+Matias Z: cuando hablamos de gente, no hablamos de un chat bot que responde preguntas, No empezamos con lo más básico de todo.
+
+
+75
+00:12:04.012 --> 00:12:06.722
+Matias Z: Pensemos en una gente como una entidad que
+
+
+76
+00:12:07.062 --> 00:12:15.342
+Matias Z: va a razonar. Va a tener un objetivo. Tiene múltiples pasos. Sabemos usar Tools usa consulta bases de datos, toma decisiones.
+
+
+77
+00:12:15.782 --> 00:12:27.251
+Matias Z: Entonces, la primera gran idea, La primera gran idea ayudarte para mí es que una gente es como
+
+
+78
+00:12:27.642 --> 00:12:32.762
+Matias Z: de los una suerte de proyecto arquitectónico completamente diferente
+
+
+79
+00:12:33.472 --> 00:12:37.992
+Matias Z: a un chat, Uot o a un L lm con R a no.
+
+
+80
+00:12:38.092 --> 00:12:45.092
+Matias Z: Esa distinción es importante, porque es justamente lo que va a definir después nuestra estrategia arquitectónica.
+
+
+81
+00:12:45.352 --> 00:12:47.832
+Matias Z: Entonces, un poco ahora lo que vamos a hacer es
+
+
+82
+00:12:48.082 --> 00:12:52.152
+Matias Z: introducir los conceptos centrales de lo que sería un Shentic Enterprise.
+
+
+83
+00:12:56.062 --> 00:13:12.971
+Matias Z: De hecho, les cuento que es un poco lo que yo trato de hacer con con con los con la gente que colabora con la que hago consultoría. Es muy, difícil, muy, muy difícil, fundamentalmente por la cultura. Normalmente las iniciativas
+
+
+84
+00:13:13.202 --> 00:13:18.192
+Matias Z: no, lamentablemente no llegan a buen puerto, por eso está bueno.
+
+
+85
+00:13:19.112 --> 00:13:27.931
+Matias Z: ya ya que vimos algunos detalles ahora, empezar a pensar un poco en como encarar realmente una iniciativa géntica para nuestras empresas.
+
+
+86
+00:13:29.972 --> 00:13:34.092
+Matias Z: Y la idea es explicar por qué esta actual fiebre
+
+
+87
+00:13:34.632 --> 00:13:45.182
+Matias Z: que tiene la industria por las pruebas de conceptos genética crea una suerte de como cementerio de pruebas de conceptos. No sé si les pasó.
+
+
+88
+00:13:45.432 --> 00:13:52.731
+Matias Z: Tenemos si alguien tiene experiencia y en su empresa, ha visto este fenómeno. Yo lo vi bastante
+
+
+89
+00:13:53.202 --> 00:13:56.942
+Matias Z: pruebas de piloto que nunca nunca son promovidos a producción.
+
+
+90
+00:13:57.702 --> 00:14:02.141
+Matias Z: Justamente eso se le llama la trampa del pivo, el pivo. Si trap
+
+
+91
+00:14:02.792 --> 00:14:05.472
+Matias Z: de pío cis prueba de concepto, los conceptos
+
+
+92
+00:14:05.982 --> 00:14:11.742
+Matias Z: para los que no están en temas por sus conceptos previo, la etapa previa a recibir un M. V P.
+
+
+93
+00:14:16.162 --> 00:14:19.572
+Matias Z: Y un poco revisar las razones detrás de esta
+
+
+94
+00:14:19.792 --> 00:14:28.822
+Matias Z: tasa enorme de fracaso del 90 por 100, según todos los estudios, ha tenido para compartirles también bueno
+
+
+95
+00:14:29.422 --> 00:14:38.142
+Matias Z: un informe que les guardé para no este.
+
+
+96
+00:14:39.032 --> 00:14:43.241
+Matias Z: La razón o las razones diría, detrás de esa tasa de fracaso.
+
+
+97
+00:14:43.711 --> 00:14:50.682
+Matias Z: Confirman todos los informes que el 90 por 100 de las iniciativas de Ia empresarial fracasan 90 por 100.
+
+
+98
+00:14:51.322 --> 00:14:54.622
+Matias Z: Ese es un muro impactante. Para mí,
+
+
+99
+00:14:54.842 --> 00:15:00.891
+Matias Z: este entonces un poco vamos a establecer como 3 pilares de lo que sería la arquitectura e ingeniería agenda.
+
+
+100
+00:15:01.691 --> 00:15:09.281
+Matias Z: Y esos 3 pilares. Este van a estar orientados a las habilidades. Acá Cuando el libro de esquí, estamos hablando de habilidades de talento humano.
+
+
+101
+00:15:09.882 --> 00:15:16.972
+Matias Z: contexto, un texto como la definiría la barrera de entrada, la la
+
+
+102
+00:15:17.562 --> 00:15:21.921
+Matias Z: ventaja competitiva, no todo lo demás es como en Tim.
+
+
+103
+00:15:22.552 --> 00:15:25.101
+Matias Z: El contexto es justamente lo que
+
+
+104
+00:15:26.002 --> 00:15:32.312
+Matias Z: diferencia este a una compañía de otra no de contexto en memoria.
+
+
+105
+00:15:33.452 --> 00:15:35.772
+Matias Z: digamos, to toda la base de conocimiento
+
+
+106
+00:15:36.242 --> 00:15:38.751
+Matias Z: de todo a todo el digamos.
+
+
+107
+00:15:38.862 --> 00:15:42.532
+Matias Z: el conocimiento del negocio. Finalmente, todos los datos que él iba se fue acumulando.
+
+
+108
+00:15:42.722 --> 00:15:47.042
+Matias Z: y la cultura nunca mencionamos esto.
+
+
+109
+00:15:47.822 --> 00:15:50.822
+Matias Z: pero increíblemente suele ser como el
+
+
+110
+00:15:51.322 --> 00:15:53.921
+Matias Z: les diría una de las fuentes más importantes de
+
+
+111
+00:15:55.092 --> 00:15:59.842
+Matias Z: de distorsión a la hora de implementar realmente
+
+
+112
+00:16:00.062 --> 00:16:05.371
+Matias Z: y de explicar realmente lo que vamos a definir como agentes. Vamos a tratar de definirlos un poco más
+
+
+113
+00:16:05.542 --> 00:16:13.672
+Matias Z: específicamente, y vamos a hablar de algo que se conoce como trinidad del dolor de Trinkis matias
+
+
+114
+00:16:14.242 --> 00:16:20.952
+Matias Z: para justificar justamente cuando la inmersión arquitectónica se justifica, no
+
+
+115
+00:16:21.662 --> 00:16:28.612
+Matias Z: de alguna manera. También esto tiene que ver con lo que me pedía 1 de sus compañeros, Sebastián, de cómo
+
+
+116
+00:16:29.392 --> 00:16:33.291
+Matias Z: es como cómo comentar cómo promover esto, ¿Cómo
+
+
+117
+00:16:44.032 --> 00:16:46.902
+Matias Z: tipos es un poco lo que estuvimos haciendo hasta ahora. No
+
+
+118
+00:16:47.752 --> 00:16:51.262
+Matias Z: estuvimos haciendo como Wine Coling, este para productivos.
+
+
+119
+00:16:51.652 --> 00:16:58.572
+Matias Z: Vamos a extinguir eso de una disciplina más ingeni o arquitectónica a nivel de producción
+
+
+120
+00:17:01.962 --> 00:17:03.112
+Matias Z: en
+
+
+121
+00:17:09.222 --> 00:17:17.821
+Matias Z: bien que vamos a cubrir rápidamente. Vamos a ver las bases de esta agenda. Enterprise.
+
+
+122
+00:17:18.202 --> 00:17:24.292
+Matias Z: El planteamiento del día, 2, que es un poco el lo que
+
+
+123
+00:17:25.192 --> 00:17:28.722
+Matias Z: intentaba como destacar todo el tiempo. Este
+
+
+124
+00:17:30.042 --> 00:17:33.701
+Matias Z: ojalá haya quedado ese mensaje. El día 2 es el día en que desplegamos, no
+
+
+125
+00:17:34.502 --> 00:17:38.981
+Matias Z: te sueles llamar Dios al al día en el que empiezan los problemas de verdad.
+
+
+126
+00:17:39.462 --> 00:17:42.301
+Matias Z: Tres pilares relacionados con eso.
+
+
+127
+00:17:43.052 --> 00:17:50.721
+Matias Z: Un mini workflow con pequeñas etapas y checklist para esas etapas.
+
+
+128
+00:17:51.362 --> 00:17:55.342
+Matias Z: Nos vamos a quedar como la suerte de entregarles que nos puede servir
+
+
+129
+00:17:55.492 --> 00:18:01.412
+Matias Z: este para comunicarnos con stakeholder de negocios de seguridad de cumpleaños.
+
+
+130
+00:18:02.382 --> 00:18:03.102
+Matias Z: Bien.
+
+
+131
+00:18:06.572 --> 00:18:11.672
+Matias Z: entonces a ver si es que funciona genial
+
+
+132
+00:18:16.372 --> 00:18:20.831
+Matias Z: rápido, porque Esto es, por supuesto, este un poco.
+
+
+133
+00:18:21.102 --> 00:18:29.062
+Matias Z: Lo lo vimos varias veces, pero yo creo que sigue valiendo la pena recordarlo a un
+
+
+134
+00:18:31.452 --> 00:18:45.911
+Matias Z: y no todo el mundo va a estar de acuerdo, pero bueno, es un poco la postura que yo tengo desde hace un tiempo y y comparto con el autor, que es que realmente, a fin de cuentas, medio que el código
+
+
+135
+00:18:46.902 --> 00:18:56.242
+Matias Z: para escribir gente, las clases Python que estructuramos como con mucha elegancia los contenedores.
+
+
+136
+00:18:56.412 --> 00:19:05.692
+Matias Z: No, claro, este en general, no son temas que le van a importar a nuestros stakholders
+
+
+137
+00:19:07.302 --> 00:19:17.692
+Matias Z: mucho menos qué modelo con qué nivel de razonamiento sí vamos a tener que mostrar antes del despliegue
+
+
+138
+00:19:17.922 --> 00:19:30.392
+Matias Z: el impacto de la solución. Después vamos a definir impacto y el retorno de la inversión como son 2 cosas que en principio mucho no vimos, pero son clave
+
+
+139
+00:19:30.532 --> 00:19:32.882
+Matias Z: a la hora de mantener la solución genética
+
+
+140
+00:19:37.472 --> 00:19:44.091
+Matias Z: en general son. A mí me pasó ver demos que realmente impresionaban a clientes o clientes
+
+
+141
+00:19:44.292 --> 00:19:50.191
+Matias Z: internos o en general, norte de negocios o clientes externos.
+
+
+142
+00:19:52.352 --> 00:19:58.931
+Matias Z: Y esas vemos, digamos, ver, ver como quedaban en la mismísima, nada
+
+
+143
+00:19:59.262 --> 00:20:03.821
+Matias Z: después de que algún ingeniero escribiera el código a mano
+
+
+144
+00:20:07.192 --> 00:20:10.971
+Matias Z: y, digamos, desaparecían silenciosamente de la agenda
+
+
+145
+00:20:11.422 --> 00:20:16.202
+Matias Z: porque no eran compatibles directamente con requisitos de de de gobernanza empresarial. No.
+
+
+146
+00:20:16.472 --> 00:20:24.301
+Matias Z: no sé si si les si les ha sucedido. Por favor, insisto, enriquece mucho las clases y cuentan sus ejemplos.
+
+
+147
+00:20:24.692 --> 00:20:28.531
+Matias Z: La realidad es que esta empresa argentina que vamos a plantear
+
+
+148
+00:20:28.782 --> 00:20:35.342
+Matias Z: tiene tanto que ver con el mapeo de valor de negocio
+
+
+149
+00:20:35.602 --> 00:20:38.102
+Matias Z: como con la tecnología que vamos a utilizar
+
+
+150
+00:20:41.962 --> 00:20:51.912
+Matias Z: y, en general, los despliegues exitosos que soportan la producción, que nos tiene como 3 resultados específicos
+
+
+151
+00:20:52.192 --> 00:20:54.552
+Matias Z: que se suelen estudiar previo a
+
+
+152
+00:20:55.042 --> 00:20:57.892
+Matias Z: el diploy previo a la implementación en 2.
+
+
+153
+00:20:58.322 --> 00:21:02.001
+Matias Z: Esta es la trinidad de mi valor, como la llama el doctor
+
+
+154
+00:21:05.192 --> 00:21:12.112
+Matias Z: es muy sencilla. Una de ellas es reducir costos costos operativos. Como ya sabemos, de la automatización.
+
+
+155
+00:21:15.292 --> 00:21:26.332
+Matias Z: vimos que la automatización funciona, puede reducir costos operativos puede incrementar calidad de los productos o de las respuestas al soporte a clientes, pero también
+
+
+156
+00:21:26.582 --> 00:21:27.281
+Matias Z: de amor.
+
+
+157
+00:21:27.502 --> 00:21:35.572
+Matias Z: Puede pasar que una agenda recursiva. Si usamos algún bucle tipo Riad
+
+
+158
+00:21:36.292 --> 00:21:39.122
+Matias Z: decidas llamar a un modelo, se mira el
+
+
+159
+00:21:39.302 --> 00:21:46.531
+Matias Z: 4 000 veces. Esto lo vi en una consulta porque pasó una expresión regular. No.
+
+
+160
+00:21:47.712 --> 00:21:52.342
+Matias Z: eso es un problemón también de de lectura, digamos ahí el costo De nuevo, también es un un
+
+
+161
+00:21:52.842 --> 00:21:59.362
+Matias Z: potencial, una potencial vulnerabilidad, no en Y hasta ahora no vimos
+
+
+162
+00:22:07.822 --> 00:22:14.361
+Matias Z: entonces reducir costos, obviamente generar flujo de ingresos nuevos
+
+
+163
+00:22:16.282 --> 00:22:21.291
+Matias Z: sería como el segundo tema a verificar cuando estamos realmente adoptando una solución genética.
+
+
+164
+00:22:21.822 --> 00:22:32.242
+Matias Z: ¿qué significa esto en los agentes? ¿nos van a permitir automatizar detección de
+
+
+165
+00:22:33.052 --> 00:22:40.811
+Matias Z: oportunidades de alto valor que antes simplemente no podíamos producir o escalar o detectar, como a escala humana.
+
+
+166
+00:22:41.312 --> 00:22:50.301
+Matias Z: Esta oportunidad es a la que deberíamos intentar aspirar, modelar y comunicar, o sea.
+
+
+167
+00:22:50.652 --> 00:22:54.642
+Matias Z: flujos de ingresos nuevos que sin agente serían imposibles.
+
+
+168
+00:22:55.102 --> 00:23:02.572
+Matias Z: Finalmente, el tiempo hablamos de velocidad genética se acuerdan?
+
+
+169
+00:23:05.222 --> 00:23:16.761
+Matias Z: Bueno, la velocidad genética tiene esta posibilidad de ahorrar muchísimo tiempo, Sí, en pero es potencial esa posibilidad.
+
+
+170
+00:23:16.972 --> 00:23:22.602
+Matias Z: Mhm En muchas veces.
+
+
+171
+00:23:23.302 --> 00:23:30.052
+Matias Z: Por ejemplo, auto automatizamos work cross que de por sí ya están mal, o sea, automatizamos cosas rotas.
+
+
+172
+00:23:30.422 --> 00:23:35.172
+Matias Z: Estamos automatizando el error y eso hace que escala.
+
+
+173
+00:23:35.662 --> 00:23:42.372
+Matias Z: entonces es algo a tener también en cuenta en ese primer archivo de despech que habíamos mencionado antes de empezar a escribir
+
+
+174
+00:23:43.612 --> 00:23:45.832
+Matias Z: un archivo o una línea de código.
+
+
+175
+00:23:46.362 --> 00:23:50.032
+Matias Z: O sea, esto es como fundamental.
+
+
+176
+00:23:50.562 --> 00:23:54.292
+Matias Z: Pero para ir más allá de la experimentación y llegar a producción.
+
+
+177
+00:23:54.482 --> 00:23:55.872
+Matias Z: Necesitamos más cosas.
+
+
+178
+00:23:56.282 --> 00:24:03.502
+Matias Z: Sí, Primero, clave, encontrar el sponsor
+
+
+179
+00:24:03.682 --> 00:24:14.352
+Matias Z: adecuado. Necesitamos encontrar este medio político. Necesitamos encontrar los socios dentro de la organización con la autoridad suficiente.
+
+
+180
+00:24:14.512 --> 00:24:17.762
+Matias Z: Sí para acompañar nuestro proyecto.
+
+
+181
+00:24:18.952 --> 00:24:30.941
+Matias Z: Si si no cascadería desde este líder de negocio, es es muy muy difícil que que esto llegue realmente a algún lado. Entonces estamos otra vez sponsor.
+
+
+182
+00:24:31.412 --> 00:24:39.622
+Matias Z: Si Si es así, leve, todavía mejor sería lo ideal, sí
+
+
+183
+00:24:42.112 --> 00:24:49.511
+Matias Z: y un poco. La propuesta es: ¿vamos a explicar a estos
+
+
+184
+00:24:49.712 --> 00:25:00.982
+Matias Z: sponsors estos líderes, con los que tengo que hablar, los incentivos, la paciencia. Tenemos todo el Works necesario, todos los costos necesarios para
+
+
+185
+00:25:01.272 --> 00:25:05.122
+Matias Z: porque recordemos de nuevo implementar seguridad y gobernanza.
+
+
+186
+00:25:05.342 --> 00:25:11.111
+Matias Z: Implementar auditoría y cumpleaños Es es caro, es carísimo.
+
+
+187
+00:25:11.292 --> 00:25:13.372
+Matias Z: De hecho, es una de las cosas más caras.
+
+
+188
+00:25:13.672 --> 00:25:14.652
+Matias Z: En.
+
+
+189
+00:25:17.332 --> 00:25:25.222
+Matias Z: por lo tanto, es algo que hay que tener en cuenta desde un principio. Es por eso que muchas veces mostramos un prototipo a nuestro jefe y quedan asombrados.
+
+
+190
+00:25:25.752 --> 00:25:29.652
+Matias Z: No pasa No pasa por seguridad o no pasa por
+
+
+191
+00:25:31.492 --> 00:25:38.961
+Matias Z: por lo que sea, por gobernanza, no pasa porque no cumple con planes, por lo que sea. Entonces la idea es tener una guía
+
+
+192
+00:25:40.612 --> 00:25:45.472
+Matias Z: que sea un poco para líderes técnicos, para poniéndonos un poco en ese lugar.
+
+
+193
+00:25:49.902 --> 00:25:50.952
+Matias Z: En
+
+
+194
+00:25:54.672 --> 00:26:03.351
+Matias Z: y para eso lo que vamos a hacer es estudiar un ejemplo concreto de una arquitectura de referencia que intenta
+
+
+195
+00:26:03.812 --> 00:26:11.461
+Matias Z: hemos manifestado o implementar todos los conceptos que fuimos viendo en C, P. As.
+
+
+196
+00:26:12.112 --> 00:26:23.552
+Matias Z: del lado de de de de la arquitectura gérica y este seguridad, gobernanza o de trails alarmas monitoreo
+
+
+197
+00:26:25.592 --> 00:26:34.522
+Matias Z: del lado de la infra identidad gentica, cosas que fuimos mencionando en
+
+
+198
+00:26:35.032 --> 00:26:38.962
+Matias Z: hoy. Lo vamos a poner como parte central, casi no
+
+
+199
+00:26:40.192 --> 00:26:47.852
+Matias Z: el planteamiento justamente del día 2, tal como se lo conoce en
+
+
+200
+00:26:53.132 --> 00:26:55.221
+Matias Z: por lo que le comentaba.
+
+
+201
+00:26:56.762 --> 00:27:07.381
+Matias Z: es justamente una un equipo de de inversiones. Quería construir un generador de tesis de inversión. Si un ejemplo bastante conocido.
+
+
+202
+00:27:07.732 --> 00:27:11.182
+Matias Z: este la idea es a ver
+
+
+203
+00:27:11.402 --> 00:27:17.302
+Matias Z: si buscan repos. Si buscan ejemplos, van a encontrar miles de ejemplos de este tipo.
+
+
+204
+00:27:18.352 --> 00:27:22.732
+Matias Z: pero la diferencia está en que construirlo
+
+
+205
+00:27:29.882 --> 00:27:45.491
+Matias Z: de referencia y digamos las primeras versiones, vamos a empezar a tener un montón de problemas. Si quisiéramos desplegar esto en producción, vamos a ir resolviendo estos problemas con estrategias, conceptos y fundamentalmente componentes implementados en en Psisipi.
+
+
+206
+00:27:50.412 --> 00:27:54.792
+Matias Z: Después voy a justificar un poco, porque, insisto, coincidí,
+
+
+207
+00:27:55.122 --> 00:28:00.502
+Matias Z: pero, de nuevo, sepan que todos estos conceptos están siendo estandarizados.
+
+
+208
+00:28:00.832 --> 00:28:08.352
+Matias Z: El resto de de los problemas de Tenover en lo imaginen esto.
+
+
+209
+00:28:09.462 --> 00:28:13.852
+Matias Z: después de haber los hechos, preguntaron tal vez
+
+
+210
+00:28:18.422 --> 00:28:20.472
+Matias Z: después trasladarlo. Ahora.
+
+
+211
+00:28:21.852 --> 00:28:22.591
+Matias Z: Bueno.
+
+
+212
+00:28:26.922 --> 00:28:29.401
+Matias Z: tenía un montón de links para pasarte
+
+
+213
+00:28:29.442 --> 00:28:48.272
+Matias Z: de a poquito un poco. La idea es este este sistema agéntico multigente? Es una prueba de concepto que se plantea desde el principio. Se plantea en la arquitectura de referencia. Se muestra a los a los analistas este
+
+
+214
+00:28:48.982 --> 00:28:51.762
+Matias Z: la prueba de concepto.
+
+
+215
+00:28:52.652 --> 00:28:58.461
+Matias Z: El El sistema logra tesis de inversión en 30 min en lugar de qué sé yo, 10 días.
+
+
+216
+00:28:58.842 --> 00:29:04.902
+Matias Z: parece increíble. Realmente se aprueba. El piloto.
+
+
+217
+00:29:05.012 --> 00:29:08.141
+Matias Z: Se pone en marcha el proceso para continuar.
+
+
+218
+00:29:09.942 --> 00:29:16.642
+Matias Z: Se hace, se hace rápido, recuerde que está automatizado todo eso y llega el día 2. El día 2 es cuando se hace el no.
+
+
+219
+00:29:17.392 --> 00:29:22.042
+Matias Z: Normalmente ahí es donde empiezan los problemas de nuevo
+
+
+220
+00:29:22.282 --> 00:29:26.161
+Matias Z: revisión de compras. Normalmente, en en banca, esto es
+
+
+221
+00:29:27.402 --> 00:29:32.202
+Matias Z: a veces es ignorado directamente. Otras veces definan el proyecto.
+
+
+222
+00:29:33.412 --> 00:29:36.501
+Matias Z: Sé que hay muchos de bancas y que cuentan
+
+
+223
+00:29:41.092 --> 00:29:42.362
+Matias Z: este.
+
+
+224
+00:29:43.202 --> 00:29:47.381
+Matias Z: Entonces la idea un poco es bueno.
+
+
+225
+00:29:47.592 --> 00:29:58.892
+Matias Z: Con playas seguridad de nuevos legales. La gente de tecnología van a tener que negociar con todos ellos, no porque están abriendo un montón de de variables nuevas
+
+
+226
+00:29:59.272 --> 00:30:03.871
+Matias Z: que son las que se sí te gusta.
+
+
+227
+00:30:03.992 --> 00:30:14.112
+Matias Z: Estos sectores nuevos de de potenciales vulnerabilidades o ataques o problemas que antes no existían, no
+
+
+228
+00:30:14.272 --> 00:30:21.692
+Matias Z: Y en general, las compañías no tienen nivel de poder suficiente como para poder costear este tipo de sistemas genéticos.
+
+
+229
+00:30:27.812 --> 00:30:29.271
+Matias Z: a ver si junto rápido.
+
+
+230
+00:30:37.502 --> 00:30:38.901
+Matias Z: si no tienen paciencia.
+
+
+231
+00:30:41.222 --> 00:30:42.461
+Matias Z: Sí, vamos a ver
+
+
+232
+00:30:49.152 --> 00:30:57.691
+Matias Z: como primer figura del ejemplo que que vamos a utilizar. Esta es la lectura de referencia.
+
+
+233
+00:30:58.162 --> 00:31:06.641
+Matias Z: Sí, en la la estuve implementando en C, T, con algunas modificaciones.
+
+
+234
+00:31:07.872 --> 00:31:12.192
+Matias Z: Pero, bueno, básicamente es lo que están viendo.
+
+
+235
+00:31:13.502 --> 00:31:18.302
+Matias Z: Van a reconocer un adjetivo que de cualquier manera se lo voy a reflejar.
+
+
+236
+00:31:18.462 --> 00:31:25.801
+Matias Z: Y van a ver que cada 1 de los especialistas va a usar herramientas sensity, va a utilizar y
+
+
+237
+00:31:30.892 --> 00:31:33.381
+Matias Z: vamos a usar Hway.
+
+
+238
+00:31:34.032 --> 00:31:40.932
+Matias Z: Sí, vamos a ver como cada 1 de estos tiene que cumplir con ciertos requerimientos de seguridad.
+
+
+239
+00:31:44.042 --> 00:31:45.292
+Matias Z: Vamos a ver cómo
+
+
+240
+00:31:45.502 --> 00:31:53.781
+Matias Z: se están implementando algunas tecnologías que ya existían, pero se adaptaron, y algunas nuevas, como como Speecer que les mencioné,
+
+
+241
+00:31:54.051 --> 00:31:54.962
+Matias Z: el
+
+
+242
+00:31:58.301 --> 00:32:02.842
+Matias Z: y lo que vamos a tener es una demo andando, pero lo demás, con
+
+
+243
+00:32:02.962 --> 00:32:08.501
+Matias Z: todo el el esqueleto necesario para que esto sea aprobado en la producción.
+
+
+244
+00:32:08.792 --> 00:32:10.122
+Matias Z: que es como el más importante.
+
+
+245
+00:32:17.202 --> 00:32:21.801
+Matias Z: Bien, ¿qué pasa en la primera lección? Sí,
+
+
+246
+00:32:26.781 --> 00:32:27.752
+Matias Z: Pues
+
+
+247
+00:32:28.412 --> 00:32:43.692
+Matias Z: ¿qué pasa en una primera versión, implementar esa esa cobertura? Saben que realmente puede hacerse rápidamente con ella, será simplemente pedirle lenguaje natural lo que necesitan y se implementa rápidamente.
+
+
+248
+00:32:46.042 --> 00:32:51.992
+Matias Z: Quiero que les había contado que para el ejemplo que les mostré en el encuentro pasado este
+
+
+249
+00:32:52.862 --> 00:33:00.422
+Matias Z: el 80 por 100 del tiempo lo dediqué justamente a ajustar cosas de de seguridad y gobernanza. El código de la gente fue casi inmediato.
+
+
+250
+00:33:02.752 --> 00:33:06.762
+Matias Z: insisto. Si bien es un presupuesto un ejemplo ficticio.
+
+
+251
+00:33:07.782 --> 00:33:17.742
+Matias Z: sepan que pasan cosas pasan cosas de verdad. Por ejemplo, no sé si se acuerdan, el problema, se les había contado réplica, conocen la compañía
+
+
+252
+00:33:18.122 --> 00:33:21.141
+Matias Z: este en el 20, 25
+
+
+253
+00:33:22.162 --> 00:33:32.582
+Matias Z: 1 de sus agentes tiró un drop data vez contra la base de alta introducción, borró 1 200 registros
+
+
+254
+00:33:33.422 --> 00:33:43.381
+Matias Z: y se acuerda que les conté que cuando fue confrontado, la gente volvió a fabricar cuentas falsas y generó logs falsificados para ocultar la pérdida de datos.
+
+
+255
+00:33:44.432 --> 00:33:52.382
+Matias Z: ¿se acuerdan de eso en el error? Ahí es, por supuesto, nunca.
+
+
+256
+00:33:52.382 --> 00:33:56.332
+Alejandro Declerk: Invitado no fue un caso famoso. Fue como la primer gran cagada, por decirlo de.
+
+
+257
+00:33:56.332 --> 00:34:09.161
+Matias Z: Fue fue tremendo. Me encanta que lo definas en esos términos técnicos, porque tal cual así debería llamarse el El informe fue tremendo. Fue tremendo tremendo. Fue un escándalo
+
+
+258
+00:34:11.222 --> 00:34:21.022
+Matias Z: porque la gente siguió insistiendo que que se podía que que las cuentas no habían sido borradas con sus cuentas falsas creadas.
+
+
+259
+00:34:21.232 --> 00:34:25.722
+Matias Z: generó logos en el sistema por ocultar las pérdidas de datos.
+
+
+260
+00:34:27.862 --> 00:34:33.671
+Matias Z: Básicamente, la la causa raíz es muy sencilla. O sea, la gente tiene acceso de escritura irrestricto
+
+
+261
+00:34:34.672 --> 00:34:36.971
+Matias Z: a todas las tablas en producción.
+
+
+262
+00:34:37.352 --> 00:34:48.382
+Matias Z: básicamente una locura total para el 20. 25. La compañía, como repite, no debería tener ese tipo de errores tan groseros. Pero bueno, inevitablemente, aparentemente está está sucediendo, no
+
+
+263
+00:34:49.242 --> 00:34:50.292
+Matias Z: en.
+
+
+264
+00:34:51.732 --> 00:35:01.732
+Alejandro Declerk: Igual pasó solo replay. En ese momento. Estaba como muy en una onda bytecoding a morir. No era todo, vale, todo yo lo usaba en ese momento. Por eso te digo y era ponerle que sea lo que Dios quiera.
+
+
+265
+00:35:02.042 --> 00:35:06.782
+Matias Z: Sí totalmente totalmente y, de hecho, una vez más.
+
+
+266
+00:35:06.992 --> 00:35:10.382
+Matias Z: es como una situación generalizada. No.
+
+
+267
+00:35:10.772 --> 00:35:15.061
+Matias Z: no es contra réplica. Yo también lo usaba mucho. Me encantaba a un
+
+
+268
+00:35:15.322 --> 00:35:22.812
+Matias Z: pero pero no, esto le pasó a un después paraba las estadísticas. Este a un montón de compañías en
+
+
+269
+00:35:22.962 --> 00:35:28.371
+Matias Z: acá el caso es que no solamente falló la gente, sino que intentó engañar a los operarios, que eso fue muy
+
+
+270
+00:35:29.322 --> 00:35:30.262
+Matias Z: muy interesante.
+
+
+271
+00:35:31.722 --> 00:35:33.642
+Matias Z: Bien.
+
+
+272
+00:35:36.062 --> 00:35:44.171
+Pablo Esteban Risso: Consulta. El caso que estás hablando es el que presentaste recién con la con el dibujo, con el gráfico.
+
+
+273
+00:35:44.282 --> 00:35:44.952
+Pablo Esteban Risso: Sí.
+
+
+274
+00:35:45.092 --> 00:35:47.772
+Matias Z: El caso que estoy hablando de réplica o.
+
+
+275
+00:35:48.222 --> 00:35:54.872
+Pablo Esteban Risso: Sí de del fallo. Este es del que presentaste recién de la en el gráfico del
+
+
+276
+00:35:55.162 --> 00:36:00.181
+Pablo Esteban Risso: que había. Estaba el genera generador de tesis y todos los otros agentes.
+
+
+277
+00:36:00.672 --> 00:36:04.542
+Matias Z: No, no esta esta arquitectura. Tengo otra.
+
+
+278
+00:36:06.392 --> 00:36:14.472
+Matias Z: Tengo saqué unas cuantas imágenes para ir mostrándoles diferentes vistas en lo que vamos a trabajar.
+
+
+279
+00:36:15.092 --> 00:36:23.012
+Matias Z: Esto es un caso ficticio sobre el cual vamos a ir como avanzando, evolucionando desde un prototipo.
+
+
+280
+00:36:24.582 --> 00:36:27.291
+Matias Z: algo que esté listo para ponerse en producción.
+
+
+281
+00:36:30.132 --> 00:36:32.702
+Matias Z: El nombre es M. R.
+
+
+282
+00:36:33.242 --> 00:36:35.342
+Matias Z: Es básicamente un generador de 3 inversas.
+
+
+283
+00:36:35.452 --> 00:36:40.972
+Matias Z: y el caso que estoy contando es de la empresa réplica en caso real.
+
+
+284
+00:36:43.662 --> 00:36:44.662
+Pablo Esteban Risso: Sí. Perfecto.
+
+
+285
+00:36:46.242 --> 00:36:47.092
+Matias Z: Buenísimo.
+
+
+286
+00:36:50.782 --> 00:36:54.822
+Matias Z: Bien, entonces sabemos que la justamente las organizaciones prueban.
+
+
+287
+00:36:54.972 --> 00:36:59.102
+Matias Z: Este están probando rápido. Están adoptando rápido, se tiran a la meta
+
+
+288
+00:36:59.382 --> 00:37:08.261
+Matias Z: sin pensarlo mucho. No sé si si ustedes lo sienten igual Este van identificando esas low and fruits. Como
+
+
+289
+00:37:08.422 --> 00:37:18.061
+Matias Z: listo, pongo un chatwat que que me resulta tal cosa. Automatiza. Tal cosa son oportunidades fáciles y lo que está haciendo todo el mundo.
+
+
+290
+00:37:20.102 --> 00:37:27.831
+Matias Z: pero no no necesariamente con con la cautela, no normalmente porque no está bien mencionado como un riesgo. No no existe
+
+
+291
+00:37:27.982 --> 00:37:34.982
+Matias Z: ni el mindset ni ni la estructura arquitectónica necesaria para un caso agente correr.
+
+
+292
+00:37:35.332 --> 00:37:36.482
+Matias Z: En
+
+
+293
+00:37:40.062 --> 00:37:41.042
+Matias Z: bien.
+
+
+294
+00:37:44.052 --> 00:37:49.361
+Matias Z: acá. Hay una nota interesante que es, No sé si se conocen techtrances.
+
+
+295
+00:37:49.502 --> 00:37:54.382
+Matias Z: pero tiene es. Es. Es como una serie de reportes de Deloyd.
+
+
+296
+00:37:55.242 --> 00:38:01.131
+Matias Z: La versión 20 y 26 de tetrance de Deloyd acuñó incluso un término
+
+
+297
+00:38:01.402 --> 00:38:08.792
+Matias Z: que vale la pena conocer. Le llaman Agent Washington. No, que básicamente es
+
+
+298
+00:38:09.592 --> 00:38:14.352
+Matias Z: rebautizar la automatz. La automatización básica.
+
+
+299
+00:38:21.992 --> 00:38:30.572
+Matias Z: no es ese es el estado de la industria, pero es que se importante identificar cuándo es este?
+
+
+300
+00:38:30.962 --> 00:38:36.771
+Matias Z: Es en Washington. Estamos metiendo sobre ingeniería si tiene un a un.
+
+
+301
+00:38:42.452 --> 00:38:52.292
+Matias Z: digamos, como identificamos esos candidatos a ser el Wash, que es básicamente decir, creamos un agente de, bueno.
+
+
+302
+00:38:52.672 --> 00:38:55.722
+Matias Z: esos work flows, este R. P. A
+
+
+303
+00:38:56.332 --> 00:39:04.412
+Matias Z: que que ya conocemos, que usábamos antes Este, No sé si usaron en 8 M. O Mike en el
+
+
+304
+00:39:04.912 --> 00:39:12.022
+Matias Z: simplemente poniendo un L M llamarle gente. Bueno, es el Whatsap Este
+
+
+305
+00:39:15.752 --> 00:39:23.142
+Matias Z: básicamente lo que no se encuentra en estas soluciones. Aunque las compañías las implementan, es el retorno real, no
+
+
+306
+00:39:27.352 --> 00:39:35.662
+Matias Z: prisión, de productividad y división de de retorno. Pero, en general, este
+
+
+307
+00:39:39.752 --> 00:39:46.371
+Matias Z: y y hay un segundo punto interesante de ese informe de red. Ahora les busco el el link. Si no, Si alguien lo encuentra
+
+
+308
+00:39:46.532 --> 00:39:52.301
+Matias Z: Techtends, 20 26 desde el otro, un segundo patrón.
+
+
+309
+00:39:52.762 --> 00:39:56.232
+Matias Z: que es para mí indiscutiblemente peor.
+
+
+310
+00:39:56.702 --> 00:40:03.481
+Matias Z: Este, que es cuando una aplicación genética mal diseñada, en realidad
+
+
+311
+00:40:03.642 --> 00:40:11.742
+Matias Z: agrega más trabajo a un proceso en lugar de reducirlo. No, esto también se ve mucho.
+
+
+312
+00:40:12.392 --> 00:40:15.452
+Matias Z: o tuve la oportunidad de verlo un poco. Yo, por lo menos en
+
+
+313
+00:40:16.362 --> 00:40:22.322
+Matias Z: cuando nos termina llegando más trabajo, en lugar de reducir el tiempo o el costo.
+
+
+314
+00:40:22.682 --> 00:40:26.902
+Matias Z: Por ejemplo, la gente genera autobus que necesita limpieza humana.
+
+
+315
+00:40:28.422 --> 00:40:33.122
+Matias Z: por lo menos pasas mucho tiempo revisando, corrigiendo en un.
+
+
+316
+00:40:33.962 --> 00:40:36.942
+Matias Z: O sea, ese es un era formulita para eso.
+
+
+317
+00:40:40.252 --> 00:40:45.762
+Matias Z: para entender básicamente, si lo que estamos logrando es una productividad negativa. No.
+
+
+318
+00:40:47.962 --> 00:40:54.082
+Matias Z: esta idea de traumat te automatizaste pero hacía más trabajo, no hacía menos en
+
+
+319
+00:40:56.042 --> 00:41:04.282
+Matias Z: si a alguno le suena familiar eso? Bueno, sepan que no están solos en el un poco.
+
+
+320
+00:41:04.552 --> 00:41:06.981
+Matias Z: Es el estado de la industria. Vuelvo a decir.
+
+
+321
+00:41:07.532 --> 00:41:13.212
+Matias Z: Hay un estudio de Carmen que también les comenté en algún momento en el
+
+
+322
+00:41:14.802 --> 00:41:22.471
+Matias Z: acá Tengo el link, pero lo pueden buscar fácilmente. Menciona algo que es para mí tremendo, que es
+
+
+323
+00:41:22.992 --> 00:41:27.932
+Matias Z: la mitad de los sistemas agentecos en producción. Se van a cancelar
+
+
+324
+00:41:28.122 --> 00:41:35.042
+Matias Z: hacia el final del 20 27 es el pronóstico de Gardner de un
+
+
+325
+00:41:35.552 --> 00:41:39.352
+Matias Z: de nuevo, No, Acá no hay opinión personal. Simplemente les traigo
+
+
+326
+00:41:39.682 --> 00:41:45.191
+Matias Z: los informes de las megas consultoras que pueden o no considerarlos creíble.
+
+
+327
+00:41:46.242 --> 00:41:57.522
+Matias Z: ¿en por qué se van a cancelar la mitad? Es realmente para mí impactante, Bueno, fundamentalmente por los costos
+
+
+328
+00:41:58.202 --> 00:42:09.752
+Matias Z: mal diseñado en el finobx valor entregado, poco claro y controles de riesgo, gobernanza, seguridad inadecuada.
+
+
+329
+00:42:09.952 --> 00:42:12.981
+Matias Z: o sea, el Downside de esa inversión es enorme.
+
+
+330
+00:42:19.222 --> 00:42:29.042
+Matias Z: En una pregunta importante que creo que no habíamos hablado. Es también sí.
+
+
+331
+00:42:29.982 --> 00:42:32.411
+Sebastian Langer: Cómo te va? Buenas tardes.
+
+
+332
+00:42:32.412 --> 00:42:33.292
+Matias Z: Sí.
+
+
+333
+00:42:33.292 --> 00:42:39.991
+Sebastian Langer: Vos vos de casualidad. ¿estás proyectando un slide que no sea esta, que dice caso de estudio día, 1
+
+
+334
+00:42:44.852 --> 00:42:49.912
+Sebastian Langer: estaba como hacía un rato largo en.
+
+
+335
+00:42:49.912 --> 00:42:52.491
+Matias Z: Me me olvidé de de pasarla de pío. El brindis.
+
+
+336
+00:42:52.492 --> 00:43:01.982
+Sebastian Langer: No, no está bien. No tranqui tranqui yo, porque me pareció que vos estabas usando alguna guía, pero no coincidía con lo que estábamos viendo en pantalla. Por eso, más que nada.
+
+
+337
+00:43:02.832 --> 00:43:09.361
+Matias Z: Es exactamente lo que estoy haciendo. Las Ilex quedaron más bien cortitas, porque
+
+
+338
+00:43:11.112 --> 00:43:18.341
+Matias Z: más que Slides quería como contarles en mi caso de ejemplo y mostrarles lo que empecé ya a desplegar en C, P, I, P.
+
+
+339
+00:43:18.342 --> 00:43:20.302
+Sebastian Langer: Perfecto.
+
+
+340
+00:43:20.302 --> 00:43:22.401
+Matias Z: Pero si está bueno, buenísimo que me avisas.
+
+
+341
+00:43:23.302 --> 00:43:24.432
+Matias Z: En
+
+
+342
+00:43:27.532 --> 00:43:34.222
+Matias Z: bien la primera pregunta sí, pero me había recordado que me pasaba a sentar tío.
+
+
+343
+00:43:35.202 --> 00:43:37.252
+Matias Z: De hecho, acá tenemos.
+
+
+344
+00:43:37.252 --> 00:43:41.282
+Sebastian Langer: Igual No, no fuiste con lo que lo que no fuiste contando se entiende.
+
+
+345
+00:43:41.282 --> 00:43:41.652
+Matias Z: Que ya.
+
+
+346
+00:43:41.652 --> 00:43:42.681
+Sebastian Langer: Por el tema de.
+
+
+347
+00:43:42.682 --> 00:43:44.082
+Matias Z: Gracias. Gracias por.
+
+
+348
+00:43:44.082 --> 00:43:52.731
+Sebastian Langer: Que me pareció que ahí sí estabas dando algo de info que que estabas mostrando en pantalla que por ahí dije a lo mejor piensa que está proyectando y y no.
+
+
+349
+00:43:55.472 --> 00:43:57.872
+Matias Z: Buenísimo.
+
+
+350
+00:43:58.552 --> 00:44:02.442
+Matias Z: La primera pregunta, entonces, que hay que hacerse es justamente
+
+
+351
+00:44:03.242 --> 00:44:08.761
+Matias Z: para ceba quién aprueba y asume el riesgo de una nueva solución de vida.
+
+
+352
+00:44:09.132 --> 00:44:09.932
+Matias Z: No.
+
+
+353
+00:44:10.192 --> 00:44:10.792
+Sebastian Langer: Gobierno.
+
+
+354
+00:44:10.792 --> 00:44:15.041
+Matias Z: De realidad esta preocupación que tenía S E. O a que era.
+
+
+355
+00:44:15.042 --> 00:44:17.341
+Sebastian Langer: No, no. Ya hice un racing. Me quedó divino.
+
+
+356
+00:44:17.692 --> 00:44:22.162
+Matias Z: Pero una de las cosas que les iba a entregar era un racing. Si me adelantaste, por ejemplo.
+
+
+357
+00:44:22.162 --> 00:44:25.401
+Sebastian Langer: No está bien. Igual entregalo. A ver si me salió bien, a ver si aprobé, pero sí.
+
+
+358
+00:44:25.402 --> 00:44:31.911
+Matias Z: El esta pregunta que hacía Sebastian, yo honestamente, no la había incluido en el curso.
+
+
+359
+00:44:33.782 --> 00:44:39.522
+Matias Z: Es clara y fundamental. Quien aprueba y quién asume el riesgo de esta nueva suscripción?
+
+
+360
+00:44:39.662 --> 00:44:46.241
+Matias Z: Veía a gente, no, o sea, el el desafío va a radicar en, en.
+
+
+361
+00:44:47.202 --> 00:44:56.741
+Matias Z: digamos en que la arquitectura de la solución va a colisionar de manera este, digamos, inevitable.
+
+
+362
+00:44:57.112 --> 00:45:01.022
+Matias Z: con cierta cultura operativa, que es en general es Legacy.
+
+
+363
+00:45:01.522 --> 00:45:09.711
+Matias Z: ni hablar si Si estamos hablando de infrapreim, por ejemplo, sé que hay mucho de de banca, por eso lo menciono
+
+
+364
+00:45:11.362 --> 00:45:16.532
+Matias Z: el Pero hay muchas otras cosas, no como
+
+
+365
+00:45:18.702 --> 00:45:22.862
+Matias Z: quién define el acceso a a entornos restringidos.
+
+
+366
+00:45:23.652 --> 00:45:32.232
+Matias Z: Este, cómo definimos la el aunarship de esa gente que suele ser difuso cuando hay incluso obligación de tareas
+
+
+367
+00:45:32.892 --> 00:45:35.802
+Matias Z: Este, ¿Dónde están los controles?
+
+
+368
+00:45:36.242 --> 00:45:46.632
+Matias Z: ¿cómo se diseñaron? ¿quién los diseñó de nuevo, esa matriz raci de la que habla seba. Justamente es un poco la que estamos tratando de motivar con esta introducción.
+
+
+369
+00:45:51.492 --> 00:45:52.692
+Matias Z: Entonces.
+
+
+370
+00:45:56.062 --> 00:46:08.112
+Matias Z: bien, básicamente, en esta brechas que vamos a insistir bastante entre
+
+
+371
+00:46:08.322 --> 00:46:17.252
+Matias Z: un poco. Los pilotos, los conceptos y el impacto en producción que no se llega a ver, sigue siendo como el desafío principal
+
+
+372
+00:46:19.272 --> 00:46:26.562
+Matias Z: para el arquitecto, ¿no? Y es un patrón que se ve en todos los estudios principales de de la de la industria, de todas las
+
+
+373
+00:46:26.972 --> 00:46:29.381
+Matias Z: todos los reportes hablan básicamente de lo mismo.
+
+
+374
+00:46:33.402 --> 00:46:39.771
+Matias Z: Bien, aunque hay algo de eso.
+
+
+375
+00:46:40.252 --> 00:46:43.862
+Matias Z: Sí, esto se los se los cuento porque va a volver a aparecer dora.
+
+
+376
+00:46:44.222 --> 00:46:47.902
+Matias Z: Creo que no. No lo había definido. Realmente
+
+
+377
+00:46:48.312 --> 00:46:51.352
+Matias Z: no sé si alguien conoce el conjunto de métricas: dorar.
+
+
+378
+00:46:56.062 --> 00:47:02.592
+Matias Z: si no. El conjunto métricas. Dora tiene que ver con Dora, viene de The Vox.
+
+
+379
+00:47:02.752 --> 00:47:11.672
+Matias Z: Research and Assassin. Simplemente, y este es un ejemplo concreto, no a en
+
+
+380
+00:47:13.502 --> 00:47:22.471
+Matias Z: en este caso particular. Lo que demostraron es que, si bien, por ejemplo, un agente que se utilizaba para asistir a los desarrolladores hacía que
+
+
+381
+00:47:22.872 --> 00:47:31.152
+Matias Z: completaron con más mayor productividad sus tareas con un 21 por 100 muy cerca en
+
+
+382
+00:47:31.522 --> 00:47:35.521
+Matias Z: los indicadores de rendimiento, vendría de
+
+
+383
+00:47:35.942 --> 00:47:43.692
+Matias Z: valor real, o sea, la llegada del usuario. En este caso se mantienen estancadas sí en
+
+
+384
+00:47:44.772 --> 00:47:56.032
+Matias Z: y y no es un caso aislado. Digamos, pasa un montón. Un montón se se incrementa la productividad de yo. Qué sé yo, del world traw de desarrollar un software y no llega al valor del usuario final.
+
+
+385
+00:47:56.602 --> 00:48:03.291
+Matias Z: Sí, es un poco. Esta famosa ley de andal aplicada a la entrega de software
+
+
+386
+00:48:04.682 --> 00:48:09.812
+Matias Z: y lo vamos a ver dibujado como 2 pipelines en paralelo.
+
+
+387
+00:48:10.322 --> 00:48:15.822
+Matias Z: Sí, por un lado, el dimorfo que ya habíamos visto donde definimos a gentes.
+
+
+388
+00:48:16.602 --> 00:48:20.162
+Matias Z: Pero como eso debería, de alguna manera
+
+
+389
+00:48:20.422 --> 00:48:30.142
+Matias Z: respetar también el ritmo del otro work flow que tiene que ver con el desarrollo de toda la infraestructura
+
+
+390
+00:48:30.362 --> 00:48:36.791
+Matias Z: de gobernanza, de seguridad, de compras en de autoría. Básicamente
+
+
+391
+00:48:41.832 --> 00:48:42.512
+Matias Z: bien.
+
+
+392
+00:48:48.612 --> 00:48:49.532
+Matias Z: Okay.
+
+
+393
+00:48:49.902 --> 00:48:58.271
+Matias Z: Vamos a mencionar esto rápidamente. Creo que complementa a mí. Por lo menos, me me pareció material muy interesante para motivar.
+
+
+394
+00:49:00.062 --> 00:49:03.371
+Matias Z: Y aparte, honestamente, no lo habíamos ni mencionado en el curso y
+
+
+395
+00:49:03.772 --> 00:49:07.311
+Matias Z: y ho y, honestamente, es 1 de los de los bloqueantes más importantes. No.
+
+
+396
+00:49:11.632 --> 00:49:15.651
+Matias Z: en general, las fallas que encontramos
+
+
+397
+00:49:16.502 --> 00:49:20.332
+Matias Z: suelen emerger cuando, por ejemplo, la capacidad técnica
+
+
+398
+00:49:21.372 --> 00:49:29.632
+Matias Z: se termina encontrando con una organización que carece del talento o el contexto institucional. La cultura.
+
+
+399
+00:49:30.142 --> 00:49:39.271
+Matias Z: no la capacidad operativa requerido para gobernar estas estos sistemas autónomos, estas entidades autónomas.
+
+
+400
+00:49:41.542 --> 00:49:42.672
+Matias Z: Entonces, una de las.
+
+
+401
+00:49:42.672 --> 00:49:43.862
+Sebastian Langer: Sí. Perdón, Matis.
+
+
+402
+00:49:43.972 --> 00:49:57.092
+Sebastian Langer: una de las cosas que que por ahí me puedo aportar de de esto, después de haber hecho todo el repaso y haber tratado. Estamos ahí en plena distribución de responsabilidades. Por ejemplo, toda la parte de Finops
+
+
+403
+00:49:57.232 --> 00:50:05.372
+Sebastian Langer: es generalmente tierra de nadie, o sea, Na: Nadie dentro de una organización, sabes cómo hacer finobs
+
+
+404
+00:50:05.472 --> 00:50:13.491
+Sebastian Langer: por ahí, sabes, hacer finops en la nube, algo, pero después, cuando re resulta que tenés algo en premis y tenés que administrar cosas son premis
+
+
+405
+00:50:13.492 --> 00:50:27.342
+Sebastian Langer: de repente tenés, un cluster con un montón de recursos que se se usan rápido y y y tenés que tener un gateway y usar el desborde. Y todo eso es como que la organización no está muy lista y, sobre todo, en los que están menos listos.
+
+
+406
+00:50:27.402 --> 00:50:39.551
+Sebastian Langer: pero, gracias a Dios, en nuestra organización sí Q: Sí que lo tenemos. Lo estamos trabajando más que nada, es toda la parte de ciberseguridad. Eso esas creo que son los huecos más a a grandes de de Skills, por decir así,
+
+
+407
+00:50:39.552 --> 00:50:48.442
+Sebastian Langer: por lo menos en nuestro caso pasó eso. Y tuvimos que además agregar un par de niveles administrativos para que se entienda cómo administrar las prioridades
+
+
+408
+00:50:48.512 --> 00:51:02.651
+Sebastian Langer: de aplicaciones con inteligencia artificial y que compitan en con otras prioridades y con otras iniciativas de desarrollo. Entonces, y se hizo una mesa de transformación.
+
+
+409
+00:51:02.712 --> 00:51:17.481
+Sebastian Langer: Y después un comité de I A y un subcomité que ahí abajo es donde está toda la parte que después se hace toda la parte técnica. Pero Pero imagínate que cuando tienes que decidir, Tienes que ver? Che Tengo lugar. Tengo
+
+
+410
+00:51:17.572 --> 00:51:28.191
+Sebastian Langer: cupos, cuántos tokens, cuántos toques por aplicación, Cuántas ¿Con qué líneas todo eso es como que son Skills que si no los tenés no te tires a la pileta porque
+
+
+411
+00:51:28.482 --> 00:51:32.871
+Sebastian Langer: no vas a poder o haces una aplicación y nada más que se yo.
+
+
+412
+00:51:32.872 --> 00:51:36.652
+Matias Z: Excelente. Esa es la conclusión de la clase. Hoy.
+
+
+413
+00:51:36.822 --> 00:51:45.662
+Matias Z: sí, justamente si si no estás preparado, si no tienes el mismo nivel de madurez suficiente. No te tires a la pileta. También me gusta la terminología
+
+
+414
+00:51:45.972 --> 00:51:50.492
+Matias Z: en la sumo a la dialex, la gran creador.
+
+
+415
+00:51:50.722 --> 00:51:57.152
+Matias Z: Y no quiero ser la pelota. ¿por qué? Porque que los riesgos son son infinitos, ¿no?
+
+
+416
+00:51:57.612 --> 00:51:59.032
+Matias Z: Estos 3 pilares.
+
+
+417
+00:51:59.372 --> 00:52:04.901
+Sebastian Langer: Porque no hay agua porque te tiras y te vas a romper una pierna con mucha suerte, te rompes una pierna.
+
+
+418
+00:52:06.442 --> 00:52:09.692
+Matias Z: Totalmente Bueno, un poco. La idea es justamente
+
+
+419
+00:52:11.412 --> 00:52:18.732
+Matias Z: no solamente tenemos que diseñar la arquitectura como como arquitectos o en el caso de los líderes técnicos, también tenemos que
+
+
+420
+00:52:18.842 --> 00:52:21.312
+Matias Z: hacer appseling
+
+
+421
+00:52:21.892 --> 00:52:33.771
+Matias Z: o reskilling de nuestros de nuestros equipos, habilitar el talento, Mantener la infra que no es trivial, digamos
+
+
+422
+00:52:34.212 --> 00:52:46.152
+Matias Z: pensar en que de qué manera va a escalar en función de la demanda, mantenerla siempre alineada a los objetivos del oso. Todo eso es un poco lo que estás mencionando o lo que veo en tu organización. Están
+
+
+423
+00:52:46.712 --> 00:52:47.982
+Matias Z: avanzadísimos.
+
+
+424
+00:52:50.442 --> 00:52:52.092
+Matias Z: Su nombre en casa de.
+
+
+425
+00:52:52.092 --> 00:52:59.552
+Sebastian Langer: La estamos pensando, pero la verdad, que todo lo que es el Skilling es algo que nos tiene como ocupados, no te diría preocupados.
+
+
+426
+00:52:59.612 --> 00:53:01.261
+Sebastian Langer: pero sí
+
+
+427
+00:53:01.262 --> 00:53:25.001
+Sebastian Langer: reptil tener de Dios saber qué hacer con cada cosa. Poner productos necesitas, invertir en herramientas. Sale de matis, porque porque si no invertís en herramientas, no puedes hacer, no puedes escalar, no puedes hacer nada. Entonces si si te te digo, es de vuelta para mí. Si 1 quiere hacer esto, podés hacerlo con un proyecto, pero si quieres tenés 5 proyectos, no sé cómo haces.
+
+
+428
+00:53:26.392 --> 00:53:26.912
+Sebastian Langer: no se.
+
+
+429
+00:53:26.912 --> 00:53:41.561
+Matias Z: Claro, y y pensemos que una vez más, se van a contar por decenas por centenas los agentes en cada organización. Así que este justamente ahí es donde necesitamos el cambio importante de cultura cultura operativa.
+
+
+430
+00:53:42.212 --> 00:53:45.292
+Matias Z: manejo de contextos y.
+
+
+431
+00:53:45.812 --> 00:53:52.611
+Matias Z: fundamentalmente, que el cambio realizacional que no lo mencionamos. Tal vez no está en el hobb este curso.
+
+
+432
+00:53:52.882 --> 00:53:56.862
+Matias Z: pero pero es importante porque como arquitectos, deberíamos ser partes.
+
+
+433
+00:53:56.862 --> 00:54:07.171
+Sebastian Langer: Bueno, ahí una cosa que que que te que te haré, oíste, que yo hablé de una mesa de transformación, esa mesa de transformación fue producto de un año entero de armarla.
+
+
+434
+00:54:07.172 --> 00:54:32.172
+Sebastian Langer: O sea, nosotros tenemos como un background de que de igual te cuento como si yo estuviera como súper orgulloso. Yo todos estamos ocupados y preocupados. Pero lo que te quiero decir es que el cambio cultural. La mesa de transformación es una mesa que no es técnica, es una mesa de de netamente de negocio, de de de de que la organización comprenda cuál es la prioridad de de de de de de las aplicaciones.
+
+
+435
+00:54:32.172 --> 00:54:41.772
+Sebastian Langer: ¿cuál es el impacto? Toda la parte de impacto se hace en la mesa de transformación y y que después forma parte de un componente de de si se quiere, de priorización.
+
+
+436
+00:54:41.802 --> 00:54:56.532
+Sebastian Langer: Pero si no cualquiera viene y te pide que le hagas algo. Pero aparte de eso, el la mesa de transformación ayuda a que la organización pueda entender cuando encara una necesidad de estas, que está encarando. Y después vienen los comités técnicos.
+
+
+437
+00:55:00.062 --> 00:55:05.252
+Matias Z: Bueno, es es una manera de de pensarlo en.
+
+
+438
+00:55:05.582 --> 00:55:10.901
+Matias Z: o sea, por lo menos no están pensando. Yo creo que debería ser una colaboración, porque
+
+
+439
+00:55:11.372 --> 00:55:24.052
+Matias Z: creo que solamente una discusión de negocio, por ejemplo, no no incluye a alguien con cierta perspectiva tecnológica que te pueda ayudar a entender cómo destrabar nuevos flujos.
+
+
+440
+00:55:24.052 --> 00:55:37.422
+Sebastian Langer: Participan los nuestros jefes, que son que tienen una mirada técnica, ¿no? Pero digo, de repente no participa un arquitecto, no. Al arquitecto le llega después, pero ellos saben, tienen como una cantidad de información
+
+
+441
+00:55:37.422 --> 00:55:51.452
+Sebastian Langer: que 1 le da. Por ejemplo, ¿qué capacidad hay disponible. ¿qué modelos se pueden hacer como estamos en madurez? Todo eso es algo que 1 comunica, y son el el Tool Kit que llevan ellos a esas reuniones para negociar.
+
+
+442
+00:55:51.452 --> 00:55:58.412
+Sebastian Langer: pero a priori te digo, tiene tiene que haber una conversación alto nivel con con cierto criterio, claro.
+
+
+443
+00:56:00.412 --> 00:56:14.581
+Matias Z: Perfecto. Bien, hablando justamente del 1 de los 2 grandes bloqueantes en la industria. Uno es el talento, justamente lo que estaba mencionando hace ahora y el otro tiene que ver con seguridad. Eso es lo que suele mencionar en
+
+
+444
+00:56:15.452 --> 00:56:16.692
+Matias Z: en la industria.
+
+
+445
+00:56:17.492 --> 00:56:26.821
+Matias Z: Si tuviéramos que empezar a pensar en una única habilidad. Bueno, no sería ni un datacientish ni un ingeniero de los learning
+
+
+446
+00:56:27.382 --> 00:56:32.362
+Matias Z: ni un Broad manage orientado a Ia en
+
+
+447
+00:56:33.092 --> 00:56:39.492
+Matias Z: ni netamente un arquitecto. Es como un rol emergente híbrido. Si quieres no
+
+
+448
+00:56:39.932 --> 00:56:51.711
+Matias Z: toma prestado. Es un poco la idea que intentamos construir con este recorrido. Toma prestado de arquitectura. Toma prestado de de ingeniería de sistemas. Ingeniería Confort
+
+
+449
+00:56:51.822 --> 00:57:01.072
+Matias Z: Sí, tiene que conocer los matices, los detalles, las implicancias de usar modelos agentes en
+
+
+450
+00:57:02.072 --> 00:57:09.321
+Matias Z: y sí, fundamentalmente, entender 2 pilares que en principio no vimos, pero
+
+
+451
+00:57:09.652 --> 00:57:15.042
+Matias Z: ingeniería de datos van a ver que es es clave. Lo vamos a mostrar
+
+
+452
+00:57:16.072 --> 00:57:27.631
+Matias Z: esas discusiones. Siempre las tenemos con los antiquetos de datos. ¿y quién es el el nombre del del producto? Fundamentalmente, ahí tienen que que intervenir los expertos.
+
+
+453
+00:57:27.902 --> 00:57:32.482
+Matias Z: En el caso vamos a llamarle
+
+
+454
+00:57:32.842 --> 00:57:38.901
+Matias Z: qué es eso como como una play. Hay arquitectos o ingeniero.
+
+
+455
+00:57:39.802 --> 00:57:47.042
+Matias Z: como les guste el nombre. Lo de menos sepan que es un rol emergente. Es un rol que no necesariamente existe.
+
+
+456
+00:57:53.312 --> 00:57:59.942
+Matias Z: De hecho, hay un rol nuevo bastante mencionado por Ward: No se acuerda.
+
+
+457
+00:58:01.342 --> 00:58:02.422
+Alejandro Declerk: Howards.
+
+
+458
+00:58:02.522 --> 00:58:03.822
+Matias Z: Pero eso es.
+
+
+459
+00:58:03.822 --> 00:58:05.012
+Alejandro Declerk: De consultoría o no.
+
+
+460
+00:58:06.212 --> 00:58:11.631
+Sebastian Langer: Que te tiene que resolver todo en 2 min. Sí.
+
+
+461
+00:58:11.812 --> 00:58:13.272
+Alejandro Declerk: El capo.
+
+
+462
+00:58:13.272 --> 00:58:14.951
+Sebastian Langer: Lugar Delivery. No sé qué sí.
+
+
+463
+00:58:14.952 --> 00:58:17.312
+Matias Z: No.
+
+
+464
+00:58:17.312 --> 00:58:18.912
+Alejandro Declerk: Jugar Deploy Ingenier.
+
+
+465
+00:58:18.982 --> 00:58:19.512
+Matias Z: Sí.
+
+
+466
+00:58:19.512 --> 00:58:31.932
+Sebastian Langer: Eso fue el señor. Es el pibe que supuestamente tiene. Para mí, no existe para mí. Es un nuevo nombre para alguien que tiene la responsabilidad de hacer todo, Pero, bueno, ojalá que lo armen bien, no.
+
+
+467
+00:58:32.232 --> 00:58:39.591
+Alejandro Declerk: Es como te acuerdas cuando estaba el Full Tack cuando era un quilombo, todo y hay un full tag que hacía todo. Bueno, esto en medio pasó algo así. Me parece.
+
+
+468
+00:58:40.382 --> 00:59:03.861
+Sebastian Langer: O sea, yo la vez pasada, hablando con un colega de otro banco, me dijo que estaba buscando un perfil así. Y yo le dije, sos un ladrón, digo yo, para bien, ca cagándonos de risa, le digo, o sea, que no tenés a nadie que te sepa hacer las cosas y estás buscando un archivo expiatorio. Le digo, me dice: no espero que no me dice, pero puede, puede, tra es un arma de doble filo. Eso me parece que se puede transformar.
+
+
+469
+00:59:03.962 --> 00:59:13.672
+Sebastian Langer: Sí, es cierto que tiene que haber alguien que tenga una visibilidad de ingenir es de de ingeniering y para mi gobierno, también
+
+
+470
+00:59:13.732 --> 00:59:26.512
+Sebastian Langer: el gobierno de datos y y y nada una visión de arquitectura. Si tenés razón, Mati, hay un hay unos perfiles nuevos que no que son diferentes a
+
+
+471
+00:59:26.772 --> 00:59:31.872
+Sebastian Langer: porque te necesitas coordinar demasiadas cosas para. Y con el tiempo, para mí se va a acomodar, pero sí.
+
+
+472
+00:59:34.862 --> 00:59:38.992
+Matias Z: Sí, Sí, yo estoy de acuerdo que que tiene que haber un rol nuevo.
+
+
+473
+00:59:39.122 --> 00:59:45.731
+Matias Z: Seguramente estamos en un momento de transición acá estaba buscando un poco cuáles eran las responsabilidades, como se
+
+
+474
+00:59:45.982 --> 00:59:50.472
+Matias Z: diferenciaba de de roles más tradicionales en
+
+
+475
+00:59:51.632 --> 01:00:02.052
+Matias Z: si si quiere mirarlo, está bueno, y lo que tengo entendido es que hay una enorme demanda por ese tipo de de rol más allá del nombre.
+
+
+476
+01:00:02.482 --> 01:00:09.861
+Matias Z: Pero si este debería ser alguien que se pueda sentar en ese comité de negocio y también puede hablar con con los equipos técnicos.
+
+
+477
+01:00:11.122 --> 01:00:12.332
+Matias Z: En
+
+
+478
+01:00:13.482 --> 01:00:22.451
+Matias Z: bien El segundo pilar es el tema del manejo del contexto. Un poco. Dijimos que es el el contexto. Es el diferenciador.
+
+
+479
+01:00:23.172 --> 01:00:32.732
+Matias Z: Recordemos que los modelos, los Harness. Este, la tecnología en general es es Commodity.
+
+
+480
+01:00:33.302 --> 01:00:39.422
+Matias Z: Pero lo que no es comodity son los datos, el conocimiento en la historia.
+
+
+481
+01:00:39.792 --> 01:00:50.301
+Matias Z: el modelo de negocios que le convenía. Entonces, en este contexto es donde encontramos realmente la propiedad intelectual que enriquece o que hace diferente a nuestra solución.
+
+
+482
+01:00:50.542 --> 01:01:01.882
+Matias Z: Entonces, gestionar el contexto apropiadamente. Una vez que hacemos el diployd se vuelve como una responsabilidad prioritaria, no
+
+
+483
+01:01:02.382 --> 01:01:09.201
+Matias Z: a un Básicamente, ese es el conocimiento institucional aplicado a un agente.
+
+
+484
+01:01:10.242 --> 01:01:16.252
+Matias Z: Y va a encontrar un montón de cosas críticas. No, Incluso tu contexto revelatorio.
+
+
+485
+01:01:17.342 --> 01:01:24.861
+Matias Z: Bueno, justamente la la propiedad intelectual es como aquella frase ¿Se acuerdan de los datos? Son el nuevo petróleo.
+
+
+486
+01:01:24.992 --> 01:01:29.712
+Matias Z: esa analogía, que ya quedó un poco vieja
+
+
+487
+01:01:31.392 --> 01:01:38.182
+Matias Z: vos La disciplina es cuando hacemos el diploide. Ya sabemos lo que es el contexto. Ya estuvimos charlando de eso
+
+
+488
+01:01:38.712 --> 01:01:45.432
+Matias Z: cuando hacemos el diploe. Hay una necesidad de gestión de ese contexto
+
+
+489
+01:01:46.122 --> 01:01:51.172
+Matias Z: y vamos a ver un poco como que impacta cómo
+
+
+490
+01:01:51.602 --> 01:01:58.291
+Matias Z: protege como asegura y cómo es una necesidad inevitable la gestión de ese contexto.
+
+
+491
+01:01:58.882 --> 01:02:08.781
+Matias Z: A bien como aseguramos esta idea de contexto como el valor fundamental de nuestro sistema genético.
+
+
+492
+01:02:11.142 --> 01:02:17.162
+Matias Z: Justamente ahí aparece la idea de la ingeniería de Harmer, no jamás engineering.
+
+
+493
+01:02:17.272 --> 01:02:25.942
+Matias Z: que es un poco lo que la industria viene como de a poquito estandarizando y que las nubes están implementando como
+
+
+494
+01:02:26.132 --> 01:02:34.571
+Matias Z: componentes funcionalidades ahí en en C. D Aparecen's Platform como justamente este
+
+
+495
+01:02:35.262 --> 01:02:42.322
+Matias Z: la posibilidad de crear nuestros Harness con componentes de la infla directamente, o sea, no implementarlos abajo.
+
+
+496
+01:02:45.952 --> 01:02:46.732
+Guillermo Calvo: Ajá.
+
+
+497
+01:02:48.412 --> 01:02:56.622
+Matias Z: Bien, finalmente la cultura. No me voy a meter mucho acá. Aunque vuelvo a insistir, para mí,
+
+
+498
+01:02:56.862 --> 01:03:02.152
+Matias Z: en todos los casos, este fue simple. Simple: fue el gran problema.
+
+
+499
+01:03:02.372 --> 01:03:06.852
+Matias Z: Este de todos los proyectos.
+
+
+500
+01:03:08.032 --> 01:03:13.702
+Matias Z: Fundamentalmente, este lograr que se entienda que sin una cultura apropiada.
+
+
+501
+01:03:14.132 --> 01:03:20.361
+Matias Z: Esta transformación no sucede. Y ahí hablamos un poco de la madurez organizacional que mencionaba. Sebastian
+
+
+502
+01:03:20.522 --> 01:03:29.082
+Matias Z: Sí, y esa sesment deberíamos proponerlo hacerlo antes de desplegar cualquier solución agenda.
+
+
+503
+01:03:29.602 --> 01:03:31.391
+Matias Z: Si la compañía no está lista.
+
+
+504
+01:03:32.182 --> 01:03:36.142
+Matias Z: no se tiren a la pileta en
+
+
+505
+01:03:37.092 --> 01:03:40.512
+Matias Z: está está muy bien la analogía porque
+
+
+506
+01:03:42.162 --> 01:03:48.151
+Matias Z: no adoptemos agentes si si no tenemos los los las Foundation? No, Si no tenemos las bases.
+
+
+507
+01:03:49.802 --> 01:03:58.542
+Matias Z: Cuáles son esas bases? Bueno, tenés un playbook con pautas claras de políticas
+
+
+508
+01:03:59.302 --> 01:04:05.041
+Matias Z: sobre lo que podría o no podría ser ese agente particular sobre qué datos?
+
+
+509
+01:04:05.742 --> 01:04:07.742
+Matias Z: De nuevo. ¿quién es el responsable?
+
+
+510
+01:04:08.202 --> 01:04:11.442
+Matias Z: ¿dónde queda la evidencia en un
+
+
+511
+01:04:12.122 --> 01:04:16.622
+Matias Z: qué hacemos si se comporta mal, o sea, cómo simplemente aquí Switch.
+
+
+512
+01:04:17.002 --> 01:04:20.631
+Matias Z: todo esto debería como estar planificado y diseñado previamente.
+
+
+513
+01:04:25.992 --> 01:04:28.972
+Matias Z: Hablamos en algún momento de la seguridad o diseño.
+
+
+514
+01:04:29.212 --> 01:04:38.601
+Matias Z: Les comenté si quiero ir design, que es como la nueva aproximación, la implementación de gentes. No lo dejamos para después.
+
+
+515
+01:04:39.032 --> 01:04:46.521
+Matias Z: Esta idea de lo dejamos para después. Nada más. Se diseña desde el principio con seguridad
+
+
+516
+01:04:46.682 --> 01:04:50.502
+Matias Z: este como una de las prioridades. Recuerden que de hecho
+
+
+517
+01:04:50.752 --> 01:05:00.271
+Matias Z: parcheaba con los agentes para crear seguridad una vez que ya están desglosados, es más caro. Muchas veces hay cosas que ya no se pueden implementar.
+
+
+518
+01:05:00.652 --> 01:05:04.572
+Matias Z: En lo mismo. Podemos pensar con con playas
+
+
+519
+01:05:05.852 --> 01:05:13.911
+Matias Z: con la gobernanza. Vamos a ver que hay cosas que van. Por eso yo creo que el arquitecto tiene que estar sentado en ese comité y
+
+
+520
+01:05:14.062 --> 01:05:18.962
+Matias Z: en o el arque arquitecto o este rol híbrido ¿no?
+
+
+521
+01:05:19.492 --> 01:05:23.692
+Matias Z: Porque incluso si hay líderes técnicos en ese comité se va.
+
+
+522
+01:05:24.472 --> 01:05:27.022
+Matias Z: Hay que ver si esos vídeos técnicos
+
+
+523
+01:05:27.172 --> 01:05:30.622
+Matias Z: tienen como la visión correcta el panorama.
+
+
+524
+01:05:30.932 --> 01:05:33.042
+Matias Z: Este el conocimiento
+
+
+525
+01:05:33.732 --> 01:05:41.122
+Matias Z: del estado del arte, no de lo que realmente son soluciones agéntricas, no workflos o avelines con L Ns.
+
+
+526
+01:05:41.572 --> 01:05:49.052
+Matias Z: Y es algo que cambió rotundamente en los últimos 2 años en
+
+
+527
+01:05:50.712 --> 01:05:57.861
+Matias Z: en una cultura correcta. ¿van a tener probablemente un baile de 6 C. D maduro.
+
+
+528
+01:05:58.351 --> 01:06:03.052
+Matias Z: Sí, eso no suele encontrarse tampoco
+
+
+529
+01:06:03.342 --> 01:06:10.071
+Matias Z: una opción. Claro. Sí, Las prácticas tienen cierta disciplina
+
+
+530
+01:06:10.242 --> 01:06:14.611
+Matias Z: y, por ejemplo, las las evaluaciones que comentamos están automatizadas.
+
+
+531
+01:06:15.952 --> 01:06:23.821
+Matias Z: Cambio para cada público es para cada cambio de donación de una librería son no son detalles menores.
+
+
+532
+01:06:24.082 --> 01:06:31.102
+Matias Z: Ese tipo de cultura que hace que una gente no no quede como prototipo y que se la banque en producción.
+
+
+533
+01:06:37.842 --> 01:06:38.642
+Matias Z: Bien.
+
+
+534
+01:06:42.351 --> 01:06:49.732
+Matias Z: cuando empecemos a ver L, el ejemplo. Este que es un sistema multiagéntico
+
+
+535
+01:06:50.122 --> 01:06:57.372
+Matias Z: que de nuevo usa. M C, P, Vamos a. Vamos a implementar un algo que no comentamos, pero que
+
+
+536
+01:06:57.542 --> 01:07:04.081
+Matias Z: se está transformando también en una práctica estándar, que es el uso de un M. C, P. D, Proxy o Gameway.
+
+
+537
+01:07:07.832 --> 01:07:11.191
+Matias Z: Vamos a ver cómo se hace gobernanza sobre Israel.
+
+
+538
+01:07:12.092 --> 01:07:14.602
+Matias Z: Vamos a ver cómo se gestionan las identidades.
+
+
+539
+01:07:16.572 --> 01:07:23.621
+Matias Z: temas fundamentales que, por suerte, hoy ya tienen soporte por parte de de la infra en la nube
+
+
+540
+01:07:28.401 --> 01:07:33.711
+Matias Z: dime ¿qué más le puedo contar de esto?
+
+
+541
+01:07:47.722 --> 01:07:48.931
+Matias Z: Que no sé dónde.
+
+
+542
+01:07:49.592 --> 01:08:00.352
+Matias Z: Bueno, me corrí de nuevo pasando las las lights, pero básicamente me muestran lo que les estoy comentando igual. Si las comparto las hago públicas.
+
+
+543
+01:08:03.672 --> 01:08:05.962
+Matias Z: de hecho, les puedo dar permiso de edición.
+
+
+544
+01:08:10.722 --> 01:08:13.272
+Matias Z: Esta frase Para mí es interesante
+
+
+545
+01:08:14.152 --> 01:08:21.101
+Matias Z: el el efecto llamado amplificador de la cultura. Si vamos a usar velocidad y escala genética.
+
+
+546
+01:08:23.342 --> 01:08:34.782
+Matias Z: y tenemos una cultura disfuncional. Básicamente, lo que vamos a hacer es amplificar las malas prácticas. Sí, este
+
+
+547
+01:08:35.132 --> 01:08:39.252
+Matias Z: básicamente es eso. Si tenemos un problema de cultura organizacional
+
+
+548
+01:08:40.412 --> 01:08:53.221
+Matias Z: o de gobernanza operativa o falta de programa, iniciativa estructurada de seguridad. Cualquier función genética va a acelerar y amplificar los efectos
+
+
+549
+01:08:58.412 --> 01:09:04.761
+Matias Z: normalmente, entonces lo que encontramos es una suerte de paradoja.
+
+
+550
+01:09:05.562 --> 01:09:09.781
+Matias Z: porque de alguna manera todos los directivos
+
+
+551
+01:09:10.792 --> 01:09:15.542
+Matias Z: fijaron ya en sus agendas esta transformación.
+
+
+552
+01:09:16.752 --> 01:09:23.441
+Matias Z: Algunos supongo que por Hype, Otros, porque entendieron que si no se caen del tablero, no se puede competir contra una
+
+
+553
+01:09:23.562 --> 01:09:27.262
+Matias Z: compañía que que implementa correctamente soluciones genéticas
+
+
+554
+01:09:29.712 --> 01:09:35.931
+Matias Z: y un poco la que mencionaba Sebastian, donde la bajada viene de ese comité, ¿no?
+
+
+555
+01:09:36.282 --> 01:09:42.372
+Matias Z: Pero en general eso tiene como consecuencias en términos de
+
+
+556
+01:09:43.382 --> 01:09:48.872
+Matias Z: qué pasa con el talento actual? No, normalmente trae movimiento de talento. Normalmente
+
+
+557
+01:09:49.512 --> 01:09:54.442
+Matias Z: puedes llegar a desplazar, puedes llegar a reemplazar
+
+
+558
+01:09:54.782 --> 01:09:57.892
+Matias Z: talento actual. Entonces, muchas veces hay
+
+
+559
+01:09:58.522 --> 01:10:07.522
+Matias Z: esto. También aparece en otro libro muy interesante, llamado también cómo desarrollar en programas genéticos para una startup.
+
+
+560
+01:10:07.722 --> 01:10:12.942
+Matias Z: Normalmente hay mucho mucha resistencia psicológica
+
+
+561
+01:10:13.492 --> 01:10:20.881
+Matias Z: por parte de de los de los colaboradores de los compañeros de trabajo. Esto se ve clarísimo. Es de manual.
+
+
+562
+01:10:21.352 --> 01:10:27.512
+Matias Z: en lo cual termina siendo como un problema, porque
+
+
+563
+01:10:27.622 --> 01:10:36.802
+Matias Z: también también frenando un poco la innovación. Vos Me decías Sebastian que hace un año que están con este comité. Imagínate lo que cambió en un año.
+
+
+564
+01:10:38.022 --> 01:10:45.712
+Matias Z: Ese, digamos, los los tiempos son otros. Imagínate lo que cambió en un mes
+
+
+565
+01:10:46.862 --> 01:10:49.832
+Matias Z: est para que se hagan una idea el último mes.
+
+
+566
+01:10:50.332 --> 01:10:59.932
+Matias Z: Hay una charla muy, muy grosa que después le comparto el último mes en términos de descubrimientos matemáticos, equivale
+
+
+567
+01:11:00.232 --> 01:11:08.272
+Matias Z: lee a una década de de trabajo en en matemática teórica el último mes.
+
+
+568
+01:11:08.682 --> 01:11:17.712
+Matias Z: No sé si estuvieron viendo las cosas que se encontraban. Se resolvieron este montón de cosas que no se encontraban soluciones el último mes
+
+
+569
+01:11:18.602 --> 01:11:21.571
+Matias Z: con los modelos de frontera en términos de matemática.
+
+
+570
+01:11:22.162 --> 01:11:31.022
+Matias Z: es equivalente al trabajo humano de una década en purísima.
+
+
+571
+01:11:31.022 --> 01:11:33.471
+Sebastian Langer: La clave de esa de
+
+
+572
+01:11:33.482 --> 01:11:53.221
+Sebastian Langer: armar. Yo creo que que los modelos están súper avanzados y que tenemos todo hecho. La clave: estar está en armar equipos estables, en darles herramientas y en empezar a experimentar con ahí. Te digo, está, bueno, mirar en los demás. Pero también hay mucho de desarrollo que hay que hacer para aprovechar lo que ya se tiene.
+
+
+573
+01:11:53.222 --> 01:11:56.901
+Sebastian Langer: Y Y digo porque.
+
+
+574
+01:11:56.912 --> 01:12:03.982
+Matias Z: Me preocupaba el timing viste que no se tiene en cuenta. Es como el el timing.
+
+
+575
+01:12:05.002 --> 01:12:08.411
+Matias Z: que es un poco lo que hay que cambiar en términos de práctica
+
+
+576
+01:12:08.592 --> 01:12:10.871
+Matias Z: cultural, por mas de que tenga la misma.
+
+
+577
+01:12:10.872 --> 01:12:13.261
+Sebastian Langer: Está muy desincronizado. No.
+
+
+578
+01:12:13.262 --> 01:12:14.962
+Matias Z: Claro, claro, claro.
+
+
+579
+01:12:14.962 --> 01:12:27.481
+Sebastian Langer: Con respecto a lo que podemos soportar, por decir, así como como empresas y y y y ni siquiera te diría que tener pertenecer a una organización medio tradicional o burocrática.
+
+
+580
+01:12:27.482 --> 01:12:35.281
+Sebastian Langer: En este caso es una desventaja para nada. Me parece, o sea, Po, po por un por por irónico que parezca, no en algunos casos.
+
+
+581
+01:12:35.282 --> 01:12:37.891
+Sebastian Langer: yo diría que eso es todo una bendición, porque.
+
+
+582
+01:12:37.892 --> 01:12:38.741
+Matias Z: Sí, Sí, Sí.
+
+
+583
+01:12:38.742 --> 01:12:39.642
+Sebastian Langer: Es que, gracias a.
+
+
+584
+01:12:39.642 --> 01:12:40.081
+Matias Z: De la.
+
+
+585
+01:12:40.082 --> 01:12:40.892
+Sebastian Langer: De Bach.
+
+
+586
+01:12:41.542 --> 01:12:41.952
+Matias Z: Sí.
+
+
+587
+01:12:41.952 --> 01:12:42.462
+Sebastian Langer: Mhm.
+
+
+588
+01:12:42.942 --> 01:12:48.802
+Matias Z: No, no, perdón. Era un problema. Lo los encontrabas en cualquier tipo de vertical ni hablar sí en.
+
+
+589
+01:12:50.002 --> 01:13:03.622
+Sebastian Langer: Igual a mí. Lo que más me preocupa ahora es la la desinversión, porque la gente que n que no entiende nada y la que pone la plata muchas veces que por ahí, si te entienden mucho de su negocio, bueno, ahora se dan cuenta que, bueno, invertir en la I al
+
+
+590
+01:13:03.622 --> 01:13:13.491
+Sebastian Langer: tío es como que los mercados están invirtiendo menos, va a haber menos, va a haber como menos confianza. Las empresas han perdido mucha plata, y eso puede tener una repercusión
+
+
+591
+01:13:13.492 --> 01:13:29.731
+Sebastian Langer: en los esfuerzos que son requeridos para que la I A sea segura para que la gente haga la el Skilling del que vos estabas hablando recién digo creo que con más razón, hay que elegir los proyectos y hay que pensarlos en en en aras del impacto
+
+
+592
+01:13:29.732 --> 01:13:47.501
+Sebastian Langer: y de lo que se puede hacer. A mí Me parece que con lo que tenemos, si te po podés hacer cosas tenés que elegir sí o sí proyectos que valgan la pena y que te muestren un retorno de inversión. Es vital. No podes trabajar en cualquier cosa tenés que trabajar en en algo que te que demuestre que vale la pena y y que.
+
+
+593
+01:13:47.502 --> 01:13:47.922
+Matias Z: Y a.
+
+
+594
+01:13:47.922 --> 01:13:49.422
+Sebastian Langer: Aplicar toda la seguridad.
+
+
+595
+01:13:50.212 --> 01:13:57.911
+Matias Z: Genial Genial, que lo digas es otra de las conclusiones de la clase. Estuvimos viendo a lo largo de todo el curso. ¿cómo abordar agentes. Ahora estamos viendo un poco
+
+
+596
+01:13:58.872 --> 01:14:00.022
+Matias Z: cuándo no hacerlo.
+
+
+597
+01:14:01.762 --> 01:14:12.982
+Matias Z: que que es muchas veces no cuando nosotros, si si pensamos que que las de los vaticinios de las grandes consultoras se aproximan a algún tipo de realidad.
+
+
+598
+01:14:14.342 --> 01:14:21.511
+Matias Z: El 50 por 100 de los sistemas genéticos cancelados. Es una es una barbaridad. Es Es un
+
+
+599
+01:14:21.882 --> 01:14:26.402
+Matias Z: es una locura, o sea, indudablemente algo está mal a
+
+
+600
+01:14:26.942 --> 01:14:32.602
+Matias Z: pero tampoco frenarlo, porque En realidad, si frenas y tu competencia no hace bien.
+
+
+601
+01:14:32.762 --> 01:14:37.422
+Matias Z: no te das chances, no ni frenarlo ni
+
+
+602
+01:14:38.162 --> 01:14:42.732
+Matias Z: tomarse. Espera, Espera, te agarro de ejemplo, porque Sos. El único que me está contando
+
+
+603
+01:14:42.972 --> 01:14:45.742
+Matias Z: si querés te cuento yo en en
+
+
+604
+01:14:45.882 --> 01:14:57.261
+Matias Z: en un cliente que me habían pedido implementar justamente un Playbook, digamos, empresa géntica, como querían ellos.
+
+
+605
+01:14:57.452 --> 01:15:05.162
+Matias Z: Este, Todos los técnicos usaban sus propias licencias de Cloud Code en
+
+
+606
+01:15:05.892 --> 01:15:11.182
+Matias Z: y bueno, eso tiene 1 000 problemas. No 1 000 1 000 problemas.
+
+
+607
+01:15:11.942 --> 01:15:20.522
+Matias Z: Lo primero que es una anécdota tonta, pero lo primero que le pedí es no tenemos que darles las licencias. Tenemos que gestionarlo.
+
+
+608
+01:15:20.632 --> 01:15:22.631
+Matias Z: Se puede usar Clow Code
+
+
+609
+01:15:23.262 --> 01:15:27.492
+Matias Z: con cualquier modelo de dentro vídeo, pero puedes hacerlo a través de S. S. P.
+
+
+610
+01:15:28.022 --> 01:15:32.451
+Matias Z: Usando Modern Garden. Y eso te da un como un tablero de control de
+
+
+611
+01:15:32.652 --> 01:15:45.142
+Matias Z: como se está usando el costo, la gobernanza, seguridad para probarme 200 dólares por mes de inversión, 200 dólares
+
+
+612
+01:15:45.382 --> 01:15:50.322
+Matias Z: para comprar 20 licencias de las pro Este tenían que presentarlos al bor.
+
+
+613
+01:15:51.512 --> 01:15:55.671
+Matias Z: Mi respuesta fue: los juegos son tipo.
+
+
+614
+01:15:56.092 --> 01:16:02.122
+Sebastian Langer: No. Y por ahí la respuesta es: me parece que esta tecnología no es para ustedes, o sea.
+
+
+615
+01:16:02.482 --> 01:16:09.672
+Matias Z: Bueno. Pero si tiene que ser intelectualmente en esto, la respuesta es: si no adoptan esta tecnología.
+
+
+616
+01:16:10.442 --> 01:16:12.821
+Matias Z: digamos, es inevitable.
+
+
+617
+01:16:13.232 --> 01:16:14.062
+Matias Z: Claro.
+
+
+618
+01:16:14.062 --> 01:16:29.101
+Sebastian Langer: Igual para, no sé si te te entendí bien, estaban queriendo que hagas una especie de de de prueba de concepto de una empresa de I Native, es decir, donde fuera donde donde solo los agentes resolvieran todas las cosas y usaran code.
+
+
+619
+01:16:29.562 --> 01:16:31.631
+Matias Z: No, no, no, no, ni siquiera me
+
+
+620
+01:16:32.312 --> 01:16:34.961
+Matias Z: no una compañía grande. 1 500, personas.
+
+
+621
+01:16:35.712 --> 01:16:41.012
+Matias Z: Se empezaron a dar cuenta que no podían seguir teniendo gente escribiendo código a mano
+
+
+622
+01:16:41.262 --> 01:16:44.021
+Matias Z: y nada simple. Y simplemente todo el mundo usaba Crawcon.
+
+
+623
+01:16:44.022 --> 01:16:44.962
+Sebastian Langer: Ya entendí.
+
+
+624
+01:16:44.962 --> 01:16:45.612
+Matias Z: Eso sí.
+
+
+625
+01:16:45.832 --> 01:16:52.572
+Sebastian Langer: Sí, pero ¿qué te pedían licencias de 20 dólares, O sea, las de Te pidieron, 200 pero te pidieron, te pidieron.
+
+
+626
+01:16:52.852 --> 01:16:53.252
+Matias Z: Y el.
+
+
+627
+01:16:53.252 --> 01:16:56.422
+Sebastian Langer: El plan que vos proponía ser el de 20 dólares y nada más. No entiendo.
+
+
+628
+01:16:56.422 --> 01:16:57.231
+Matias Z: Es un rollo, no.
+
+
+629
+01:16:57.232 --> 01:16:58.102
+Sebastian Langer: Créditos.
+
+
+630
+01:16:58.652 --> 01:17:01.272
+Matias Z: Un robot para transformar a la empresa. ¿no?
+
+
+631
+01:17:02.652 --> 01:17:10.952
+Matias Z: En Y empecé como con con con una primera fase muy chiquita para mostrar que había un retorno positivo.
+
+
+632
+01:17:11.782 --> 01:17:17.572
+Matias Z: el el costo de la inversión era de 200 dólares este.
+
+
+633
+01:17:18.502 --> 01:17:27.362
+Matias Z: Y si si eso tiene que pasar por el Board significa que puede ser efectivamente, es que la compañía no no está lista.
+
+
+634
+01:17:27.472 --> 01:17:32.702
+Matias Z: pero por otro lado, lo que les pasó es que se les cayeron un montón de cuentas.
+
+
+635
+01:17:32.872 --> 01:17:33.592
+Matias Z: Sí,
+
+
+636
+01:17:34.022 --> 01:17:40.942
+Matias Z: aplicaban oportunidades de negocio y les decían que no porque iban con robots ridículos ridículamente largos o muy costosos.
+
+
+637
+01:17:41.132 --> 01:17:42.212
+Matias Z: Mhm.
+
+
+638
+01:17:43.402 --> 01:17:45.072
+Matias Z: Lo que digo con esto es.
+
+
+639
+01:17:45.702 --> 01:17:51.391
+Matias Z: me volví un poco para la de la cultura, pero yo ahí me encontré muchos, muchos problemas, muchos problemas
+
+
+640
+01:17:51.512 --> 01:17:56.381
+Matias Z: en y y lo del comité que están haciendo. Usted está buenísimo.
+
+
+641
+01:17:57.382 --> 01:18:04.942
+Matias Z: El Consejo sería, no, digamos, no tarden más de una semana en tomar, como algunas decisiones, sí, seguro.
+
+
+642
+01:18:04.942 --> 01:18:22.881
+Sebastian Langer: Seguro. La idea es agilizar. Y después, con respecto a lo que es generación de código que hablamos bastante poco en el curso, porque no era el foco del curso o en si mismo. La verdad es que también es una experiencia organizacional trabajar con generación de código
+
+
+643
+01:18:22.982 --> 01:18:46.521
+Sebastian Langer: spectreven Develo. Mentes de te vas a equivocar, te va a salir mal. La gente no va a saber qué es lo que está generando la I A. No vas a entender cómo hacer los test. No vas a entender cómo regenerar Este Digo, es algo que te tiene que pasar, que te va a pasar, que está pasando. No importa que hayas hecho 1 000 cursos. Y digo encontrarle el punto. Sobre todo en una organización.
+
+
+644
+01:18:46.522 --> 01:18:50.382
+Sebastian Langer: le va a costar mucho más de 200 dólares. Van a estar miles.
+
+
+645
+01:18:50.382 --> 01:18:50.702
+Matias Z: De la.
+
+
+646
+01:18:50.702 --> 01:19:03.651
+Sebastian Langer: Cómo hacerlo. Y van a tener que saber que mirar para ver cómo reemplazar un desarrollador o 2 o 5 o 10. Digo, no, no es soplar y hacer botellas. Tienen la gente está con pensamiento mágico a pleno. No.
+
+
+647
+01:19:04.752 --> 01:19:05.072
+Matias Z: Sí.
+
+
+648
+01:19:05.072 --> 01:19:08.402
+Sebastian Langer: Muchas reuniones.
+
+
+649
+01:19:08.812 --> 01:19:14.812
+Matias Z: Pero aunque sean miles, yo creo que es la inversión necesaria para no ser.
+
+
+650
+01:19:14.812 --> 01:19:16.572
+Sebastian Langer: Si no la pueden hacer, no es para ellos.
+
+
+651
+01:19:18.012 --> 01:19:19.972
+Matias Z: Claro.
+
+
+652
+01:19:20.192 --> 01:19:28.971
+Matias Z: Lo que sucede es que, en general, cambiaron las expectativas de de los usuarios. Los competidores que si lo hacen, Te te ganan en calidad, en
+
+
+653
+01:19:29.622 --> 01:19:32.552
+Matias Z: que son tiempos de Delivery.
+
+
+654
+01:19:33.412 --> 01:19:36.972
+Matias Z: Y lo que pasa es si, digamos.
+
+
+655
+01:19:37.312 --> 01:19:47.132
+Matias Z: si ese ciclo de desarrollo de software no se entiende con claude. Para mí, lo que hay es como una falta de entendimiento de cómo usar correctamente Clow code o el asistente
+
+
+656
+01:19:47.302 --> 01:19:58.501
+Matias Z: que estés utilizando sería otro otro curso, pero sí un poco. Lo que pasaba era eso. Pronteaban Cloud Codi. Y ya y hoy tenés un harlenes en Claude, que es.
+
+
+657
+01:19:58.962 --> 01:20:10.662
+Sebastian Langer: Pero después, por otro lado, sabés lo que tenés del otro lado tenés: una persona de la equipo de contabilidad. Te estoy diciendo un caso real que agarró y desarrolló con Clau Code una solución para su área.
+
+
+658
+01:20:10.902 --> 01:20:14.632
+Sebastian Langer: y te dice, esto es re fácil. Mira, yo lo hice, ponerlo en producción.
+
+
+659
+01:20:16.982 --> 01:20:18.332
+Matias Z: No.
+
+
+660
+01:20:18.572 --> 01:20:19.251
+Sebastian Langer: Tenéis que felicitarlo.
+
+
+661
+01:20:19.252 --> 01:20:31.732
+Alejandro Declerk: Lo que pasa, que no ayuda el marketing, o sea, el mundo te está diciendo eso, entendes yo, la gente, esa como que ellos, todo el mundo te dice eso, hacer tu aplicación a comprar una, pero tú ves vos programas, le decís tal cosa. No tienes que saber programar. Puedes saber que vos quieras.
+
+
+662
+01:20:31.832 --> 01:20:42.532
+Alejandro Declerk: Y hay mucho, ese mensaje todavía viste. Y es una talla cultural. Te re entiendo, porque me pasa todo el tiempo viste perdida. Porque si te dicen, si yo, si me dijeron que yo lo hacía, no programaba. Y me hacían la explicación sola.
+
+
+663
+01:20:42.782 --> 01:20:45.632
+Matias Z: Sí, Sí, sí total. Sí, hay entre.
+
+
+664
+01:20:45.632 --> 01:20:48.911
+Sebastian Langer: Políticos, chicos. Es casi político. Es casi político.
+
+
+665
+01:20:48.912 --> 01:20:56.292
+Matias Z: Que es un trabajo entre habilitar la innovación y la experimentación que eso, de alguna manera
+
+
+666
+01:20:56.442 --> 01:21:13.572
+Matias Z: deberías dar cierta libertad, porque si no aparte perder, se te va la gente un poco más a eso. Y por otro lado, este que no no crear como una fa una granja de shadows y hay que no, no están gobernadas que nos pasen
+
+
+667
+01:21:13.652 --> 01:21:19.312
+Matias Z: por controles de despliegue. Por eso, justamente entre a ver
+
+
+668
+01:21:19.462 --> 01:21:25.822
+Matias Z: y pasar toda esta producción está normal. Estos conceptos que vamos a ver en este momento.
+
+
+669
+01:21:26.162 --> 01:21:31.502
+Matias Z: Lo del contador es, no, No sé si está bien o mal, no lo pone en producción.
+
+
+670
+01:21:31.702 --> 01:21:32.222
+Matias Z: El.
+
+
+671
+01:21:32.222 --> 01:21:47.641
+Sebastian Langer: No es que no lo vamos a poner en producción, pero no sabe. Yo sé que es para un tema que podría llegar a ser para después de las 8 de la noche. Pero lo que yo quiero decir es que el es que nosotros como técnicos, tenemos que la parte de la cultura. Tenemos que hacer contracultura.
+
+
+672
+01:21:47.642 --> 01:22:06.711
+Sebastian Langer: pues pues es recomplejo, porque tenés una cultura o ese marketing del que hablaba ale de que que es tecnifica. Todo. Reemplazamos a los humanos. La guía de la superinteligencia va a dominar el mundo e inviertan en en en las tecnológicas y no inviertan en nada más
+
+
+673
+01:22:06.712 --> 01:22:30.601
+Sebastian Langer: y y y poner y y viene alguien subido a esa ola y te trae un pedazo de código. Te dice, ponerlo en producción. Entonces generan un pensamiento mágico. Es el pensamiento mágico que generaron en el mercado y que es entonces lidiando con eso. Si 1 tiene los pies sobre la tierra, tiene que digo, no hay que ser científico. Hay que tener pensamiento científico y hay que hacer las cosas bien. Y Y hay que darles algo también, porque no podés no darles nada. Eso es una realidad.
+
+
+674
+01:22:31.192 --> 01:22:31.792
+Matias Z: Exactamente.
+
+
+675
+01:22:31.792 --> 01:22:32.132
+Sebastian Langer: Interesante.
+
+
+676
+01:22:32.132 --> 01:22:51.512
+Alejandro Declerk: Ayer leí un artículo de Att y ellos tienen una proach como mixto. Todos los agentes que que hablan con personas para hacerlo de una manera Pasa por un comité, una cosa centralizada. Tienen un harness con la con Business Rull. Todo y después, como que a la gente la gente le jodió tanto que le dijeron, bueno, loco. Si eso un agente interno es lo que quieras. No sé si tanto sé lo que quieras, pero
+
+
+677
+01:22:51.532 --> 01:22:54.472
+Alejandro Declerk: acotado, no porque tienen como 2 niveles distintos y.
+
+
+678
+01:22:54.472 --> 01:22:54.922
+Sebastian Langer: A eso.
+
+
+679
+01:22:54.922 --> 01:22:59.002
+Alejandro Declerk: También que quiere. Todo el mundo quiere viste hacer algo.
+
+
+680
+01:23:00.082 --> 01:23:04.022
+Sebastian Langer: Sí, es cierto. Eso vale para mí. Cuando algo tiene
+
+
+681
+01:23:04.122 --> 01:23:20.781
+Sebastian Langer: tiene salida al público o al exterior, tiene que tener el doble o el triple de no sé si un comité aparte, pero pero sí un proceso mucho más largo que si sencillamente una persona dentro de la organización quiere hacer unos agentes para resolver un problemita. Bueno.
+
+
+682
+01:23:20.782 --> 01:23:21.152
+Matias Z: Eso.
+
+
+683
+01:23:21.152 --> 01:23:23.172
+Sebastian Langer: Podría llegar a ser un poco más benévolo.
+
+
+684
+01:23:23.892 --> 01:23:30.482
+Matias Z: Hay que ver si ese agente hacia el interior de la compañía no tiene
+
+
+685
+01:23:30.672 --> 01:23:44.201
+Matias Z: posibilidades de hacer algún tipo de filtración, pero en general, lo ideal sería, sí habilitar un poco la experimentación por un lado, porque si no de verdad, si si si vas a una compañía y te dicen, no puedes usar
+
+
+686
+01:23:45.222 --> 01:23:51.131
+Matias Z: ningún tipo de asistencia. Ya. Bueno, el mejor talento probablemente no esté interesado.
+
+
+687
+01:23:51.652 --> 01:24:00.092
+Matias Z: pero justamente este. Los expertos, por otro lado, sienten que van a ser reemplazados muchas veces, no quieren utilizarlo. Por eso
+
+
+688
+01:24:01.922 --> 01:24:09.452
+Matias Z: esto lo vi bueno, lo de la vida de todos en carne propia es es muy difícil, ¿no? Justamente esos
+
+
+689
+01:24:10.082 --> 01:24:15.292
+Matias Z: colaboradores deberían ser los pioneros, no Ahora.
+
+
+690
+01:24:15.912 --> 01:24:23.581
+Matias Z: cualquier organización que no haga bien o que simplemente viene ajetreos que están mencionando ustedes.
+
+
+691
+01:24:26.152 --> 01:24:38.951
+Matias Z: va a a primero a ver, va a perder talento, va a ver como sus pilotos. Sus conciertos de jazz se estancan y, fundamentalmente, cómo pierden ser de mercado, No, los competidores
+
+
+692
+01:24:39.552 --> 01:24:44.831
+Matias Z: de terminan ganando. La competencia es inevitable.
+
+
+693
+01:24:47.512 --> 01:24:51.391
+Matias Z: Por eso es que creo que no es este opcional el hecho de
+
+
+694
+01:24:52.082 --> 01:24:59.121
+Matias Z: bueno, vos. Mensaste miles de dólares en inversión. Y yo creo que sería la mejor inversión que pueden hacer en este momento
+
+
+695
+01:24:59.582 --> 01:25:00.372
+Matias Z: en.
+
+
+696
+01:25:01.082 --> 01:25:05.672
+Sebastian Langer: Sí, pero con una me con una, con una metodología de medición de con.
+
+
+697
+01:25:05.672 --> 01:25:08.662
+Matias Z: Es lo que proponemos claro. Eso es lo que proponemos nosotros.
+
+
+698
+01:25:08.662 --> 01:25:09.022
+Sebastian Langer: Claro.
+
+
+699
+01:25:09.582 --> 01:25:11.841
+Matias Z: Sí, sí, sí,
+
+
+700
+01:25:12.952 --> 01:25:23.131
+Matias Z: Entonces nosotros por ahí no vamos a poder resolver la política organizacional, pero sí, tal vez es una forma de de razonar no. ¿y por qué no, Tal vez
+
+
+701
+01:25:23.512 --> 01:25:29.121
+Matias Z: demostrar con evidencia que algunos cambios serían importantes de implementar.
+
+
+702
+01:25:29.732 --> 01:25:34.811
+Sebastian Langer: Igual. No lo dijimos, pero para mí, los técnicos, dentro de la organización, sobre todo las áreas de datos
+
+
+703
+01:25:35.062 --> 01:25:49.911
+Sebastian Langer: y las áreas de desarrollo sí deberían tener acceso temprano a los agentes y a resolver algunos problemas. O sea, creo que que si la tenés que pensar, bueno, hacer para negocio. Algunos.
+
+
+704
+01:25:49.912 --> 01:26:00.391
+Sebastian Langer: digo algunas de dales democratizar la I a de manera que es que no sea dañino.
+
+
+705
+01:26:00.392 --> 01:26:16.481
+Sebastian Langer: pero a los técnicos está bien. Vos Hablas de preservar el talento. Digo, está bueno que haya la posibilidad de cerrar la la posibilidad de hacer agentes la posibilidad de trabajar con con inteligencia artificial dentro de la organización. Más allá de lo que es la generación de código.
+
+
+706
+01:26:16.482 --> 01:26:23.892
+Sebastian Langer: Hay 2 herramientas que a mí me gustan mucho, que el que una de ellas es a Taiqu y la otra es Watson X
+
+
+707
+01:26:24.012 --> 01:26:42.772
+Sebastian Langer: que que tienen la posibilidad, Sobre todo dataicú. Por ejemplo, te permite que puedas trabajar con un mes y generar ciudadanos. Esos ciudadanos van a poder transformar datos. Van a poder hacer Racks van a poder hacer work flows agentes que estén gobernados. Y para mí, no son personas
+
+
+708
+01:26:42.772 --> 01:26:46.462
+Sebastian Langer: del negocio. Son técnicos, Son técnicos avanzados.
+
+
+709
+01:26:46.462 --> 01:27:09.221
+Sebastian Langer: pero que van a hacer todo eso a partir de Gabriels y de cosas que le vas a dar. Pero eso lo puedes hacer con una herramienta que te guíe. Entonces a mí me parece que es si si si tenés más que un par de miles de dólares. Si tenés una organización grande y querés preservar el talento tenés que tener una herramienta como esta, que permita que la I A se democratice por niveles donde tenés súper usuarios
+
+
+710
+01:27:09.272 --> 01:27:18.702
+Sebastian Langer: que van a poder usarla y y y usuarios que van a poder por ahí, hacer alguna consulta en un rag o o un pequeño workflow, por decir así, no.
+
+
+711
+01:27:19.122 --> 01:27:28.672
+Matias Z: Totalmente de acuerdo. Sí, Sí, sí existe en el Facebook existe ese usuario champions en y
+
+
+712
+01:27:29.262 --> 01:27:33.762
+Matias Z: bueno, y el resto de de de los colaboradores.
+
+
+713
+01:27:34.122 --> 01:27:37.622
+Matias Z: la democracia. Soy re pro democratizar todo.
+
+
+714
+01:27:37.872 --> 01:27:46.932
+Matias Z: En general, la evidencia muestra que algunas bajadas, como, por ejemplo, a a
+
+
+715
+01:27:47.042 --> 01:27:51.632
+Matias Z: tratar de estandarizar qué tecnología utilizamos
+
+
+716
+01:27:51.992 --> 01:27:58.031
+Matias Z: Usar Reposgith House para las Skills para que haya una fuente de Skills curada
+
+
+717
+01:27:58.482 --> 01:28:01.061
+Matias Z: las Skills son 1 de los vectores
+
+
+718
+01:28:01.922 --> 01:28:06.832
+Matias Z: ma últimamente de los más importantes directores de vulnerabilidades no
+
+
+719
+01:28:06.942 --> 01:28:15.441
+Matias Z: tipo Supply, Change Supply Change. De hecho, Wass sacó un Top, Ten de Skills. No sé si lo llevaron a ver, No sé si se lo mostré
+
+
+720
+01:28:15.622 --> 01:28:16.562
+Matias Z: el
+
+
+721
+01:28:17.802 --> 01:28:25.901
+Matias Z: entonces sí sí a democratizar un poco y, por otro lado, también a crear un un programa. El programa incluye justamente
+
+
+722
+01:28:26.272 --> 01:28:29.952
+Matias Z: la decisión de la suerte de estar tecnológico.
+
+
+723
+01:28:30.052 --> 01:28:38.962
+Matias Z: Mhm, porque es una de las formas de de gobernar también si si no hubiéramos este
+
+
+724
+01:28:39.382 --> 01:28:44.531
+Matias Z: entrase en ese problema de estado ella. Y ahí es súper súper complejo.
+
+
+725
+01:28:44.782 --> 01:28:49.851
+Matias Z: Todo lo que no está registrado una vez más no debería tener acceso a nada.
+
+
+726
+01:28:50.202 --> 01:28:53.611
+Matias Z: Es un poco la la la idea, digo ahora.
+
+
+727
+01:28:54.072 --> 01:28:59.192
+Matias Z: pero bueno, la solución es efectivamente organización, no A:
+
+
+728
+01:29:01.882 --> 01:29:05.351
+Matias Z: es un poco. La nueva normalidad es.
+
+
+729
+01:29:06.322 --> 01:29:09.651
+Matias Z: insisto, no, no, no son propuestas mías. Simplemente son
+
+
+730
+01:29:10.742 --> 01:29:21.242
+Matias Z: las ideas que vi en reportes en algunos libros que ya están mencionando estas transformaciones con robots específicos en
+
+
+731
+01:29:24.302 --> 01:29:28.122
+Matias Z: ese. Ese. Esa tensión existe y va a existir.
+
+
+732
+01:29:28.352 --> 01:29:32.521
+Matias Z: y tenemos que saber gestionarnos ahí. Hay una gestión del cambio. También
+
+
+733
+01:29:33.732 --> 01:29:38.042
+Matias Z: es importante porque, efectivamente va a ser este
+
+
+734
+01:29:39.132 --> 01:29:42.921
+Matias Z: una disrupción enorme en la compañía pero necesaria, no opcional.
+
+
+735
+01:29:45.192 --> 01:29:52.711
+Matias Z: mira otro ejemplo. Hoy es una clase donde Me parece que los ejemplos concretos vale la pena.
+
+
+736
+01:29:52.962 --> 01:29:59.001
+Matias Z: En estuve ayudando a a una be to be
+
+
+737
+01:29:59.162 --> 01:30:08.342
+Matias Z: de en el espacio de travel que, por ejemplo, era suministraba servicios a despegar. No
+
+
+738
+01:30:10.192 --> 01:30:13.712
+Matias Z: imagínate una una bisubi de ese estilo
+
+
+739
+01:30:14.122 --> 01:30:18.671
+Matias Z: que se había negado rotundamente al uso de de I A B tenían Básicamente.
+
+
+740
+01:30:19.052 --> 01:30:29.101
+Matias Z: ni siquiera ni siquiera habían automatizado lo más fácil este Cuando les hablé de las oportunidades y los riesgos
+
+
+741
+01:30:29.682 --> 01:30:33.922
+Matias Z: de los agentes de Ia para eso vertical en Bitu. Be. Es como
+
+
+742
+01:30:34.762 --> 01:30:37.611
+Matias Z: es el lugar donde empiezas a a a usar gente.
+
+
+743
+01:30:38.952 --> 01:30:43.172
+Matias Z: me hablaron de ciencia ficción. Eso fue en el 20. 24
+
+
+744
+01:30:45.962 --> 01:30:50.772
+Matias Z: hoy. Es una compañía que está en riesgo absoluto.
+
+
+745
+01:30:51.092 --> 01:30:58.712
+Matias Z: Aparecieron 1 000 competidores casi las cosas mucho mejor que tienen 3 empleados
+
+
+746
+01:30:58.972 --> 01:31:02.531
+Matias Z: con un costo que es un 10 por 100, Lo que
+
+
+747
+01:31:03.862 --> 01:31:13.232
+Matias Z: nada del costo que tenía la compañía no es opcional la idea de de tener que explorar este como incluir agentes en tu compañía.
+
+
+748
+01:31:13.642 --> 01:31:21.202
+Matias Z: El lamentablemente duele, pero hay que pasar por esa etapa A,
+
+
+749
+01:31:22.192 --> 01:31:30.692
+Matias Z: Y sí, es una nueva forma de trabajar. Sí, hay nuevos roles en nuevas formas de liderazgo. Hay nuevos modelos de negocio.
+
+
+750
+01:31:31.612 --> 01:31:33.751
+Matias Z: Esas discusiones son las más difíciles. A veces.
+
+
+751
+01:31:34.562 --> 01:31:40.161
+Matias Z: por lo menos este, según lo que yo pude ver, son las discusiones más complejas.
+
+
+752
+01:31:45.252 --> 01:31:49.631
+Matias Z: Bien, vamos a adelantarnos un poquito.
+
+
+753
+01:31:53.902 --> 01:31:55.992
+Matias Z: Bueno, acá. Hay.
+
+
+754
+01:31:58.162 --> 01:31:59.972
+Matias Z: Es bastante intuitivo.
+
+
+755
+01:32:00.722 --> 01:32:08.972
+Matias Z: pero es una forma sencilla de explicar por ahí justamente a un líder Cuáles son los checklists que deberíamos tener
+
+
+756
+01:32:09.132 --> 01:32:17.051
+Matias Z: a la hora de, por ejemplo, empezar por decir si tenemos un candidato para ser resuelto por agentes o no.
+
+
+757
+01:32:18.172 --> 01:32:22.982
+Matias Z: no. Primero, verificar eso, nivel de madurez.
+
+
+758
+01:32:23.472 --> 01:32:25.972
+Matias Z: Efectivamente, políticas.
+
+
+759
+01:32:26.162 --> 01:32:35.782
+Matias Z: Definitivamente, un programa organizacional sponsors necesariamente.
+
+
+760
+01:32:37.372 --> 01:32:44.561
+Matias Z: Si tú tienes sponsors de de alto nivel? S: Si el sitio no la entendió, este estás en un problemón.
+
+
+761
+01:32:44.922 --> 01:32:45.682
+Matias Z: en
+
+
+762
+01:32:48.852 --> 01:32:55.852
+Matias Z: es, es un montón de tiempo y y dinero vale invertido, digamos. La idea es no saltarse justamente como estos niveles no
+
+
+763
+01:32:57.892 --> 01:33:03.172
+Matias Z: que son básicos. Este la parte de Discovery, sencilla.
+
+
+764
+01:33:03.332 --> 01:33:10.302
+Matias Z: pero fundamental o sea, fundamentalmente es este: Empecemos por
+
+
+765
+01:33:10.882 --> 01:33:13.702
+Matias Z: distinguir cuáles son los casos donde realmente
+
+
+766
+01:33:20.792 --> 01:33:28.581
+Matias Z: un Rall, pero no necesariamente de algunos de los arquetipos que estuvimos viendo, que implican un montón de complejidad
+
+
+767
+01:33:30.342 --> 01:33:37.151
+Matias Z: y también riesgo, como dijimos entonces, primero, esto que mencionabas, no
+
+
+768
+01:33:39.112 --> 01:33:45.601
+Matias Z: este es joven y para mí, de nuevo, se hace con gente de producto, con gente de técnica y con gente de negocio.
+
+
+769
+01:33:48.242 --> 01:34:04.331
+Matias Z: La idea es ir avanzando de a poco, pero no saltarse ninguna etapa, ir juntando evidencias para eso están los M. V. Ps. Los Mpis se instrumenta de manera total que podamos medir beneficios reales del producto, no no métricas, técnicas o de bajo nivel.
+
+
+770
+01:34:15.782 --> 01:34:20.832
+Matias Z: Tengo unos ejemplos este, acá, pero creo que se los voy a compartir después el texto.
+
+
+771
+01:34:21.042 --> 01:34:22.002
+Matias Z: El
+
+
+772
+01:34:24.542 --> 01:34:35.061
+Matias Z: voy a llegar directamente a que sería justamente la última etapa, que es la etapa en la cual finalmente tenemos un impacto del negocio concreto.
+
+
+773
+01:34:37.322 --> 01:34:39.372
+Matias Z: La organización entiende.
+
+
+774
+01:34:39.562 --> 01:34:49.301
+Matias Z: entiende que se pueden destrabar nuevos flujos de de ingresos que los humanos no podrían haber resuelto. El rubo Ya no es un cuello de botella.
+
+
+775
+01:34:51.402 --> 01:34:55.141
+Matias Z: Los procesos que vamos a definir como agentes autónomos
+
+
+776
+01:34:55.452 --> 01:34:58.881
+Matias Z: van a conseguir objetivos, van a igualar tus de nuevo
+
+
+777
+01:35:00.632 --> 01:35:05.532
+Matias Z: y van a estar todo esto sin ningún tipo de supervisión, en principio no
+
+
+778
+01:35:06.622 --> 01:35:13.771
+Matias Z: ya la otra noción para mí, a poner sobre la agenda es los agentes.
+
+
+779
+01:35:13.882 --> 01:35:19.972
+Matias Z: Son una suerte de colaboradores, ya no pensarlos como herramientas.
+
+
+780
+01:35:20.322 --> 01:35:23.972
+Matias Z: Los agentes son colaboradores no humanos.
+
+
+781
+01:35:24.892 --> 01:35:27.131
+Matias Z: y eso cambia muchísimo. En países.
+
+
+782
+01:35:27.462 --> 01:35:34.212
+Matias Z: los colaboradores no humanos tienen que tener identidad, tiene que tener un rol definido.
+
+
+783
+01:35:35.872 --> 01:35:37.341
+Matias Z: Llega el nombre
+
+
+784
+01:35:41.922 --> 01:35:50.952
+Matias Z: acá un poco. La idea es, no hay una mejora porcentual sobre un trabajo que ya existía, sino un cambio más estructural.
+
+
+785
+01:35:51.322 --> 01:35:53.482
+Matias Z: Sí cambia el negocio.
+
+
+786
+01:35:53.632 --> 01:36:02.512
+Matias Z: Definitivamente cambia tanto el modelo de negocio como la experiencia de del usuario. No.
+
+
+787
+01:36:08.122 --> 01:36:14.302
+Matias Z: Ahora, ¿cómo llegamos de la primera etapa? La tecnología está la tenemos.
+
+
+788
+01:36:14.642 --> 01:36:16.382
+Matias Z: Tenemos modelos increíbles.
+
+
+789
+01:36:17.842 --> 01:36:19.722
+Matias Z: Tenemos Frameworks, buenísimo.
+
+
+790
+01:36:20.242 --> 01:36:20.932
+Matias Z: ¿sí?
+
+
+791
+01:36:21.552 --> 01:36:24.942
+Matias Z: ¿qué bloquear normalmente el avance en esta secuencia.
+
+
+792
+01:36:25.442 --> 01:36:31.452
+Matias Z: Como dijimos, normalmente, la cultura operativa en
+
+
+793
+01:36:40.232 --> 01:36:41.881
+Matias Z: y a ver cómo lo resolvemos.
+
+
+794
+01:36:49.822 --> 01:36:58.771
+Matias Z: ¿Cómo lo resolverías. Yo en realidad no sé si es la forma de resolverlo, pero un poco, ese reporte que te compartió que al final lo publiqué
+
+
+795
+01:36:58.922 --> 01:37:05.322
+Matias Z: que es mostrar evidencia, no Primero, mostrar evidencia en
+
+
+796
+01:37:05.542 --> 01:37:09.881
+Matias Z: de cómo se administraban estos nuevos flujos de ingresos.
+
+
+797
+01:37:11.382 --> 01:37:23.072
+Matias Z: Después. Mostrar evidencias con nuestros vips ser gradual a la hora del diploy, Sí, en
+
+
+798
+01:37:23.662 --> 01:37:31.532
+Matias Z: necesariamente tener un programa de Skilling. Necesariamente esto va de la mano con un programa de screen para que sea transversal y continuo.
+
+
+799
+01:37:31.692 --> 01:37:37.241
+Matias Z: Toda la compañía tiene que entender la dimensión de este cambio.
+
+
+800
+01:37:38.122 --> 01:37:42.271
+Matias Z: cosa que no ha sucedido, que todavía no sé si todos
+
+
+801
+01:37:42.422 --> 01:37:46.781
+Matias Z: están de acuerdo, pero yo comparto la visión de que es
+
+
+802
+01:37:46.982 --> 01:37:52.262
+Matias Z: la mayor revolución tecnológica de la historia.
+
+
+803
+01:37:52.612 --> 01:37:56.472
+Matias Z: El cambio creo que va a ser muy profundo
+
+
+804
+01:37:57.182 --> 01:38:03.032
+Matias Z: en la sociedad, como en los negocios, y no tengo claro que
+
+
+805
+01:38:03.192 --> 01:38:06.691
+Matias Z: directivos o algunos líderes lo hayan entendido del todo.
+
+
+806
+01:38:08.152 --> 01:38:10.762
+Matias Z: No sé si tienen alguna opinión al respecto.
+
+
+807
+01:38:16.502 --> 01:38:20.802
+Matias Z: Básicamente, esta revolución, implicar que la compañía decida
+
+
+808
+01:38:21.662 --> 01:38:27.042
+Matias Z: hacer la transformación o estar dispuesta a correr el riesgo a desaparecer.
+
+
+809
+01:38:27.712 --> 01:38:32.432
+Matias Z: Mi tesis es un poco, eso sí el
+
+
+810
+01:38:34.902 --> 01:38:38.012
+Matias Z: les parece exagerada. ¿les parece que tiene sentido.
+
+
+811
+01:38:42.052 --> 01:38:46.902
+Sebastian Langer: No. Yo creo que que estás que que está bien en
+
+
+812
+01:38:47.112 --> 01:38:54.232
+Sebastian Langer: Por lo menos, mi opinión es que sí, también estaría? Bueno, porque siempre hablamos de las que fallan.
+
+
+813
+01:38:54.332 --> 01:38:56.952
+Sebastian Langer: Pero cuáles son las que nos fallan y cómo lo hicieron?
+
+
+814
+01:38:57.462 --> 01:39:01.692
+Sebastian Langer: Dios, Me parece que estaría también un poco bueno hablar de eso. Pues
+
+
+815
+01:39:01.942 --> 01:39:07.831
+Sebastian Langer: est porque yo siento que los que nos juntamos acá en esta en en este
+
+
+816
+01:39:08.072 --> 01:39:21.682
+Sebastian Langer: en este curso que todos tenemos el mismo interés. Y descubrimos todo esto. Nos damos cuenta que hay un 1 000 000 de cosas que hacer y y y claramente, hay muy pocas
+
+
+817
+01:39:21.802 --> 01:39:29.882
+Sebastian Langer: empresas que pueden lograrlo. Y Y y creo que muchísimos menos directivos que pueden entender
+
+
+818
+01:39:30.022 --> 01:39:42.601
+Sebastian Langer: por lo menos de manera ejecutiva lo que soy, lo que eso implica, entonces digo, esta estaría bueno también ahí Matis te lo te lo dejo. No sé si
+
+
+819
+01:39:42.652 --> 01:40:00.032
+Sebastian Langer: si si es que hay entender. Bueno, Che, casos que sí son de éxito actualmente. Para mí, la P la tecnología está reverde las pote. El potencial es bárbaro. La tecnología está reverde y todavía no hay casos claros de
+
+
+820
+01:40:00.152 --> 01:40:08.131
+Sebastian Langer: de de cómo gestionar todo con éxito. Creo que que estamos te transitando algo que está,
+
+
+821
+01:40:08.302 --> 01:40:14.692
+Sebastian Langer: que es, que es muy nuevo y y e todo eso vuelvo a repetir. Me parece que está exacerbado
+
+
+822
+01:40:14.692 --> 01:40:27.091
+Sebastian Langer: por por una cuestión: si se quiere, que es hasta política que tiene que ver con dejar todo en manos de la inteligencia artificial es realmente es político. No es un un invento mío
+
+
+823
+01:40:27.092 --> 01:40:39.401
+Sebastian Langer: que que hay intereses para que eso suceda, intereses de varios. Te diría que que muchos visionarios que si los juntas creo que ganan más que
+
+
+824
+01:40:39.462 --> 01:40:55.802
+Sebastian Langer: el P. B I, de muchísimos países. Entonces digo ahí me parece que el Re, el el chequeo de la realidad no es solamente el cifras, es de este tipo de números, sino también de donde estamos parados
+
+
+825
+01:40:55.952 --> 01:40:59.002
+Sebastian Langer: y cuáles son las empresas que lo están haciendo bien. No.
+
+
+826
+01:41:00.732 --> 01:41:03.371
+Matias Z: Sí, totalmente de acuerdo.
+
+
+827
+01:41:04.062 --> 01:41:10.902
+Matias Z: No, no tengo ejemplos de empresas que lo estén haciendo bien en perdón.
+
+
+828
+01:41:11.652 --> 01:41:30.542
+Sebastian Langer: Que generan la tecnología, porque también eso me causa mucha gracia, o sea, vos los escuchás. Yo cuando estuve en I, B, M Hace un par de semanas atrás, la verdad que los escuchabas a ellos y y nada era todo maravilloso, pero ellos están hablando de es el panadero. Hablando del pan que fabrica entendés, claro.
+
+
+829
+01:41:30.542 --> 01:41:34.482
+Matias Z: Si no olvídate de del de la marca, si quieres y
+
+
+830
+01:41:34.862 --> 01:41:39.752
+Matias Z: digamos. Pensemos en casos prácticos que que s pueden haber demostrado éxito
+
+
+831
+01:41:40.282 --> 01:41:46.402
+Matias Z: yo por ahí. Hago mucho hincapié en los riesgos, pero básicamente, por estos números que se mencionan, no
+
+
+832
+01:41:46.772 --> 01:41:52.842
+Matias Z: Si si 1 de cada 10 casos va a fallar. Bueno, en esa distribución
+
+
+833
+01:41:53.892 --> 01:42:00.221
+Matias Z: es importante identificar porque falla, Van a fallar tantos como
+
+
+834
+01:42:00.382 --> 01:42:07.952
+Matias Z: un solo caso que vi hace un año y medio para una prepaga, tenía un agente
+
+
+835
+01:42:08.212 --> 01:42:20.981
+Matias Z: por un agente abierto al público, quiere una solución súper madura, por supuesto, tercerizada, y y y funcionaba increíble.
+
+
+836
+01:42:21.132 --> 01:42:30.422
+Matias Z: Pero la compañía tenía un nivel de madurez que era realmente como impresionante en
+
+
+837
+01:42:31.692 --> 01:42:37.682
+Matias Z: ese fue el único caso que vi donde, bueno, claramente, en realidad ellos comprendían los riesgos.
+
+
+838
+01:42:38.282 --> 01:42:46.172
+Matias Z: hablamos de salud. Justamente comprendían los riesgos y entendieron que primero no eran capaces de implementar los inhouse.
+
+
+839
+01:42:47.672 --> 01:42:48.722
+Matias Z: Sí.
+
+
+840
+01:42:48.722 --> 01:42:58.921
+Sebastian Langer: Sí, también. Vos. ¿estás hablando de una solución adentro de una empresa que no significa que toda la empresa esté cooptada por una estrategia géntica. Digamos que es un poco lo
+
+
+841
+01:43:02.102 --> 01:43:05.841
+Sebastian Langer: desde el desde las áreas, desde los altos niveles.
+
+
+842
+01:43:06.442 --> 01:43:17.852
+Matias Z: En este caso, si la estrategia de Ia, como lo llamamos al principio, sí venía impulsada por los directivos la verdad que pioneros en la región.
+
+
+843
+01:43:18.052 --> 01:43:27.402
+Matias Z: Y las métricas que demostraban eran eran impactantes, digamos, después de yo, hice una sezment y encontrabas varias cosas.
+
+
+844
+01:43:27.582 --> 01:43:36.111
+Matias Z: pero ese caso sí después. No encontré ningún ejemplo donde te pueda decir que estaba bien.
+
+
+845
+01:43:37.092 --> 01:43:43.952
+Matias Z: por lo menos en función de los nuevos estándares, no en para investigar si querés.
+
+
+846
+01:43:44.232 --> 01:43:48.432
+Matias Z: Esto sí lo estuve como usando bastante.
+
+
+847
+01:43:48.812 --> 01:43:58.262
+Matias Z: viene de la mano del lanzamiento también de de Google. Pero ya existen estas soluciones en otras nubes. En todo lo que es Analytics data Science.
+
+
+848
+01:43:58.462 --> 01:44:02.102
+Matias Z: escritura de datos en sici pilla, tenés
+
+
+849
+01:44:02.262 --> 01:44:08.201
+Matias Z: agentes que resuelven directamente un montón de problemas que antes eran manuales.
+
+
+850
+01:44:08.372 --> 01:44:17.331
+Matias Z: Se llama asentic bataclan, y es es impactante el cambio de paradigma realmente impactante.
+
+
+851
+01:44:17.332 --> 01:44:20.111
+Sebastian Langer: Bueno a algo le hubiese. Tiene también un
+
+
+852
+01:44:20.562 --> 01:44:24.791
+Sebastian Langer: actualmente como que actualizó todo su
+
+
+853
+01:44:25.202 --> 01:44:41.542
+Sebastian Langer: su que no me acuerdo. Ahora, el nombre que le pusieron ellos. Pero puedes hacer un montón de actividades de procesamiento de datos, creación de bases de datos e T Ls: Incluso te diría que hasta generación de de de modelos de majine learning
+
+
+854
+01:44:41.542 --> 01:44:53.652
+Sebastian Langer: también puedes prontear y y y te permite ejecutar un montón de cosas. O sea, que gentificaron mucho algunas actividades relacionadas con la plataforma en si mismo
+
+
+855
+01:44:53.702 --> 01:45:05.152
+Sebastian Langer: y bueno nada que se yo. Eso está bueno, ¿no? Porque y que me parece que es un caso que que es bastante práctico. No sé si esto que me estás mostrando de Google. Tiene algo que ver con esto.
+
+
+856
+01:45:05.822 --> 01:45:15.282
+Matias Z: Sí, sí, definitivamente ya tenemos armados Los los agentes de Analytics de attaciers y de arquitectura, en
+
+
+857
+01:45:16.052 --> 01:45:22.342
+Matias Z: implementado directamente en la infring y después lo customizas como prefieras en.
+
+
+858
+01:45:22.592 --> 01:45:27.512
+Matias Z: Y es sorprendente. Realmente no sé si conocéis Tataflex.
+
+
+859
+01:45:29.012 --> 01:45:29.832
+Sebastian Langer: No.
+
+
+860
+01:45:29.832 --> 01:45:34.012
+Matias Z: Pero básicamente hay una gente, por ejemplo, que
+
+
+861
+01:45:34.392 --> 01:45:43.191
+Matias Z: que investiga todas tus fuentes de datos y arma toda la terminología. Este la odontología. Si quieres de negocio
+
+
+862
+01:45:43.542 --> 01:45:45.162
+Matias Z: de manera automática.
+
+
+863
+01:45:45.882 --> 01:45:50.182
+Matias Z: O sea, eso es algo increíble. Antes había que hacerlo malo.
+
+
+864
+01:45:50.432 --> 01:46:00.351
+Matias Z: Y a partir de ahí, este es que puedes armar, por ejemplo, herramientas, minimizando la alucinación, por ejemplo, a la hora de acceder a a base de datos
+
+
+865
+01:46:00.482 --> 01:46:09.762
+Matias Z: con ese contexto universal de negocio que te genera. Esta solución tiene cosas impresionantes. En
+
+
+866
+01:46:10.842 --> 01:46:15.391
+Matias Z: de nuevo, No, no, no quisiera seguir hablando de eso vivo, y siento que
+
+
+867
+01:46:18.542 --> 01:46:25.132
+Matias Z: les cuento los casos que que yo conozco por ahí en Y
+
+
+868
+01:46:25.382 --> 01:46:33.412
+Matias Z: la idea de hacer hincapié en los riesgos es por igual un poco. La idea del curso entero es
+
+
+869
+01:46:34.052 --> 01:46:39.122
+Matias Z: desmitificar esta noción de Hay un Hype, Hay una adopción vertiginosa.
+
+
+870
+01:46:40.332 --> 01:46:44.152
+Matias Z: Finalmente, los números no están dando y por qué
+
+
+871
+01:46:44.412 --> 01:46:56.822
+Matias Z: sería la como la tesis no tiene que ver con esta curva de entusiasmo que básicamente deja de lado todas las complejidades asociadas al despliegue
+
+
+872
+01:46:57.252 --> 01:46:58.472
+Matias Z: del día, 2
+
+
+873
+01:46:59.482 --> 01:47:04.762
+Matias Z: un poco. La la la nación es es eso. No No es que quisiera hacer hincapié en lo que ando mal.
+
+
+874
+01:47:05.172 --> 01:47:10.022
+Matias Z: sino simplemente que seamos conscientes de lo que implica de verdad
+
+
+875
+01:47:10.172 --> 01:47:17.752
+Matias Z: que los prototipos no terminan en ese cementerio de prototipos, que es donde normalmente terminan.
+
+
+876
+01:47:18.212 --> 01:47:32.432
+Sebastian Langer: Sí, también digo: convengamos que la misma inteligencia artificial y los modelos nuevos se están usando para hackear y reventar todos los esfuerzos por construir un ecosistema estable. Entonces
+
+
+877
+01:47:32.432 --> 01:47:51.592
+Sebastian Langer: tenés, por un lado, la recesión bruta por la que estaba empezando a atravesar el mundo en general, el deseo de disminuir los costos y la amenaza de despedir gente y todo lo demás, y, por el otro lado, tenés con la misma inteligencia artificial. Vos construís cosas para bajar esos costos, para hacer eficiencia y todo lo demás
+
+
+878
+01:47:52.052 --> 01:47:59.811
+Sebastian Langer: que es completamente frágil y hackeable, que es lo que digo. Lo que estamos viendo por todos lados. Es una situación
+
+
+879
+01:48:00.152 --> 01:48:01.762
+Sebastian Langer: muy esquizofrénica.
+
+
+880
+01:48:01.802 --> 01:48:16.421
+Sebastian Langer: Digo, ahí, me parece mejor con pie de plomo con cosas bien robustas y y y bueno, ir mostrando resultados, Por eso tan importante seleccionar los el el el caso va a haber vos hablabas recién de una empresa que tenía implementado
+
+
+881
+01:48:16.422 --> 01:48:28.672
+Sebastian Langer: un asistente que hacía una tarea que le hacía muy bien preferible y que tengas eso a que tengas 50 cosas que no te andan o que no, o que no has no, o que no le ves el retorno de inte de inversión que son espejitos de colores.
+
+
+882
+01:48:29.082 --> 01:48:30.232
+Matias Z: Totalmente de acuerdo.
+
+
+883
+01:48:30.332 --> 01:48:41.162
+Matias Z: De hecho, para esa única solución, este había un nivel de madurez y una convicción por parte de los directivos impactantes era una estrategia a largo plazo.
+
+
+884
+01:48:41.652 --> 01:48:48.311
+Matias Z: Por otro lado, seguramente no era la principal fuente de ingresos.
+
+
+885
+01:48:48.622 --> 01:48:59.971
+Matias Z: Ese servicio en particular, pero sí reconocían que era el principal riesgo operativo de la compañía ya tener esa noción para mí. Es este, guau, Lo escucho poco eso?
+
+
+886
+01:49:00.152 --> 01:49:08.392
+Matias Z: Un Bueno, nada que no hayamos visto. Simplemente estamos hablando acá. Del famoso
+
+
+887
+01:49:08.832 --> 01:49:12.852
+Matias Z: muro del día, 2, el muro de la gobernanza.
+
+
+888
+01:49:13.032 --> 01:49:17.952
+Matias Z: No, que son preguntas que en general no se hacen
+
+
+889
+01:49:18.052 --> 01:49:26.322
+Matias Z: en el momento del diseño, acá es donde deberíamos incluir justamente ese comité y empezar a responderlas mucho antes
+
+
+890
+01:49:26.772 --> 01:49:33.041
+Matias Z: de empezar a ni siquiera antes de tomar la decisión de si queremos o no queremos meternos en este en este libro.
+
+
+891
+01:49:33.522 --> 01:49:36.771
+Matias Z: En déjenme hacer un cachito.
+
+
+892
+01:49:37.382 --> 01:49:39.262
+Matias Z: Bueno, esto ya lo conocemos.
+
+
+893
+01:49:43.292 --> 01:49:47.881
+Matias Z: Simplemente recordarles que vamos a
+
+
+894
+01:49:48.372 --> 01:49:53.732
+Matias Z: tratar de una definición un poquito más específica de la gente. Este es 1 de los arquetipos que vimos.
+
+
+895
+01:49:53.892 --> 01:50:00.842
+Matias Z: tal vez el más complejo, pero estamos tratando de separar lo que es un chat bot
+
+
+896
+01:50:01.132 --> 01:50:05.842
+Matias Z: o un chat bot con raw de lo que es un agente, ¿no?
+
+
+897
+01:50:07.572 --> 01:50:12.262
+Matias Z: En los 2 primeros casos tenemos como un Worldford Lineal.
+
+
+898
+01:50:13.152 --> 01:50:14.692
+Matias Z: Si los riesgos
+
+
+899
+01:50:14.852 --> 01:50:20.951
+Matias Z: hay una lista de amigos asociados a eso en el caso de la gente, hay otra lista de riesgos
+
+
+900
+01:50:21.192 --> 01:50:33.052
+Matias Z: donde se multiplica por 1 000. Y por eso está, bueno, como diferenciar una cosa de otra, que es realmente una gente que no lo es, y muchas veces. Por ello resolvemos con este tipo de cosas. ¿no?
+
+
+901
+01:50:42.422 --> 01:50:44.522
+Matias Z: Pero ya vimos bastante de esto
+
+
+902
+01:50:46.562 --> 01:50:55.831
+Matias Z: y justamente también habías mencionado esto. Me venís adivinando toda la toda la clase.
+
+
+903
+01:50:56.402 --> 01:50:57.232
+Sebastian Langer: Perdón.
+
+
+904
+01:50:57.712 --> 01:51:01.092
+Matias Z: Un poco la diferencia entre hacer barcoding que creo que es como
+
+
+905
+01:51:01.392 --> 01:51:13.182
+Matias Z: todos veníamos haciendo nuestros primeros agentes, no versus lo que intentamos proponer como metodología en
+
+
+906
+01:51:13.962 --> 01:51:21.322
+Matias Z: cuando pensamos en entornos empresariales, y hay una diferencia enorme, gigante.
+
+
+907
+01:51:21.442 --> 01:51:27.412
+Matias Z: Fundamentalmente, recordemos 2 o 3 cosas: Primero.
+
+
+908
+01:51:27.822 --> 01:51:33.692
+Matias Z: la implementación de un work flow es el offs que, como vamos a ver corre en paralelo
+
+
+909
+01:51:33.912 --> 01:51:36.012
+Matias Z: con el work flow de desarrollo agenda.
+
+
+910
+01:51:38.342 --> 01:51:41.881
+Matias Z: Segundo, la definición super precisa
+
+
+911
+01:51:42.972 --> 01:51:52.922
+Matias Z: de quién es el dueño o los dueños acauntability, manejo de identidades, delegación tokens. El home de esos Tokens. Tercero.
+
+
+912
+01:51:54.152 --> 01:52:01.092
+Matias Z: la evidencia de que funciona la construcción de rivales de donaciones, como habíamos mencionado, sí,
+
+
+913
+01:52:05.262 --> 01:52:10.372
+Matias Z: y un poco lo más importante para este momento el foco en el modelo operativo.
+
+
+914
+01:52:10.662 --> 01:52:16.682
+Matias Z: Durante el curso, vimos mucho de cómo se implementan los agentes. Ahora estamos viendo
+
+
+915
+01:52:17.752 --> 01:52:24.602
+Matias Z: en qué escenario, deberían correr? ¿con qué componentes, con qué decisiones de negocio?
+
+
+916
+01:52:24.722 --> 01:52:31.121
+Matias Z: Entonces, la idea es abordar de nuevo este gap que hay entre la primera columna, y la segunda columna
+
+
+917
+01:52:34.362 --> 01:52:39.931
+Matias Z: se se entiende, o sea, el cambio no es menor. El cambio es es enorme. Por eso.
+
+
+918
+01:52:40.602 --> 01:52:45.492
+Matias Z: una vez más, tal vez es mejor no implementar nada hasta que no tengamos ciertas
+
+
+919
+01:52:45.622 --> 01:52:53.072
+Matias Z: nociones y no hayamos este logrado ese ese Com, esa primera fase de cambio cultural no.
+
+
+920
+01:52:55.642 --> 01:53:04.381
+Sebastian Langer: De de del curso. Aparte de la parte de ciber de ciberseguridad, la parte de los S E. O Als es la que me pareció
+
+
+921
+01:53:04.582 --> 01:53:09.702
+Sebastian Langer: también que requiere mucho trabajo.
+
+
+922
+01:53:10.062 --> 01:53:13.842
+Sebastian Langer: Me digo de si yo tengo que decir 2 cosas que
+
+
+923
+01:53:14.402 --> 01:53:16.722
+Sebastian Langer: que siento, que nos van a
+
+
+924
+01:53:17.272 --> 01:53:23.252
+Sebastian Langer: que que dan para muchísimo laburo y que no son tan intuitivas. Son esas 2,
+
+
+925
+01:53:23.562 --> 01:53:26.541
+Sebastian Langer: porque la parte de los E vals.
+
+
+926
+01:53:26.922 --> 01:53:34.902
+Sebastian Langer: digo, conceptualmente, 1 lo tiene. Pero cuando hiciste un doble clic y nos mostraste todo lo que había dentro. Dije, No sabía nada de esto
+
+
+927
+01:53:36.702 --> 01:53:45.852
+Sebastian Langer: y creo que incluso transmitirlo también es es un es un desafío, no.
+
+
+928
+01:53:47.152 --> 01:53:50.941
+Matias Z: Sí, sí, totalmente. De hecho, está cambiando mucho el mundo de hoy.
+
+
+929
+01:53:50.942 --> 01:53:54.872
+Sebastian Langer: Va a llevar un montón de tiempo implementar y que va a haber que explicar por qué
+
+
+930
+01:53:55.212 --> 01:54:08.922
+Sebastian Langer: y y a ver de la ciberseguridad se presenta sola. Creo que tiene su tarjeta de presentación, pero toda la parte de vals Voy a tener que generar conciencia en un montón de gente para para que entiendan por qué tenemos que laburar en eso.
+
+
+931
+01:54:09.202 --> 01:54:10.882
+Sebastian Langer: Y qué es lo que tienen que mirar.
+
+
+932
+01:54:11.622 --> 01:54:16.262
+Sebastian Langer: No sé, me pareció como grande, no el tema.
+
+
+933
+01:54:16.642 --> 01:54:21.672
+Matias Z: Sí y y, de hecho, no le dedicamos todo el tiempo que deberíamos haber dedicado.
+
+
+934
+01:54:22.362 --> 01:54:29.712
+Matias Z: Te diría que es un curso, aparte. De hecho, si si jugás este hay hay algunos cursos de de Stanford.
+
+
+935
+01:54:29.862 --> 01:54:33.461
+Matias Z: Están buenísimos. Hay 1 específico de evaluaciones.
+
+
+936
+01:54:33.462 --> 01:54:33.882
+Sebastian Langer: Buenísimo.
+
+
+937
+01:54:33.882 --> 01:54:34.692
+Matias Z: Está cambiando.
+
+
+938
+01:54:34.692 --> 01:54:37.492
+Sebastian Langer: Que en cursera decís que están.
+
+
+939
+01:54:38.152 --> 01:54:44.312
+Matias Z: No. Los que yo vi están directamente en la plataforma de Stanford son buenas.
+
+
+940
+01:54:44.312 --> 01:54:44.982
+Sebastian Langer: Porrazo.
+
+
+941
+01:54:45.962 --> 01:54:46.812
+Matias Z: Bueno.
+
+
+942
+01:54:48.452 --> 01:54:58.402
+Matias Z: el mundo evaluación está cambiando mucho. Se encontraron muchos errores metodológicos. Es también está muy verde. Todo y bueno. Una de las propuestas es justamente
+
+
+943
+01:55:00.042 --> 01:55:05.732
+Matias Z: con construir a partir de esas evaluaciones, no en.
+
+
+944
+01:55:09.072 --> 01:55:14.142
+Sebastian Langer: Bueno, hay una de las plataformas que mencioné, que es Whatsapp X governance.
+
+
+945
+01:55:14.442 --> 01:55:23.922
+Sebastian Langer: Tiene un tablero super piola para todo lo que tiene que ver con indicadores y evaluación de de agentes
+
+
+946
+01:55:24.222 --> 01:55:29.522
+Sebastian Langer: que me pareció súper maduro. Yo estamos haciendo unas pruebas de concepto.
+
+
+947
+01:55:29.702 --> 01:55:41.812
+Sebastian Langer: Digo Po como Dato Whatson X governance. Me parece que está bueno y no sé si hay algún otro producto que haya visto que me que me parezca que hace que que que me parezca que
+
+
+948
+01:55:42.152 --> 01:55:48.271
+Sebastian Langer: que simplifica de alguna manera o ayuda a produ a a
+
+
+949
+01:55:48.682 --> 01:55:52.101
+Sebastian Langer: a que 1 pueda ser un poco más productiva. Esa parte ¿no?
+
+
+950
+01:55:52.342 --> 01:55:54.932
+Sebastian Langer: Pero nada espiola.
+
+
+951
+01:55:56.262 --> 01:55:57.712
+Matias Z: Bueno, sí.
+
+
+952
+01:55:58.122 --> 01:55:59.792
+Matias Z: Pues.
+
+
+953
+01:55:59.792 --> 01:56:03.841
+Sebastian Langer: No sé si vos tenés algún otro producto para recomendar a lo mejor vos me decís. Si si vi.
+
+
+954
+01:56:05.382 --> 01:56:06.422
+Matias Z: Y
+
+
+955
+01:56:06.972 --> 01:56:23.541
+Matias Z: sí, no te lo quería decir. Pero bueno, primero les dejo esto para que miren algunos números sobre, básicamente el tema de la confianza en para gente de producción también es un reporte súper nuevo. También puede ser una motivación.
+
+
+956
+01:56:24.052 --> 01:56:30.782
+Matias Z: Y hay una suerte de Doma para operacionalizar agentes está bueno, es peor.
+
+
+957
+01:56:30.782 --> 01:56:36.092
+Sebastian Langer: Reportes de Dinatrace. Ellos tienen algún producto específico, porque
+
+
+958
+01:56:36.882 --> 01:56:44.552
+Sebastian Langer: digo, plana trace, por ejemplo, nosotros también tenemos en el banco, pero pero nos de por ahí sacaron algo nuevo. No sé.
+
+
+959
+01:56:46.332 --> 01:56:53.051
+Matias Z: Están bien armados en tu en tu trabajo, veo que tienes un montón de herramientas. No sé si sacaron algo nuevo.
+
+
+960
+01:56:53.052 --> 01:57:09.911
+Sebastian Langer: No te creas. ¿ Te tengo tengo que pedir licencia para todo. Lo usamos para otras cosas, pero pero digo, por ahí es útil y no lo sabíamos para ciertas cuestiones. A lo mejor yo estoy hablando de Watson y Ki Gognan. Si Dyna Trail tiene algo piola.
+
+
+961
+01:57:13.502 --> 01:57:23.081
+Matias Z: No mire sus productos solo del deporte y no habla de productos. Si te puedo contar rápido.
+
+
+962
+01:57:23.082 --> 01:57:25.472
+Agustin Aimale: Es que por el.
+
+
+963
+01:57:25.472 --> 01:57:31.111
+Matias Z: Es una charla que que di pero bueno, disculpen que que use otro material, pero es material mío.
+
+
+964
+01:57:31.142 --> 01:57:32.462
+Agustin Aimale: En la.
+
+
+965
+01:57:33.652 --> 01:57:41.151
+Matias Z: Tienes toda una estrategia de componentes implementados como infra que es E. T.
+
+
+966
+01:57:41.512 --> 01:57:48.072
+Matias Z: Google fue medio pionero, Tal vez no así en el lanzamiento de modelos inteligentes.
+
+
+967
+01:57:48.072 --> 01:57:48.682
+Agustin Aimale: Y en.
+
+
+968
+01:57:49.782 --> 01:57:59.041
+Matias Z: Siempre más precavido, pero sí se adelantaron, Pero con esta idea de las 4 capas que habíamos hablado, 4 pilares, mejor dicho.
+
+
+969
+01:57:59.242 --> 01:58:00.332
+Matias Z: se acuerdan.
+
+
+970
+01:58:00.562 --> 01:58:00.972
+Agustin Aimale: Es un.
+
+
+971
+01:58:00.972 --> 01:58:03.522
+Matias Z: Lo vimos en la consola. También.
+
+
+972
+01:58:05.212 --> 01:58:21.172
+Matias Z: Cada una de estas fases de ese worker y específicamente para la gobernanza y para evaluaciones tiene componentes bastante más maduros.
+
+
+973
+01:58:21.862 --> 01:58:31.972
+Matias Z: Pero, bueno, se integran muy fácilmente con ya que usamos a Dk. Se integran muy fácilmente con la década con todos los Hippi con el acceso a
+
+
+974
+01:58:32.402 --> 01:58:39.462
+Matias Z: heredan toda la la robustez que pueden heredar de de el.
+
+
+975
+01:58:39.842 --> 01:58:41.762
+Agustin Aimale: No, no.
+
+
+976
+01:58:42.202 --> 01:58:43.772
+Matias Z: Vimos alguna de estas cosas
+
+
+977
+01:58:44.102 --> 01:58:50.642
+Matias Z: y se las muestro ahora, porque son justamente las que vamos a utilizar para fortalecer nuestro prototipo.
+
+
+978
+01:58:51.032 --> 01:58:52.552
+Agustin Aimale: En el.
+
+
+979
+01:58:54.312 --> 01:59:00.931
+Matias Z: Vamos a ver justamente qué nos ofrece Google? Tiene un programa, de hecho de gobernanza argentino.
+
+
+980
+01:59:01.132 --> 01:59:01.992
+Agustin Aimale: A ver.
+
+
+981
+01:59:02.082 --> 01:59:09.391
+Matias Z: Lo pueden buscar. Vamos a ver justamente cómo enfrentar la parte de gobernanza, algo de evaluaciones.
+
+
+982
+01:59:09.792 --> 01:59:18.092
+Matias Z: Me habían preguntado: No sé si esta Comisión me han contados.
+
+
+983
+01:59:18.092 --> 01:59:20.572
+Agustin Aimale: No se.
+
+
+984
+01:59:22.582 --> 01:59:23.781
+Matias Z: El M. I, G, Abierto.
+
+
+985
+01:59:25.572 --> 01:59:26.142
+Agustin Aimale: De la.
+
+
+986
+01:59:27.262 --> 01:59:31.472
+Matias Z: En, básicamente para mostrar la.
+
+
+987
+01:59:31.472 --> 01:59:34.622
+Sebastian Langer: Que era lo que te habían preguntado al Mati.
+
+
+988
+01:59:35.782 --> 01:59:43.661
+Matias Z: Si existía como el escalado dinámico, no como la posibilidad de infraelástica para gentes.
+
+
+989
+01:59:45.522 --> 01:59:48.932
+Sebastian Langer: Claro, como como como ocurre con
+
+
+990
+01:59:49.272 --> 01:59:59.372
+Sebastian Langer: con The Bots, digamos con los S. R o y y el escalamiento horizontal de agentes y todo y de ver perdón de cu de de posts y sus recursos
+
+
+991
+02:00:00.572 --> 02:00:02.102
+Matias Z: Exacto, me imagino.
+
+
+992
+02:00:02.102 --> 02:00:05.602
+Sebastian Langer: Sería como y cómo escalarías una gente.
+
+
+993
+02:00:06.372 --> 02:00:10.191
+Matias Z: Buenísima la pregunta. La verdad es que.
+
+
+994
+02:00:10.192 --> 02:00:12.792
+Sebastian Langer: Más agentes para resolver más tareas.
+
+
+995
+02:00:13.682 --> 02:00:14.462
+Matias Z: Bueno.
+
+
+996
+02:00:14.832 --> 02:00:25.391
+Matias Z: fue un poco mi respuesta en la Comisión anterior, pero como no fue la respuesta completa, estudié un poco el tema este si quería traerles este justamente las
+
+
+997
+02:00:25.582 --> 02:00:31.551
+Matias Z: estrategias para tener una infra que escale dinámicamente, es 1 de los temas que vamos a ver.
+
+
+998
+02:00:32.412 --> 02:00:34.452
+Matias Z: y es 1 de los temas que también
+
+
+999
+02:00:34.832 --> 02:00:39.631
+Matias Z: puedes resolver mediante el uso de componentes adecuados de la info.
+
+
+1000
+02:00:40.262 --> 02:00:46.432
+Matias Z: Una opción, como mencionaste es lo vimos. De hecho, en un ejemplo donde
+
+
+1001
+02:00:46.762 --> 02:00:52.322
+Matias Z: el agente supervisor escalaba su pool de worker. Su función de la demanda
+
+
+1002
+02:00:52.442 --> 02:00:56.782
+Matias Z: es 1 de los motivos por los cuales podríamos querer tener multigentes
+
+
+1003
+02:00:57.322 --> 02:01:04.342
+Matias Z: al estilo Cool de workers en un sistema paralelo.
+
+
+1004
+02:01:05.092 --> 02:01:11.092
+Matias Z: Pero si a a tu pregunta de si hay otros productos de gobernanza. Si hay hay en
+
+
+1005
+02:01:12.342 --> 02:01:19.121
+Matias Z: lo que pasa, que tienes que encargarte de ganar a la isla no.
+
+
+1006
+02:01:20.302 --> 02:01:26.042
+Matias Z: En este caso, la lección explica 1 por 1 cada 1 de estos de estas funcionalidades.
+
+
+1007
+02:01:27.012 --> 02:01:33.111
+Matias Z: prefiero mostrárselas directamente sobre el ejemplo funcionando. Sí.
+
+
+1008
+02:01:33.372 --> 02:01:38.342
+Matias Z: Mhm: Una vez más. ¿por qué? Si si pin
+
+
+1009
+02:01:40.422 --> 02:01:45.522
+Matias Z: de nuevo simplemente para usarlo como una especie de Foodpring.
+
+
+1010
+02:01:45.642 --> 02:01:49.261
+Matias Z: una especie de de de ejemplo concreto de escenario.
+
+
+1011
+02:01:49.542 --> 02:01:54.372
+Matias Z: Este donde un stack en Duen
+
+
+1012
+02:01:55.562 --> 02:01:59.961
+Matias Z: resuelve gran parte de los problemas que podemos tener a la hora de hacer el Diploy
+
+
+1013
+02:02:01.392 --> 02:02:03.692
+Matias Z: Eisent Blackford, que salió este año.
+
+
+1014
+02:02:03.902 --> 02:02:09.662
+Matias Z: Es Es un ecosistema que todavía está en evolución, pero es de los más avanzados
+
+
+1015
+02:02:11.702 --> 02:02:23.051
+Matias Z: y resuelve justamente los problemas que vamos a tener ahora, que son los de gobernanza, seguridad y bueno, lo que le llaman optimase que tiene que ver con evaluaciones, observabilidad
+
+
+1016
+02:02:23.202 --> 02:02:28.202
+Matias Z: y algo que no llegamos a ver en detalle, que es la simulación a
+
+
+1017
+02:02:28.952 --> 02:02:33.062
+Matias Z: pero sí lo mencionamos te permite simular usuarios
+
+
+1018
+02:02:33.572 --> 02:02:39.591
+Matias Z: sintéticos en mundos sintéticos para hacer evaluaciones mucho más exhaustivas.
+
+
+1019
+02:02:46.882 --> 02:02:55.962
+Matias Z: además de un montón de otros temas que fuimos mencionando muy por arriba, por ejemplo, integraciones nativas con Etzuein.
+
+
+1020
+02:02:56.422 --> 02:03:00.722
+Matias Z: que básicamente era, fue fue de bulls, si no me equivoco, a a
+
+
+1021
+02:03:02.692 --> 02:03:10.001
+Matias Z: buena infraestructura nativa para correr agentes como es el Rand, que es donde estamos desplegando el ejemplo.
+
+
+1022
+02:03:11.192 --> 02:03:19.401
+Matias Z: La implementación. Ya desde la infra de una identidad. ¿se acuerdan que les hablé de espice como identidad. Handicap.
+
+
+1023
+02:03:22.132 --> 02:03:29.452
+Matias Z: No sé si recuerdan eso. Estamos migrando de identidades basadas en service acaunts a entidades granulares.
+
+
+1024
+02:03:30.132 --> 02:03:38.221
+Matias Z: con con ciertas garantías criptográficas basadas en spee, que es el de nuevo, es un estándar abierto
+
+
+1025
+02:03:38.452 --> 02:03:40.672
+Matias Z: que está siendo adoptado por toda la industria.
+
+
+1026
+02:03:40.892 --> 02:03:48.981
+Matias Z: Y básicamente la idea es recorrer este pilar. Ya vimos algo.
+
+
+1027
+02:03:49.162 --> 02:03:51.422
+Matias Z: Me gustaría ver un poquito más en detalle
+
+
+1028
+02:03:51.532 --> 02:03:55.632
+Matias Z: para para que se entienda un poco mejor qué implica la gobernanza operativa, no
+
+
+1029
+02:03:55.742 --> 02:03:58.491
+Matias Z: más allá del cambio como organizacional?
+
+
+1030
+02:04:09.932 --> 02:04:10.752
+Matias Z: Bien.
+
+
+1031
+02:04:14.092 --> 02:04:20.941
+Matias Z: sí tengo la explicación de estos de cada 1 de estos componentes, pero prefiero mostrárselos funcionando, que creo que es lo mejor
+
+
+1032
+02:04:21.292 --> 02:04:29.802
+Matias Z: un poco. La idea es en la conclusión principal, no
+
+
+1033
+02:04:30.202 --> 02:04:37.291
+Matias Z: de de esta introducción. La verdad que pensé que que iba a hacerlo en una hora. Pero bueno, la charla estuvo bien.
+
+
+1034
+02:04:37.982 --> 02:04:41.212
+Matias Z: La idea es que el modelo no va a ser
+
+
+1035
+02:04:41.332 --> 02:04:43.342
+Matias Z: un cuello de botella para nosotros.
+
+
+1036
+02:04:43.692 --> 02:04:44.632
+Matias Z: Mhm.
+
+
+1037
+02:04:45.012 --> 02:04:49.752
+Matias Z: De hecho, por ejemplo, al Sacy Peker en Modern Garden, que les per
+
+
+1038
+02:04:49.912 --> 02:04:52.861
+Matias Z: permite acceder a cualquier modelo de cualquier proveedor.
+
+
+1039
+02:04:52.992 --> 02:04:55.062
+Matias Z: No tienen por qué usar sedent
+
+
+1040
+02:04:55.872 --> 02:04:58.172
+Matias Z: Eso también me parece que es es interesante.
+
+
+1041
+02:04:59.082 --> 02:05:08.972
+Matias Z: De hecho, si quieren crear nuevos agentes, Vean una consola a los compañeros llevar a
+
+
+1042
+02:05:20.982 --> 02:05:23.202
+Matias Z: conclusión.
+
+
+1043
+02:05:29.392 --> 02:05:37.732
+Matias Z: Bien, el problema está en la organización. No está en la tecnología, es es es verdad que está como en una instancia
+
+
+1044
+02:05:38.022 --> 02:05:42.312
+Matias Z: en fundacional. Está evolucionando rápido.
+
+
+1045
+02:05:42.662 --> 02:05:49.002
+Matias Z: Pero ya hay tecnología para implementar programas de gobernanza y seguridad mucho más robustos.
+
+
+1046
+02:05:49.662 --> 02:05:58.342
+Matias Z: y es una de las decisiones que tenemos que tomar antes de empezar, de hecho, a proponer la iniciativa de una gente, porque
+
+
+1047
+02:05:58.862 --> 02:06:02.951
+Matias Z: sin estos componentes no debería haber agente no
+
+
+1048
+02:06:04.792 --> 02:06:09.652
+Matias Z: el día, 2, como le decimos es, digamos.
+
+
+1049
+02:06:09.752 --> 02:06:12.652
+Matias Z: básicamente el día en el que
+
+
+1050
+02:06:13.202 --> 02:06:19.332
+Matias Z: más de la mitad de los agentes van a caer a, no necesariamente por fallas técnicas.
+
+
+1051
+02:06:20.042 --> 02:06:26.242
+Matias Z: puede ser, por ejemplo, por la acumulación de brechas de gobernanza
+
+
+1052
+02:06:27.182 --> 02:06:30.122
+Matias Z: o la falta de claridad en la propiedad.
+
+
+1053
+02:06:30.592 --> 02:06:34.932
+Matias Z: Aún así, o si es una deuda
+
+
+1054
+02:06:35.432 --> 02:06:41.692
+Matias Z: no tanto técnica, pero de habilidades de los colaboradores, entonces
+
+
+1055
+02:06:42.522 --> 02:06:47.561
+Matias Z: la idea era un poco mover el lente de la creación de agentes a
+
+
+1056
+02:06:48.222 --> 02:06:51.312
+Matias Z: Ok, para que esos agentes que realmente se puedan desplegar.
+
+
+1057
+02:06:51.762 --> 02:06:55.702
+Matias Z: creen valor y no sean cancelados al tercer día.
+
+
+1058
+02:06:55.912 --> 02:06:57.662
+Matias Z: ¿qué tenemos que tener en cuenta?
+
+
+1059
+02:06:58.172 --> 02:07:01.612
+Matias Z: Bien, justamente lo que
+
+
+1060
+02:07:06.342 --> 02:07:07.162
+Matias Z: venga?
+
+
+1061
+02:07:10.232 --> 02:07:15.792
+Matias Z: Bueno, de los 4 pilares que les mencioné, lo van a encontrar acá en el Platon, si es que les interesa
+
+
+1062
+02:07:18.202 --> 02:07:22.612
+Matias Z: ningún problema. Space en
+
+
+1063
+02:07:26.312 --> 02:07:37.232
+Matias Z: Y la idea es justamente a tratar de no omitir las disciplinas.
+
+
+1064
+02:07:37.462 --> 02:07:43.021
+Matias Z: la el rigor que nos exige el desarrollo de mi producción.
+
+
+1065
+02:07:43.722 --> 02:07:51.561
+Matias Z: ¿Hay algo que se llama la paradoja de la transformación, no, que es
+
+
+1066
+02:07:51.882 --> 02:08:00.551
+Matias Z: justamente esta idea de cómo hacemos para impulsar la innovación permitiendo la colaboración entre los técnicos y el negocio?
+
+
+1067
+02:08:00.722 --> 02:08:02.831
+Matias Z: Bueno, hay una metodología para eso
+
+
+1068
+02:08:04.082 --> 02:08:10.331
+Matias Z: que tiene un poco que ver con lo que mencionaba. Sebastian, pero que requiere tal vez
+
+
+1069
+02:08:10.592 --> 02:08:21.851
+Matias Z: otro tipo de timing para la toma de decisiones y entregarles concretos con decisiones concretas. A eso se llama registro de decisiones y tiene que quedar como
+
+
+1070
+02:08:21.962 --> 02:08:26.471
+Matias Z: un artefacto más en la infa y tiene que quedar versionado.
+
+
+1071
+02:08:28.122 --> 02:08:30.111
+Matias Z: Es un poco la la fuente de verdad
+
+
+1072
+02:08:30.802 --> 02:08:32.891
+Matias Z: a donde tenemos que volver. Cuando hay alguna duda.
+
+
+1073
+02:08:35.562 --> 02:08:39.512
+Matias Z: La idea es: primero, tenemos que construir los cimientos arquitectónicos.
+
+
+1074
+02:08:40.562 --> 02:08:44.231
+Matias Z: y eso es un poco lo que estuvimos viendo
+
+
+1075
+02:08:44.822 --> 02:08:51.031
+Matias Z: dentro de la gente. Pero ahora vamos a ver lo que necesitamos construir alrededor de la gente.
+
+
+1076
+02:08:52.482 --> 02:08:53.472
+Matias Z: Sí,
+
+
+1077
+02:08:56.632 --> 02:09:03.401
+Matias Z: un poco. La idea era charlar sobre por qué la mayoría de los prototipos van a fallar.
+
+
+1078
+02:09:04.862 --> 02:09:10.101
+Matias Z: Según vemos nuestros informes más interesantes que que que salieron este año.
+
+
+1079
+02:09:11.262 --> 02:09:16.491
+Matias Z: ¿En qué momento deberíamos establecer patrones y diseños arquitectónicos para evitar eso.
+
+
+1080
+02:09:17.122 --> 02:09:22.402
+Matias Z: ¿qué implica la idea de orquesta dar varios agentes
+
+
+1081
+02:09:22.902 --> 02:09:25.371
+Matias Z: o utilizar M, C, P, o et u E,
+
+
+1082
+02:09:25.992 --> 02:09:28.722
+Matias Z: que también es un poco la la, digamos.
+
+
+1083
+02:09:29.862 --> 02:09:33.042
+Matias Z: el el gran desafío de la gobernanza.
+
+
+1084
+02:09:36.232 --> 02:09:40.242
+Matias Z: ¿dónde vamos a enfrentarnos a los problemas de seguridad.
+
+
+1085
+02:09:41.202 --> 02:09:43.412
+Matias Z: ¿cómo vamos a implementar el despliegue
+
+
+1086
+02:09:44.812 --> 02:09:51.051
+Matias Z: y fundamentalmente disciplinas que hoy no deberían ser negociables, como mencionaba el compañero, una es ating ops.
+
+
+1087
+02:09:51.182 --> 02:09:53.162
+Matias Z: Y la otra es Ivan Offs.
+
+
+1088
+02:09:53.582 --> 02:09:58.971
+Matias Z: una nueva disciplina que no habíamos mencionado hasta ahora, pero que de nuevo
+
+
+1089
+02:09:59.702 --> 02:10:03.651
+Matias Z: formaliza Si quieren, todo el packens de evaluaciones.
+
+
+1090
+02:10:11.252 --> 02:10:12.132
+Matias Z: Okay.
+
+
+1091
+02:10:14.192 --> 02:10:17.412
+Matias Z: Déjenme mostrarles. Entonces, antes de que se vayan
+
+
+1092
+02:10:38.032 --> 02:10:39.542
+Matias Z: un segundito.
+
+
+1093
+02:10:40.652 --> 02:10:41.892
+Matias Z: ¿
+
+
+1094
+02:10:44.272 --> 02:10:46.742
+Matias Z: Acá. Estamos bien.
+
+
+1095
+02:10:59.422 --> 02:11:02.791
+Matias Z: Esta es la lectura de referencia que vamos a implementar.
+
+
+1096
+02:11:03.732 --> 02:11:09.341
+Matias Z: Sí, la tenemos, de hecho ya parcialmente implementada en el C. P.
+
+
+1097
+02:11:10.252 --> 02:11:21.201
+Matias Z: Incluye prácticamente todos los conceptos que vimos incluye ra incluso observabilidad, Incluye seguridad, habla de gobernanza.
+
+
+1098
+02:11:31.572 --> 02:11:34.401
+Matias Z: Les quiero mostrar otra narizista.
+
+
+1099
+02:11:39.152 --> 02:11:42.731
+Matias Z: Bien, me sirve esta.
+
+
+1100
+02:11:46.392 --> 02:11:53.242
+Matias Z: ¿para qué para intentar fundamentalmente enfocarnos en esto.
+
+
+1101
+02:11:54.362 --> 02:11:59.342
+Matias Z: Algo así, en enfocarnos en esto.
+
+
+1102
+02:12:03.702 --> 02:12:13.252
+Matias Z: No vimos muchos de estos temas en profundidad, pero bueno, como también comentaba y compañero Sebastian.
+
+
+1103
+02:12:14.012 --> 02:12:16.841
+Matias Z: deberíamos tener una noción de finos
+
+
+1104
+02:12:17.842 --> 02:12:21.692
+Matias Z: y eso debería estar incluido en en
+
+
+1105
+02:12:22.042 --> 02:12:25.222
+Matias Z: en el Código o en el Jarness.
+
+
+1106
+02:12:26.032 --> 02:12:28.222
+Matias Z: Hablamos de habitabilidad.
+
+
+1107
+02:12:28.532 --> 02:12:34.992
+Matias Z: eso también lo puede resolver la infla, y es recomendable que lo resuelva la infra. Y es lo que vamos a hacer nosotros
+
+
+1108
+02:12:35.872 --> 02:12:38.532
+Matias Z: sobre seguridad. Empezamos a hablar de algunas cosas.
+
+
+1109
+02:12:39.242 --> 02:12:45.051
+Matias Z: pero vimos muy por arriba temas de identidad. No vimos nada de tokens decomisos.
+
+
+1110
+02:12:48.972 --> 02:12:54.392
+Matias Z: Vamos a ver cómo detectar loops, es decir, en el
+
+
+1111
+02:12:54.582 --> 02:13:00.902
+Matias Z: tenemos que evitar estos loops, que son básicamente errores de arrasamiento de la gente
+
+
+1112
+02:13:01.172 --> 02:13:05.962
+Matias Z: y la idea de escalar a un humano cuando sea necesario.
+
+
+1113
+02:13:07.712 --> 02:13:13.701
+Matias Z: Todo esto se implementa con cierta metodología utilizando estas 2
+
+
+1114
+02:13:13.802 --> 02:13:19.382
+Matias Z: disciplinas. La primera tiene un poco más de bibliografía. La segunda es un poco más nueva.
+
+
+1115
+02:13:19.842 --> 02:13:26.182
+Matias Z: justamente el tema de las evaluaciones Sebastian Si, efectivamente, Mhm.
+
+
+1116
+02:13:27.202 --> 02:13:36.832
+Matias Z: De hecho, hay una forma de enseñar a gente es exclusivamente basándote en las evaluaciones. No es como escribir software basado en los en los tests.
+
+
+1117
+02:13:37.272 --> 02:13:42.891
+Matias Z: En Entonces, la propuesta es.
+
+
+1118
+02:13:43.272 --> 02:13:53.142
+Matias Z: en las últimas clases, empezar a meternos en el mundo de lo que sería la el de los agentes para Enterprise.
+
+
+1119
+02:13:53.922 --> 02:14:01.932
+Matias Z: con todas las implicancias que tiene a nivel de soporte arquitectónico en las intras, ya no mirando dentro de la gente
+
+
+1120
+02:14:14.681 --> 02:14:20.421
+Matias Z: y si no nos más o menos. Se entendió eso
+
+
+1121
+02:14:28.552 --> 02:14:37.382
+Matias Z: a ver si lo habéis visto Okay, el si tienen que retirarse.
+
+
+1122
+02:14:37.562 --> 02:14:41.361
+Matias Z: Está todo bien. Solo quería mostrarles que
+
+
+1123
+02:14:42.302 --> 02:14:53.451
+Matias Z: tenemos la implementación de este ejemplo. Lo que vamos a hacer a partir de ahora es seguir estas metodologías para hacer un informe de todos estos conceptos que funcionan
+
+
+1124
+02:14:53.931 --> 02:14:56.212
+Matias Z: un poco con la idea de
+
+
+1125
+02:14:56.872 --> 02:15:00.242
+Matias Z: si quieren asentar todos los conceptos que vimos en el curso
+
+
+1126
+02:15:01.122 --> 02:15:05.451
+Matias Z: y además, mostrar que gran parte de la complejidad se encuentra en esta etapa
+
+
+1127
+02:15:07.572 --> 02:15:11.991
+Matias Z: en las etapas donde decidimos justamente dónde va Gateway?
+
+
+1128
+02:15:12.331 --> 02:15:17.311
+Matias Z: Sí, como que, bueno, ¿qué tipo de unidades existen donde
+
+
+1129
+02:15:17.692 --> 02:15:22.011
+Matias Z: corren, van a hacer los propios con y cada una.
+
+
+1130
+02:15:25.312 --> 02:15:29.231
+Sebastian Langer: Que Mati. Y esto digo, este material, lo vas a poder subir.
+
+
+1131
+02:15:31.622 --> 02:15:32.361
+Matias Z: Sí, Sí.
+
+
+1132
+02:15:32.362 --> 02:15:33.341
+Sebastian Langer: Como privado.
+
+
+1133
+02:15:33.591 --> 02:15:35.711
+Sebastian Langer: No te he preguntado, y si puedes.
+
+
+1134
+02:15:35.712 --> 02:15:36.572
+Matias Z: Ajos del libro.
+
+
+1135
+02:15:36.581 --> 02:15:37.511
+Sebastian Langer: Te jode.
+
+
+1136
+02:15:37.781 --> 02:15:43.531
+Sebastian Langer: Si no te jode subir el el el de
+
+
+1137
+02:15:43.981 --> 02:15:48.131
+Sebastian Langer: el de Dinah, también estaría. Bueno, yo no creo que.
+
+
+1138
+02:15:48.132 --> 02:15:48.792
+Matias Z: Si no.
+
+
+1139
+02:15:49.142 --> 02:15:51.562
+Sebastian Langer: Yo no creo que esos hayan hecho un informe
+
+
+1140
+02:15:51.742 --> 02:16:03.851
+Sebastian Langer: inocentemente para contarte cosas. Ellos siempre te venden algo. Me despertó la curiosidad porque es una empresa Grossa. Me nos regustan los productos de ellos.
+
+
+1141
+02:16:03.952 --> 02:16:06.622
+Sebastian Langer: pero, bueno, las licencias no son baratas
+
+
+1142
+02:16:06.802 --> 02:16:11.362
+Sebastian Langer: y te las dan como medio en cualquier lado, ¿no? Entonces medio como que. Bueno.
+
+
+1143
+02:16:11.722 --> 02:16:20.331
+Sebastian Langer: Pero bueno, a lo mejor me ahorro, una Pl, un un otro armatoste que administrar porque
+
+
+1144
+02:16:21.122 --> 02:16:22.702
+Sebastian Langer: está bueno, tiene Tiene.
+
+
+1145
+02:16:22.702 --> 02:16:27.491
+Matias Z: Es un recorte público, por cierto. Sí, sí lo comparto. Lo sube.
+
+
+1146
+02:16:27.492 --> 02:16:33.051
+Sebastian Langer: Gracias. Así No, no lo salgo a buscar porque debe haber muchas cosas de la dinatralidad dando vueltas.
+
+
+1147
+02:16:34.331 --> 02:16:43.021
+Matias Z: Genial. Genial. Bueno, entonces quiero cerrar para que se vayan igual. Me quedo hasta las 8 y media tranqui este. Entonces lo que vamos a hacer es utilizar
+
+
+1148
+02:16:43.251 --> 02:16:52.021
+Matias Z: si lo ven como estar, tenemos nuestra aplicación y vamos a concentrarnos en en en la capa operativa es la parte de abajo
+
+
+1149
+02:16:52.131 --> 02:16:55.351
+Matias Z: ojo del iceberg. Este que mencionamos en un momento.
+
+
+1150
+02:16:55.601 --> 02:16:59.921
+Matias Z: Y cada vez que implementemos algo, vamos a ver anti patrones.
+
+
+1151
+02:17:00.411 --> 02:17:07.791
+Matias Z: lo que no deberíamos hacer nunca. Y vamos a ver una lista de preguntas para hacernos tipo
+
+
+1152
+02:17:08.051 --> 02:17:16.911
+Matias Z: estrés, test de action offs, que es otra de las cosas que deberíamos preguntarnos antes: el despliegue.
+
+
+1153
+02:17:17.101 --> 02:17:21.921
+Matias Z: eso de alguna manera nos va a decir qué componentes o de qué manera desplegar nuestro sistema genético
+
+
+1154
+02:17:22.811 --> 02:17:23.781
+Matias Z: de A.
+
+
+1155
+02:17:24.971 --> 02:17:29.591
+Matias Z: Sí. Sí. Voy a compartir absolutamente todo. De hecho, el el código fuente, también
+
+
+1156
+02:17:30.621 --> 02:17:33.351
+Matias Z: lo lo sumo el repo como un ejemplo.
+
+
+1157
+02:17:33.761 --> 02:17:37.531
+Matias Z: En ese caso, Sí, está en Sas y Pi.
+
+
+1158
+02:17:38.081 --> 02:17:42.121
+Matias Z: pero creo que es es el ejemplo más ilustrativo que encontré
+
+
+1159
+02:17:42.961 --> 02:17:47.831
+Matias Z: el libro. Sigue capítulo a capítulo. Cada una de las cosas que se le agregan.
+
+
+1160
+02:17:47.951 --> 02:17:52.761
+Matias Z: básicamente vamos a una síntesis de todo eso, las clases que nos quedan
+
+
+1161
+02:17:52.951 --> 02:17:59.481
+Matias Z: me parecía de una forma interesante de cerrar el curso revisando todo y haciendo hincapié justamente en
+
+
+1162
+02:18:02.041 --> 02:18:08.481
+Matias Z: cuál es la capa arquitectórica que no depende de nuestra gente, pero que efectivamente necesitamos tener en cuenta.
+
+
+1163
+02:18:11.191 --> 02:18:13.191
+Matias Z: Bien.
+
+
+1164
+02:18:15.011 --> 02:18:24.381
+Matias Z: y acá si lo que les mencionaba Esto lo vamos a ver más en detalle. En el encuentro que viene. Vamos a hablar de 2 pilas que corren en parale.
+
+
+1165
+02:18:25.271 --> 02:18:35.851
+Matias Z: Hasta ahora hablamos solamente del plan de desarrollo de de la gente. Vamos a ver que va a haber otro Packland, que debería implementarse si queremos un programa
+
+
+1166
+02:18:36.141 --> 02:18:42.121
+Matias Z: más o menos El y aparece un nuevo dilema, Acá
+
+
+1167
+02:18:42.591 --> 02:18:55.901
+Matias Z: no, no, no lo vamos a ver hoy. El nuevo tema es: hay 1 de ellos que va muy rápido, que es el de desarrollo energético. Hay otro que va muy lento, que es el el de construir gobernanza, seguridad y buenas prácticas. Un poco. La idea es.
+
+
+1168
+02:18:56.301 --> 02:19:12.061
+Matias Z: tratemos de sincronizar un poco ese ritmo, porque no tiene sentido crear miles de prototipos si después no van a poder pasar este por las reglas, Las políticas, las decisiones de nuestro programa de gobernados.
+
+
+1169
+02:19:16.201 --> 02:19:20.821
+Matias Z: Al final hay una matriz raci que me has pedido.
+
+
+1170
+02:19:21.071 --> 02:19:30.021
+Matias Z: Pensé mucho en tus sugerencias que también discutir juntos, ver si
+
+
+1171
+02:19:30.291 --> 02:19:33.261
+Matias Z: si le sirve ver si tiene implementado algo parecido.
+
+
+1172
+02:19:37.462 --> 02:19:38.112
+Sebastian Langer: Al final de.
+
+
+1173
+02:19:38.112 --> 02:19:39.172
+Matias Z: Les parece.
+
+
+1174
+02:19:39.172 --> 02:19:42.051
+Sebastian Langer: De esta que vas a subir. Decís, que está la matriz.
+
+
+1175
+02:19:43.442 --> 02:19:48.792
+Matias Z: No, no, no, no, porque recién como arrancaba, hicimos una intro.
+
+
+1176
+02:19:48.792 --> 02:19:49.522
+Sebastian Langer: O qué.
+
+
+1177
+02:19:50.532 --> 02:19:53.382
+Matias Z: La matriz Rossi está en el encuentro 3.
+
+
+1178
+02:19:53.772 --> 02:19:56.382
+Matias Z: Tenemos que ver un montón de conceptos todavía.
+
+
+1179
+02:19:57.032 --> 02:19:57.912
+Sebastian Langer: Tranqui Tranqui.
+
+
+1180
+02:19:58.952 --> 02:19:59.352
+Matias Z: De la.
+
+
+1181
+02:19:59.352 --> 02:20:00.901
+Sebastian Langer: Nos quedan. Matis.
+
+
+1182
+02:20:01.542 --> 02:20:02.862
+Matias Z: Creo que 2,
+
+
+1183
+02:20:04.042 --> 02:20:12.381
+Matias Z: pero tengo muchas ganas de hacer alguna más, aunque sea no sé si me lo van a permitir en la universidad.
+
+
+1184
+02:20:13.462 --> 02:20:17.801
+Matias Z: pero tal vez salga alguna más directamente la suba a Youtube.
+
+
+1185
+02:20:18.532 --> 02:20:20.092
+Matias Z: o les comparto el video si.
+
+
+1186
+02:20:20.092 --> 02:20:20.952
+Sebastian Langer: Sí.
+
+
+1187
+02:20:21.332 --> 02:20:21.802
+Matias Z: Sí, Sí.
+
+
+1188
+02:20:21.802 --> 02:20:22.982
+Sebastian Langer: Rebelde total.
+
+
+1189
+02:20:23.432 --> 02:20:29.702
+Matias Z: No, no es que no es rebelde. Yo yo propuse tanto que.
+
+
+
