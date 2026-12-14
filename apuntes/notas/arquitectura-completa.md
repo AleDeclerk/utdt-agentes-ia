@@ -2,7 +2,7 @@
 
 ![Tres capas: pre-deployment, defensa en tiempo real y post-ejecución, con un ciclo de mejora continua](img/arquitectura-completa-3-capas.png)
 
-**Fuente:** slide 108 de 116 del PDF `AgentSecOps_clase_v3.pdf` ("AgentSecOps · UNLP 2026, arquitectura de seguridad para agentes de IA", según el pie). Matías la mostró en la [clase 10](../resumenes/clase-10.md), a la 1:59:45 de la grabación. Ese deck no está en el campus. La marqué como clave el 29/10, en la misma clase.
+**Fuente:** slide 108 de 116 del PDF `AgentSecOps_clase_v3.pdf` ("AgentSecOps · UNLP 2026, arquitectura de seguridad para agentes de IA", según el pie). Matías la mostró en la [clase 10](../resumenes/clase-10.md), a la 1:59:45 de la grabación. Ese deck no está en el campus, pero el docente lo publicó en el repo de su seminario de la UNLP: [`AgentSecOps_clase_v3.pdf`](https://github.com/matiaszabal/SEMINARIO_SEGURIDAD_AGENTES_ALUMNOS/blob/main/slides/AgentSecOps_clase_v3.pdf) (ver [material público del docente](material-publico-del-docente.md)). La marqué como clave el 29/10, en la misma clase.
 
 ## La idea
 
